@@ -1,0 +1,82 @@
+site:
+  id: kb-teleco
+  title: KB-TELECO
+  brandName: KB-TELECO
+  kicker: ETSIT-UPM · Ingeniería de Telecomunicación (Sistemas Audiovisuales)
+  lead: >-
+    Grafo de conocimiento transversal del Grado en Ingeniería de Tecnologías y Servicios de Telecomunicación (ETSIT-UPM, especialidad Sistemas Audiovisuales), ordenado por asignaturas y prerrequisitos.
+  metaDescription: "KB-TELECO — ETSIT-UPM · Ingeniería de Telecomunicación (Sistemas Audiovisuales)"
+  storagePrefix: "kb-teleco:"
+  defaultLanguage: es
+  languages:
+    - es
+
+sources:
+  # Rutas externas de solo lectura (carpeta de PDFs/apuntes). El hook PreToolUse bloquea cualquier escritura aquí.
+  readonlyRoots:
+    - "C:/Users/Dani/Desktop/Carpetas/TELECOBBDD"
+
+
+taxonomy:
+  # Las macro-áreas y subáreas se crean y auditan sobre la marcha al ingerir asignaturas.
+  # Tras añadir o modificar áreas aquí, ejecuta: python scripts/validate_kb.py --sync-obsidian
+  defaultArea: general
+  areas: []
+  # Ejemplo de formato cuando vayas creando áreas:
+  #   - id: senales-y-sistemas
+  #     label: Señales y Sistemas
+  #     color: "#38bdf8"
+  #     order: 1
+  #     subareas:
+  #       - analisis-de-fourier
+  #       - filtros-digitales
+
+
+concepts:
+  summaryHeading: "Intuición e Invariante"
+  requiredSections:
+    - "Intuición e Invariante"
+    - "Formalismo Canónico"
+    - "Trampas, Supuestos y Compromisos"
+    - "Perspectivas del Grado y Archivo"
+    - "Conceptos Relacionados"
+
+
+maps:
+  periodPatterns:
+
+    - regex: "^year-(\\d+)/semester-(\\d+)/"
+      yearGroup: 1
+      termGroup: 2
+    - regex: "^year-(\\d+)/"
+      yearGroup: 1
+    - regex: "^semester-(\\d+)/"
+      termGroup: 1
+
+  thematicDir: thematic
+
+  shortTitleTransforms:
+    - pattern: "\\s+para\\s+Ingenier[ií]a\\b"
+      flags: "gi"
+      replace: ""
+    - pattern: "\\s+y\\s+"
+      flags: "gi"
+      replace: " y "
+
+
+code:
+  langDotColors:
+    c: "#38bdf8"
+    cpp: "#60a5fa"
+    matlab: "#f97316"
+    vhdl: "#fbbf24"
+    verilog: "#fbbf24"
+    sql: "#a78bfa"
+    bash: "#34d399"
+
+validation:
+  lintLanguage: es
+  forbiddenLeakPatterns: []
+  extraHyphenAllowlist: []
+  extraHyphenPrefixes: []
+  opaqueJargonHints: {}

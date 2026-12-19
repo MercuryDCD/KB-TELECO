@@ -1,0 +1,97 @@
+/* Clean print / PDF export stylesheet */
+@media print {
+  @page {
+    margin: 14mm 15mm;
+  }
+
+  html,
+  body,
+  :root,
+  [data-theme="dark"],
+  [data-theme="light"] {
+    background: #ffffff !important;
+    color: #111827 !important;
+    --bg-canvas: #ffffff;
+    --bg-surface: #ffffff;
+    --bg-elevated: #f8fafc;
+    --text-primary: #111827;
+    --text-secondary: #374151;
+    --text-muted: #6b7280;
+    --border: #d1d5db;
+    --accent: #0f4c81;
+    --hljs-bg: #f8fafc;
+    --hljs-gutter: #6b7280;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .topbar,
+  .sidebar-left,
+  .inspector-right,
+  .pane-resizer,
+  .note-pager,
+  .note-header-actions,
+  .prereq-path-btn,
+  .diagram-expand-btn,
+  .code-header-actions,
+  .drawer-backdrop,
+  .hovercard,
+  dialog {
+    display: none !important;
+  }
+
+  .app-shell,
+  .workspace-grid,
+  .main-pane,
+  .note-container {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    height: auto !important;
+  }
+
+  .kb-prose {
+    font-size: 10.5pt !important;
+    line-height: 1.55 !important;
+    color: #111827 !important;
+  }
+
+  .kb-prose a {
+    color: #0f4c81 !important;
+    text-decoration: underline;
+  }
+
+  .kb-prose h1,
+  .kb-prose h2,
+  .kb-prose h3,
+  .kb-prose h4 {
+    break-after: avoid;
+    page-break-after: avoid;
+    color: #0f172a !important;
+  }
+
+  .kb-prose pre,
+  .kb-prose .kb-code-block,
+  .kb-prose .callout,
+  .kb-prose figure,
+  .kb-prose .mermaid-host,
+  .kb-prose .katex-display,
+  .kb-prose table {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .kb-prose .kb-code-block pre {
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  .kb-prose .mermaid-host svg,
+  .kb-prose figure img {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+}

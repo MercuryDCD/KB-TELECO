@@ -1,0 +1,14 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v1.0.0
+_src_path: C:\Users\Dani\Desktop\Carpetas\kb-platform
+kb_brand_name: KB-TELECO
+kb_id: kb-teleco
+kb_kicker: ETSIT-UPM · Ingeniería de Telecomunicación (Sistemas Audiovisuales)
+kb_language: es
+kb_lead: Grafo de conocimiento transversal del Grado en Ingeniería de Tecnologías
+    y Servicios de Telecomunicación (ETSIT-UPM, especialidad Sistemas Audiovisuales),
+    ordenado por asignaturas y prerrequisitos.
+kb_storage_prefix: 'kb-teleco:'
+kb_title: KB-TELECO
+period_hierarchy: two-level
+readonly_source_root: ''

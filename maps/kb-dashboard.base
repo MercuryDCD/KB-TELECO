@@ -1,0 +1,66 @@
+properties:
+  note.area:
+    displayName: Area
+  note.subarea:
+    displayName: Subarea
+  note.status:
+    displayName: Status
+  note.sources:
+    displayName: Sources
+  note.prerequisites:
+    displayName: Prerequisites
+  note.updated:
+    displayName: Updated
+  note.subject:
+    displayName: Subject
+  note.map_note:
+    displayName: Map
+views:
+  - type: kanban
+    name: Concepts by Area
+    filters:
+      and:
+        - file.inFolder("concepts")
+        - file.ext == "md"
+    groupBy:
+      property: area
+      direction: ASC
+    order:
+      - file.name
+      - subarea
+      - status
+      - prerequisites
+      - sources
+      - updated
+    sort:
+      - property: status
+        direction: DESC
+    columnSize:
+      note.prerequisites: 117
+      note.sources: 537
+  - type: table
+    name: Seeds to Consolidate
+    filters:
+      and:
+        - file.inFolder("concepts")
+        - file.ext == "md"
+        - note.status == "seed"
+    order:
+      - file.name
+      - area
+      - subarea
+      - sources
+      - updated
+  - type: table
+    name: Extraction Plans
+    filters:
+      and:
+        - file.folder == "sources"
+        - file.ext == "md"
+        - file.name != "log.md"
+    order:
+      - file.name
+      - subject
+      - status
+      - map_note
+      - updated

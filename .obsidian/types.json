@@ -1,0 +1,16 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "area": "text",
+    "subarea": "text",
+    "secondary_areas": "multitext",
+    "map_note": "text",
+    "prerequisites": "multitext",
+    "source_root": "text",
+    "sources": "multitext",
+    "status": "text",
+    "subject": "text",
+    "tags": "tags",
+    "updated": "date"
+  }
+}

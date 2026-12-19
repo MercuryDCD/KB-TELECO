@@ -1,0 +1,169 @@
+:root {
+  color-scheme: light dark;
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  --font-display: var(--font-sans);
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --topbar-height: 48px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Default Obsidian-aligned Dark tokens */
+  --bg-canvas: #0d1117;
+  --bg-surface: #161b22;
+  --bg-elevated: #1c222b;
+  --bg-hover: rgba(148, 163, 184, 0.1);
+  --bg-active: rgba(56, 189, 248, 0.14);
+
+  --surface-chrome: var(--bg-surface);
+  --surface-reader: var(--bg-canvas);
+  --surface-glass: var(--bg-elevated);
+
+  --text-primary: #e6edf3;
+  --text-secondary: #9fb0c3;
+  --text-muted: #768390;
+
+  --border: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.28);
+  --border-specular: var(--border);
+
+  --accent: #38bdf8;
+  --accent-hover: #7dd3fc;
+  --accent-soft: rgba(56, 189, 248, 0.14);
+  --accent-contrast: #09131d;
+  --accent-border: rgba(56, 189, 248, 0.35);
+  --accent-border-soft: rgba(56, 189, 248, 0.25);
+  --accent-underline: rgba(56, 189, 248, 0.4);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.58);
+  --modal-backdrop: rgba(5, 8, 13, 0.65);
+  --drawer-backdrop: rgba(0, 0, 0, 0.45);
+  --figure-border: rgba(148, 163, 184, 0.22);
+  --figure-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+
+  /* Callouts (Dark) */
+  --callout-note-color: #38bdf8;
+  --callout-note-bg: rgba(56, 189, 248, 0.08);
+  --callout-important-color: #a78bfa;
+  --callout-important-bg: rgba(167, 139, 250, 0.1);
+  --callout-tip-color: #34d399;
+  --callout-tip-bg: rgba(52, 211, 153, 0.09);
+  --callout-warning-color: #fbbf24;
+  --callout-warning-bg: rgba(251, 191, 36, 0.1);
+
+  /* Graph Canvas tokens (Dark) */
+  --graph-edge-prereq: rgba(148, 163, 184, 0.72);
+  --graph-edge-prereq-dim: rgba(148, 163, 184, 0.13);
+  --graph-edge-link: rgba(148, 163, 184, 0.42);
+  --graph-edge-link-dim: rgba(148, 163, 184, 0.08);
+  --graph-role-prereq: #fbbf24;
+  --graph-role-dependent: #38bdf8;
+  --graph-role-related: rgba(148, 163, 184, 0.72);
+  --graph-node-halo: rgba(255, 255, 255, 0.16);
+  --graph-node-stroke: #0d1117;
+  --graph-node-stroke-active: #ffffff;
+  --graph-label-bg: rgba(22, 27, 34, 0.94);
+  --graph-label-border: rgba(148, 163, 184, 0.35);
+  --graph-label-outline: rgba(13, 17, 23, 0.88);
+  --graph-label-text: #e6edf3;
+  --graph-area-outline: rgba(13, 17, 23, 0.85);
+  --graph-font: Inter, system-ui, -apple-system, sans-serif;
+
+  /* Syntax highlighting (Dark) */
+  --hljs-bg: #11161d;
+  --hljs-header-bg: #161d27;
+  --hljs-gutter: #5c6674;
+  --hljs-keyword: #ff7b72;
+  --hljs-string: #a5d6ff;
+  --hljs-title: #d2a8ff;
+  --hljs-number: #79c0ff;
+  --hljs-comment: #8b949e;
+  --hljs-builtin: #ffa657;
+  --hljs-variable: #f0f6fc;
+  --hljs-operator: #9cb3c9;
+  --hljs-literal: #79c0ff;
+
+  --scrollbar-track: #11161d;
+  --scrollbar-thumb: #3b4452;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  accent-color: var(--accent);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-canvas: #ffffff;
+  --bg-surface: #f6f8fa;
+  --bg-elevated: #ffffff;
+  --bg-hover: rgba(15, 23, 42, 0.055);
+  --bg-active: rgba(2, 132, 199, 0.1);
+
+  --surface-chrome: var(--bg-surface);
+  --surface-reader: var(--bg-canvas);
+  --surface-glass: var(--bg-elevated);
+
+  --text-primary: #1f2328;
+  --text-secondary: #4b5563;
+  --text-muted: #6e7781;
+
+  --border: rgba(15, 23, 42, 0.11);
+  --border-strong: rgba(15, 23, 42, 0.22);
+  --border-specular: var(--border);
+
+  --accent: #0284c7;
+  --accent-hover: #0369a1;
+  --accent-soft: rgba(2, 132, 199, 0.1);
+  --accent-contrast: #ffffff;
+  --accent-border: rgba(2, 132, 199, 0.35);
+  --accent-border-soft: rgba(2, 132, 199, 0.25);
+  --accent-underline: rgba(2, 132, 199, 0.4);
+
+  --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 18px 46px rgba(15, 23, 42, 0.16);
+  --modal-backdrop: rgba(15, 23, 42, 0.32);
+  --drawer-backdrop: rgba(15, 23, 42, 0.28);
+  --figure-border: rgba(15, 23, 42, 0.14);
+  --figure-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+
+  /* Graph Canvas tokens (Light) */
+  --graph-edge-prereq: rgba(71, 85, 105, 0.65);
+  --graph-edge-prereq-dim: rgba(71, 85, 105, 0.13);
+  --graph-edge-link: rgba(100, 116, 139, 0.36);
+  --graph-edge-link-dim: rgba(100, 116, 139, 0.08);
+  --graph-role-prereq: #b45309;
+  --graph-role-dependent: #0284c7;
+  --graph-role-related: rgba(71, 85, 105, 0.72);
+  --graph-node-halo: rgba(15, 23, 42, 0.12);
+  --graph-node-stroke: #ffffff;
+  --graph-node-stroke-active: #0f172a;
+  --graph-label-bg: rgba(255, 255, 255, 0.95);
+  --graph-label-border: rgba(15, 23, 42, 0.2);
+  --graph-label-outline: rgba(255, 255, 255, 0.92);
+  --graph-label-text: #1f2328;
+  --graph-area-outline: rgba(255, 255, 255, 0.9);
+
+  /* Syntax highlighting (Light) */
+  --hljs-bg: #f3f6f9;
+  --hljs-header-bg: #eaeff5;
+  --hljs-gutter: #8c959f;
+  --hljs-keyword: #cf222e;
+  --hljs-string: #0a3069;
+  --hljs-title: #8250df;
+  --hljs-number: #0550ae;
+  --hljs-comment: #6e7781;
+  --hljs-builtin: #953800;
+  --hljs-variable: #24292f;
+  --hljs-operator: #4b5563;
+  --hljs-literal: #0550ae;
+
+  --scrollbar-track: #f1f5f9;
+  --scrollbar-thumb: #cbd5e1;
+}

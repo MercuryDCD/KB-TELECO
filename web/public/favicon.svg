@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <style>
+    .saturn {
+      stroke: #000000;
+    }
+    @media (prefers-color-scheme: dark) {
+      .saturn {
+        stroke: #ffffff;
+      }
+    }
+  </style>
+  <circle class="saturn" cx="12" cy="12" r="5.5" stroke-width="2" />
+  <path
+    class="saturn"
+    d="M 6.55 12.73 A 10.5 2.2 -28 1 0 15.65 7.89"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg>

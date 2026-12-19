@@ -1,0 +1,231 @@
+/* Top Bar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  height: var(--topbar-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 16px;
+  background: var(--surface-chrome);
+  border-bottom: 1px solid var(--border);
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 0.92rem;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  transition: color 0.18s var(--ease-out);
+}
+
+.brand-link:hover {
+  text-decoration: none;
+  color: var(--accent);
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.brand-icon {
+  color: #ffffff;
+  transition: color 0.18s var(--ease-out);
+}
+
+:where(:root[data-theme="light"]) .brand-icon {
+  color: #000000;
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.crumb-parent {
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+}
+
+.crumb-current {
+  color: var(--text-primary);
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.search-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--bg-canvas);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: border-color 0.18s var(--ease-out), color 0.18s var(--ease-out),
+    background-color 0.18s var(--ease-out), box-shadow 0.18s var(--ease-out);
+}
+
+.search-trigger:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.kbd-hint {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+}
+
+.action-btn,
+.icon-btn,
+.icon-btn-xs {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-secondary);
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  transition: background-color 0.18s var(--ease-out), color 0.18s var(--ease-out),
+    border-color 0.18s var(--ease-out);
+}
+
+.action-btn {
+  height: 32px;
+  padding: 0 10px;
+}
+
+.icon-btn {
+  width: 32px;
+  height: 32px;
+}
+
+.icon-btn-xs {
+  width: 24px;
+  height: 24px;
+  border-radius: 5px;
+}
+
+.action-btn:hover,
+.icon-btn:hover,
+.icon-btn-xs:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+}
+
+.action-btn.is-active,
+.icon-btn.is-active {
+  background: var(--bg-active);
+  color: var(--accent);
+  border-color: var(--accent-border);
+}
+
+.btn-xs {
+  padding: 4px 10px;
+  font-size: 0.76rem;
+}
+
+/* 3-Column Obsidian Workspace */
+.workspace-grid {
+  display: grid;
+  grid-template-columns: var(--left-sidebar-width, 280px) 4px minmax(0, 1fr);
+  min-height: calc(100vh - var(--topbar-height));
+}
+
+.app-shell.has-inspector .workspace-grid {
+  grid-template-columns:
+    var(--left-sidebar-width, 280px) 4px minmax(0, 1fr) 4px var(--right-inspector-width, 300px);
+}
+
+.app-shell.left-collapsed .workspace-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.app-shell.has-inspector.left-collapsed .workspace-grid {
+  grid-template-columns: minmax(0, 1fr) 4px var(--right-inspector-width, 300px);
+}
+
+.app-shell.has-inspector.right-collapsed .workspace-grid {
+  grid-template-columns: var(--left-sidebar-width, 280px) 4px minmax(0, 1fr);
+}
+
+.app-shell.has-inspector.left-collapsed.right-collapsed .workspace-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.app-shell.left-collapsed .sidebar-left,
+.app-shell.right-collapsed .inspector-right {
+  display: none;
+}
+
+.pane-resizer {
+  position: relative;
+  cursor: col-resize;
+  background: transparent;
+  transition: background-color 0.15s ease;
+  touch-action: none;
+}
+
+.pane-resizer::after {
+  content: "";
+  position: absolute;
+  inset: 0 -2px;
+}
+
+.pane-resizer:hover,
+body.is-resizing-col .pane-resizer:active {
+  background: var(--accent);
+}
+
+body.is-resizing-col {
+  cursor: col-resize;
+  user-select: none;
+}
+
+body.is-resizing-row {
+  cursor: row-resize;
+  user-select: none;
+}

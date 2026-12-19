@@ -1,0 +1,51 @@
+site:
+  id: kb-fixture
+  title: Fixture Engineering KB
+  brandName: Fixture KB
+  kicker: Sample Engineering Degree
+  lead: Synthetic multi-area fixture vault for automated tests.
+  metaDescription: Synthetic fixture knowledge base
+  storagePrefix: "kb-fixture:"
+  defaultLanguage: en
+  languages:
+    - en
+    - es
+
+taxonomy:
+  defaultArea: foundations
+  areas:
+    - id: foundations
+      label: Math & Foundations
+      color: "#38bdf8"
+      order: 1
+      subareas:
+        - calculus
+    - id: systems
+      label: Systems & Signals
+      color: "#34d399"
+      order: 2
+      subareas:
+        - control
+
+concepts:
+  summaryHeading: "Intuition & Invariant"
+  requiredSections:
+    - "Intuition & Invariant"
+    - "Canonical Formalism"
+    - "Related Concepts"
+
+maps:
+  periodPatterns:
+    - regex: "^year-(\\d+)/semester-(\\d+)/"
+      yearGroup: 1
+      termGroup: 2
+    - regex: "^semester-(\\d+)/"
+      termGroup: 1
+  thematicDir: thematic
+  shortTitleTransforms:
+    - pattern: "\\s+for\\s+Engineers\\b"
+      flags: "gi"
+      replace: ""
+    - pattern: "\\s+and\\s+"
+      flags: "gi"
+      replace: " & "

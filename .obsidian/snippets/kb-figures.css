@@ -1,0 +1,20 @@
+/* Knowledge Base — Clean figure plates and diagram framing for Obsidian Dark Mode */
+
+.markdown-preview-view .internal-embed img,
+.markdown-rendered .internal-embed img,
+.markdown-preview-view img[src*="assets/"],
+.markdown-rendered img[src*="assets/"] {
+  display: block;
+  margin: 1rem auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+
+.markdown-preview-view .mermaid,
+.markdown-rendered .mermaid {
+  margin: 1rem auto;
+  text-align: center;
+}

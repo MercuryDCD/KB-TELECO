@@ -1,0 +1,34 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+
+# Obsidian volatile state (keep core settings if desired, ignore UI noise)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/graph.json
+.obsidian/plugins/
+.obsidian/themes/
+.trash/
+
+# Python / indexing caches (if RAG or scripts are added later)
+__pycache__/
+*.pyc
+.venv/
+.cache/
+.chroma/
+*.db
+*.sqlite
+
+# Web viewer build artifacts
+web/node_modules/
+web/dist/
+web/public/assets/
+web/public/data/
+web/src/generated/
+
+# Official UPM syllabus PDFs (re-downloadable from catalog.json; extracted Markdown/JSON is tracked)
+sources/inbox/guias-aprendizaje/**/*.pdf

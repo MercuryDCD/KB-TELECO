@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="%KB_LANG%" data-theme="dark" data-style="tactile">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>%KB_TITLE%</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="description" content="%KB_DESCRIPTION%" />
+    <script>
+      (() => {
+        try {
+          const prefix = %KB_STORAGE_PREFIX%;
+          window.__KB_STORAGE_PREFIX__ = prefix;
+          const read = (suffix, legacy) =>
+            localStorage.getItem(prefix + suffix) ?? localStorage.getItem(legacy);
+          const savedTheme = read("theme", "kb-theme");
+          const theme = savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark";
+          document.documentElement.dataset.theme = theme;
+          const savedStyle = read("style", "kb-style");
+          const style =
+            savedStyle === "classic" || savedStyle === "ethereal" || savedStyle === "tactile"
+              ? savedStyle
+              : "tactile";
+          document.documentElement.dataset.style = style;
+          const meta = document.querySelector('meta[name="color-scheme"]');
+          if (meta) meta.setAttribute("content", theme);
+        } catch {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

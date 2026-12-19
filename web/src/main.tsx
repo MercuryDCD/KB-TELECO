@@ -1,0 +1,21 @@
+import { render } from "preact";
+import "@fontsource-variable/newsreader";
+import "@fontsource-variable/plus-jakarta-sans";
+import "@fontsource-variable/jetbrains-mono";
+import "katex/dist/katex.min.css";
+import "./styles/tokens.css";
+import "./styles/themes/ethereal.css";
+import "./styles/themes/tactile.css";
+import "./styles/base.css";
+import "./styles/layout.css";
+import "./styles/sidebar.css";
+import "./styles/home.css";
+import "./styles/reader.css";
+import "./styles/inspector.css";
+import "./styles/graph-ui.css";
+import "./styles/overlays.css";
+import "./styles/responsive.css";
+import "./styles/print.css";
+import { App } from "./App";
+
+render(<App />, document.getElementById("app")!);

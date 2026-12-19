@@ -1,0 +1,1089 @@
+/* Tactile Prussian — Paleta H (Prussian & Sand) + Geometría y física táctil */
+
+:root[data-style="tactile"] {
+  --font-display: "Newsreader Variable", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono Variable", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --topbar-height: 52px;
+
+  /* Tactile Prussian Dark tokens (Abisal Carbón + Prussian Sky + Sand Gold) */
+  --bg-canvas: #0f161d;
+  --bg-surface: #16202a;
+  --bg-elevated: #1a2633;
+  --bg-hover: rgba(86, 180, 233, 0.1);
+  --bg-active: rgba(86, 180, 233, 0.16);
+
+  --surface-chrome: #131c25;
+  --surface-reader: #16202a;
+  --surface-glass: #1a2633;
+
+  --text-primary: #eef2f5;
+  --text-secondary: #b4c1cc;
+  --text-muted: #8a9ba8;
+
+  --border: rgba(86, 180, 233, 0.30);
+  --border-strong: rgba(124, 198, 240, 0.56);
+  --border-specular: var(--border-strong);
+
+  --accent: #56b4e9;
+  --accent-hover: #7cc6f0;
+  --accent-secondary: #eab308;
+  --accent-soft: rgba(86, 180, 233, 0.15);
+  --accent-contrast: #0b131a;
+  --accent-border: rgba(86, 180, 233, 0.62);
+  --accent-border-soft: rgba(86, 180, 233, 0.38);
+  --accent-underline: rgba(86, 180, 233, 0.55);
+
+  --tactile-shadow: #1b4d72;
+  --tactile-shadow-hover: #2d77ab;
+  --tactile-tag-bg: #1e2d3b;
+  --tactile-tag-text: #eef2f5;
+
+  --shadow-sm: 2px 2px 0 var(--tactile-shadow);
+  --shadow-lg: 4px 4px 0 var(--tactile-shadow);
+  --modal-backdrop: rgba(5, 9, 13, 0.72);
+  --drawer-backdrop: rgba(5, 9, 13, 0.58);
+  --figure-border: rgba(124, 198, 240, 0.38);
+  --figure-shadow: 3px 3px 0 var(--tactile-shadow);
+
+  /* Callouts (Tactile Dark) */
+  --callout-note-color: #56b4e9;
+  --callout-note-bg: #172533;
+  --callout-important-color: #eab308;
+  --callout-important-bg: #242117;
+  --callout-tip-color: #34d399;
+  --callout-tip-bg: #142622;
+  --callout-warning-color: #fb923c;
+  --callout-warning-bg: #291e17;
+
+  /* Graph Canvas tokens (Tactile Dark) */
+  --graph-edge-prereq: rgba(234, 179, 8, 0.68);
+  --graph-edge-prereq-dim: rgba(148, 163, 184, 0.14);
+  --graph-edge-link: rgba(86, 180, 233, 0.46);
+  --graph-edge-link-dim: rgba(148, 163, 184, 0.09);
+  --graph-role-prereq: #eab308;
+  --graph-role-dependent: #56b4e9;
+  --graph-role-related: rgba(180, 193, 204, 0.68);
+  --graph-node-halo: rgba(86, 180, 233, 0.24);
+  --graph-node-stroke: #0b1117;
+  --graph-node-stroke-active: #eef2f5;
+  --graph-label-bg: #1a2633;
+  --graph-label-border: rgba(238, 242, 245, 0.34);
+  --graph-label-outline: rgba(15, 22, 29, 0.92);
+  --graph-label-text: #eef2f5;
+  --graph-area-outline: rgba(15, 22, 29, 0.9);
+  --graph-font: "Plus Jakarta Sans Variable", system-ui, sans-serif;
+
+  /* Syntax highlighting (Tactile Dark) */
+  --hljs-bg: #111922;
+  --hljs-header-bg: #16212d;
+  --hljs-gutter: #5d6e7e;
+  --hljs-keyword: #f87171;
+  --hljs-string: #7cc6f0;
+  --hljs-title: #eab308;
+  --hljs-number: #56b4e9;
+  --hljs-comment: #7b8c9b;
+  --hljs-builtin: #fbbf24;
+  --hljs-variable: #e6edf3;
+  --hljs-operator: #9fb0c0;
+  --hljs-literal: #38bdf8;
+
+  --scrollbar-track: #0f161d;
+  --scrollbar-thumb: rgba(180, 193, 204, 0.32);
+}
+
+:root[data-style="tactile"][data-theme="light"] {
+  --bg-canvas: #f7f4ec;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-hover: rgba(15, 76, 129, 0.07);
+  --bg-active: rgba(15, 76, 129, 0.12);
+
+  --surface-chrome: #f0ebe0;
+  --surface-reader: #ffffff;
+  --surface-glass: #ffffff;
+
+  --text-primary: #12202b;
+  --text-secondary: #435361;
+  --text-muted: #566573;
+
+  --border: rgba(18, 32, 43, 0.22);
+  --border-strong: #162938;
+  --border-specular: var(--border-strong);
+
+  --accent: #0f4c81;
+  --accent-hover: #0a3861;
+  --accent-secondary: #8a5205;
+  --accent-soft: rgba(15, 76, 129, 0.1);
+  --accent-contrast: #ffffff;
+  --accent-border: #0f4c81;
+  --accent-border-soft: rgba(15, 76, 129, 0.42);
+  --accent-underline: rgba(15, 76, 129, 0.5);
+
+  --tactile-shadow: rgba(18, 32, 43, 0.85);
+  --tactile-shadow-hover: var(--tactile-shadow);
+  --tactile-tag-bg: #eae5d9;
+  --tactile-tag-text: #12202b;
+
+  --shadow-sm: 2px 2px 0 var(--tactile-shadow);
+  --shadow-lg: 4px 4px 0 var(--tactile-shadow);
+  --modal-backdrop: rgba(18, 32, 43, 0.34);
+  --drawer-backdrop: rgba(18, 32, 43, 0.28);
+  --figure-border: rgba(18, 32, 43, 0.24);
+  --figure-shadow: 3px 3px 0 var(--tactile-shadow);
+
+  /* Callouts (Tactile Light) */
+  --callout-note-color: #0f4c81;
+  --callout-note-bg: #f3f8fc;
+  --callout-important-color: #8a5205;
+  --callout-important-bg: #fcf9ef;
+  --callout-tip-color: #0f766e;
+  --callout-tip-bg: #f2faf8;
+  --callout-warning-color: #b45309;
+  --callout-warning-bg: #fdf6ee;
+
+  /* Graph Canvas tokens (Tactile Light) */
+  --graph-edge-prereq: rgba(138, 82, 5, 0.72);
+  --graph-edge-prereq-dim: rgba(67, 83, 97, 0.14);
+  --graph-edge-link: rgba(15, 76, 129, 0.44);
+  --graph-edge-link-dim: rgba(67, 83, 97, 0.09);
+  --graph-role-prereq: #8a5205;
+  --graph-role-dependent: #0f4c81;
+  --graph-role-related: rgba(67, 83, 97, 0.72);
+  --graph-node-halo: rgba(15, 76, 129, 0.22);
+  --graph-node-stroke: #162938;
+  --graph-node-stroke-active: #0f4c81;
+  --graph-label-bg: #ffffff;
+  --graph-label-border: #162938;
+  --graph-label-outline: rgba(247, 244, 236, 0.94);
+  --graph-label-text: #12202b;
+  --graph-area-outline: rgba(247, 244, 236, 0.92);
+
+  /* Syntax highlighting (Tactile Light) */
+  --hljs-bg: #f1ede4;
+  --hljs-header-bg: #e7e1d4;
+  --hljs-gutter: #7b8995;
+  --hljs-keyword: #9f1239;
+  --hljs-string: #0f4c81;
+  --hljs-title: #854d0e;
+  --hljs-number: #0c4a6e;
+  --hljs-comment: #6c7c8a;
+  --hljs-builtin: #9a3412;
+  --hljs-variable: #1e293b;
+  --hljs-operator: #475569;
+  --hljs-literal: #0369a1;
+
+  --scrollbar-track: #eae5d9;
+  --scrollbar-thumb: rgba(18, 32, 43, 0.34);
+}
+
+/* Shell & Chrome (solid, crisp, zero glass) */
+:root[data-style="tactile"] body {
+  background-color: var(--bg-canvas);
+}
+
+:root[data-style="tactile"] .topbar,
+:root[data-style="tactile"] .sidebar-left,
+:root[data-style="tactile"] .inspector-right {
+  background: var(--surface-chrome);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-color: var(--border);
+}
+
+:root[data-style="tactile"] .topbar {
+  border-bottom: 1.5px solid var(--border-strong);
+}
+
+:root[data-style="tactile"] .brand-link {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.02rem;
+  letter-spacing: -0.015em;
+}
+
+:root[data-style="tactile"] .brand-mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  border: 1.5px solid var(--border-strong);
+  box-shadow: 2px 2px 0 var(--tactile-shadow);
+}
+
+:root[data-style="tactile"] .brand-icon {
+  color: var(--accent-contrast);
+}
+
+:root[data-style="tactile"] .crumb-sep {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+:root[data-style="tactile"] .crumb-current {
+  font-weight: 600;
+}
+
+:root[data-style="tactile"] .search-trigger {
+  border-radius: 5px;
+  border: 1.5px solid var(--border);
+  background: var(--bg-surface);
+  transition: transform 0.12s var(--ease-out), box-shadow 0.12s var(--ease-out),
+    border-color 0.12s var(--ease-out), color 0.12s var(--ease-out);
+}
+
+@media (min-width: 821px) {
+  :root[data-style="tactile"] .search-trigger {
+    min-width: 215px;
+    padding: 0 8px 0 12px;
+  }
+
+  :root[data-style="tactile"] .search-trigger .kbd-hint {
+    margin-left: auto;
+  }
+}
+
+:root[data-style="tactile"] .search-trigger:hover {
+  border-color: var(--accent);
+  box-shadow: 2px 2px 0 var(--tactile-shadow-hover);
+  transform: translate(-1px, -1px);
+}
+
+:root[data-style="tactile"] .search-trigger:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--tactile-shadow);
+}
+
+:root[data-style="tactile"] .search-trigger .kbd-hint {
+  border-radius: 3px;
+  background: var(--tactile-tag-bg);
+  color: var(--tactile-tag-text);
+  border: 1px solid var(--border);
+  font-size: 0.68rem;
+}
+
+:root[data-style="tactile"] .action-btn,
+:root[data-style="tactile"] .icon-btn,
+:root[data-style="tactile"] .icon-btn-xs,
+:root[data-style="tactile"] .meta-toggle-btn,
+:root[data-style="tactile"] .code-copy-btn,
+:root[data-style="tactile"] .code-wrap-btn {
+  border-radius: 4px;
+  border: 1.5px solid var(--border);
+  background: var(--bg-surface);
+  transition: transform 0.12s var(--ease-out), box-shadow 0.12s var(--ease-out),
+    border-color 0.12s var(--ease-out), background-color 0.12s var(--ease-out),
+    color 0.12s var(--ease-out);
+}
+
+:root[data-style="tactile"] .action-btn:hover,
+:root[data-style="tactile"] .icon-btn:hover,
+:root[data-style="tactile"] .icon-btn-xs:hover,
+:root[data-style="tactile"] .meta-toggle-btn:hover,
+:root[data-style="tactile"] .code-copy-btn:hover,
+:root[data-style="tactile"] .code-wrap-btn:hover {
+  border-color: var(--accent);
+  box-shadow: 2px 2px 0 var(--tactile-shadow-hover);
+  transform: translate(-1px, -1px);
+}
+
+:root[data-style="tactile"] .action-btn:active,
+:root[data-style="tactile"] .icon-btn:active,
+:root[data-style="tactile"] .icon-btn-xs:active,
+:root[data-style="tactile"] .meta-toggle-btn:active,
+:root[data-style="tactile"] .code-copy-btn:active,
+:root[data-style="tactile"] .code-wrap-btn:active,
+:root[data-style="tactile"] .btn-primary:active,
+:root[data-style="tactile"] .btn-secondary:active,
+:root[data-style="tactile"] .route-pill:active,
+:root[data-style="tactile"] .prereq-chip:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--tactile-shadow);
+}
+
+:root[data-style="tactile"] .action-btn.is-active,
+:root[data-style="tactile"] .icon-btn.is-active,
+:root[data-style="tactile"] .meta-toggle-btn[aria-expanded="true"],
+:root[data-style="tactile"] .route-map-link.is-active,
+:root[data-style="tactile"] .code-wrap-btn.is-active {
+  background: var(--bg-active);
+  color: var(--accent);
+  border-color: var(--accent-border);
+  font-weight: 600;
+}
+
+/* Sidebar, Inspector & Controls */
+:root[data-style="tactile"] .sidebar-left {
+  border-right: 1.5px solid var(--border);
+}
+
+:root[data-style="tactile"] .sidebar-header {
+  border-bottom: 1.5px solid var(--border);
+  padding: 10px 12px;
+}
+
+:root[data-style="tactile"] .inspector-right {
+  border-left: 1.5px solid var(--border);
+}
+
+:root[data-style="tactile"] .inspector-block + .inspector-block {
+  padding-top: 14px;
+  border-top: 1.5px solid var(--border);
+}
+
+:root[data-style="tactile"] .route-meta-tag,
+:root[data-style="tactile"] .inspector-title,
+:root[data-style="tactile"] .layout-section-label,
+:root[data-style="tactile"] .bridge-sublist-title,
+:root[data-style="tactile"] .graph-settings-group summary {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.07em;
+}
+
+:root[data-style="tactile"] .inspector-title {
+  color: var(--text-secondary);
+}
+
+:root[data-style="tactile"] .mode-switch,
+:root[data-style="tactile"] .layout-style-switch,
+:root[data-style="tactile"] .hop-switch,
+:root[data-style="tactile"] .graph-segmented-group {
+  border-radius: 5px;
+  border: 1.5px solid var(--border);
+  background: var(--bg-canvas);
+}
+
+:root[data-style="tactile"] .mode-tab,
+:root[data-style="tactile"] .layout-style-btn,
+:root[data-style="tactile"] .hop-btn,
+:root[data-style="tactile"] .graph-seg-btn {
+  border-radius: 3px;
+  border: 1px solid transparent;
+  transition: background-color 0.12s var(--ease-out), color 0.12s var(--ease-out),
+    border-color 0.12s var(--ease-out);
+}
+
+:root[data-style="tactile"] .graph-seg-btn + .graph-seg-btn {
+  border-left-color: transparent;
+}
+
+:root[data-style="tactile"] .mode-tab.is-active,
+:root[data-style="tactile"] .layout-style-btn.is-active,
+:root[data-style="tactile"] .hop-btn.is-active,
+:root[data-style="tactile"] .graph-seg-btn.is-active {
+  background: var(--bg-surface);
+  color: var(--accent);
+  border-color: var(--border-strong);
+  font-weight: 600;
+  box-shadow: 1px 1px 0 var(--tactile-shadow);
+}
+
+:root[data-style="tactile"] .route-blocks,
+:root[data-style="tactile"] .toc-list {
+  border-left: 1.5px solid var(--border);
+}
+
+:root[data-style="tactile"] .toc-list {
+  padding-left: 6px;
+}
+
+:root[data-style="tactile"] .route-section-toggle,
+:root[data-style="tactile"] .nav-group-toggle,
+:root[data-style="tactile"] .route-map-link,
+:root[data-style="tactile"] .backlink-item,
+:root[data-style="tactile"] .nav-item,
+:root[data-style="tactile"] .toc-item a {
+  border-radius: 4px;
+}
+
+:root[data-style="tactile"] .route-title-text {
+  letter-spacing: -0.01em;
+}
+
+:root[data-style="tactile"] .nav-item.is-active,
+:root[data-style="tactile"] .toc-item a.is-active {
+  background: var(--bg-active);
+  padding-left: 10px;
+}
+
+:root[data-style="tactile"] .nav-item.is-active .nav-step {
+  font-weight: 700;
+}
+
+:root[data-style="tactile"] .nav-item.is-active::before,
+:root[data-style="tactile"] .toc-item a.is-active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 4px;
+  bottom: 4px;
+  width: 3px;
+  border-radius: 1px;
+  background: var(--accent-secondary);
+}
+
+:root[data-style="tactile"] .toc-item.level-3 a.is-active {
+  padding-left: 18px;
+}
+
+:root[data-style="tactile"] .area-dot {
+  border-radius: 2px;
+  border: 1px solid var(--border-strong);
+}
+
+:root[data-style="tactile"] .area-dot-lg {
+  border-radius: 3px;
+  border: 1px solid var(--border-strong);
+}
+
+:root[data-style="tactile"] .bridge-tag,
+:root[data-style="tactile"] .rel-badge,
+:root[data-style="tactile"] .palette-kind-tag,
+:root[data-style="tactile"] .palette-footer kbd {
+  border-radius: 3px;
+  font-family: var(--font-mono);
+}
+
+:root[data-style="tactile"] .rel-badge.rel-prerequisite {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+:root[data-style="tactile"] .graph-canvas-wrap {
+  border-radius: 6px;
+  border: 1.5px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+:root[data-style="tactile"] .graph-vertical-resizer::before {
+  border-radius: 2px;
+  height: 3px;
+}
+
+/* Home View (Printed Dossier & Tactile Cards) */
+:root[data-style="tactile"] .home-hero {
+  padding: 28px 32px;
+  border-radius: 6px;
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-strong);
+  border-top: 4px solid var(--accent);
+  box-shadow: 3px 3px 0 var(--tactile-shadow);
+}
+
+:root[data-style="tactile"] .hero-kicker {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 3px;
+  background: var(--tactile-tag-bg);
+  color: var(--tactile-tag-text);
+  border: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+
+:root[data-style="tactile"] .home-hero h1,
+:root[data-style="tactile"] .note-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+:root[data-style="tactile"] .home-hero h1 {
+  font-size: clamp(2rem, 3.1vw, 2.55rem);
+  line-height: 1.12;
+}
+
+:root[data-style="tactile"] .hero-lead {
+  line-height: 1.66;
+  font-size: 0.96rem;
+}
+
+:root[data-style="tactile"] .note-title {
+  font-size: clamp(1.85rem, 2.6vw, 2.35rem);
+  line-height: 1.16;
+}
+
+:root[data-style="tactile"] .btn-primary,
+:root[data-style="tactile"] .btn-secondary {
+  border-radius: 4px;
+  border: 1.5px solid var(--border-strong);
+  transition: transform 0.12s var(--ease-out), box-shadow 0.12s var(--ease-out),
+    background-color 0.12s var(--ease-out);
+}
+
+:root[data-style="tactile"] .btn-primary {
+  background: var(--accent);
+  color: var(--accent-contrast);
+  box-shadow: 2px 2px 0 var(--tactile-shadow);
+}
+
+:root[data-style="tactile"] .btn-primary:hover {
+  background: var(--accent-hover);
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--tactile-shadow-hover);
+}
+
+:root[data-style="tactile"] .btn-secondary {
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  box-shadow: 2px 2px 0 var(--tactile-shadow);
+}
+
+:root[data-style="tactile"] .btn-secondary:hover {
+  background: var(--bg-surface);
+  border-color: var(--accent);
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--tactile-shadow-hover);
+}
+
+:root[data-style="tactile"] .hero-stat-pill {
+  padding: 3px 9px;
+  border-radius: 3px;
+  background: var(--tactile-tag-bg);
+  border: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+}
+
+:root[data-style="tactile"] .hero-stat-pill strong {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+:root[data-style="tactile"] .hero-stat-pill + .hero-stat-pill::before {
+  display: none;
+}
+
+:root[data-style="tactile"] .section-heading {
+  padding-bottom: 8px;
+  border-bottom: 1.5px solid var(--border);
+  margin-bottom: 16px;
+}
+
+:root[data-style="tactile"] .section-heading svg {
+  color: var(--accent-secondary);
+}
+
+:root[data-style="tactile"] .section-heading h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.26rem;
+  letter-spacing: -0.015em;
+}
+
+:root[data-style="tactile"] .badge-muted,
+:root[data-style="tactile"] .block-chip,
+:root[data-style="tactile"] .area-pill,
+:root[data-style="tactile"] .route-pill,
+:root[data-style="tactile"] .prereq-chip,
+:root[data-style="tactile"] .area-filter-pill {
+  border-radius: 4px;
+  border-color: var(--border);
+  background: var(--tactile-tag-bg);
+  color: var(--tactile-tag-text);
+}
+
+:root[data-style="tactile"] .badge-muted,
+:root[data-style="tactile"] .block-chip,
+:root[data-style="tactile"] .count-pill {
+  font-family: var(--font-mono);
+}
+
+:root[data-style="tactile"] .route-card-top .badge-muted:first-child {
+  background: var(--accent-soft);
+  border-color: var(--accent-border-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+:root[data-style="tactile"] .route-card,
+:root[data-style="tactile"] .area-card {
+  border-radius: 6px;
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border);
+  box-shadow: 2px 2px 0 var(--tactile-shadow);
+  transition: transform 0.14s var(--ease-out), box-shadow 0.14s var(--ease-out),
+    border-color 0.14s var(--ease-out);
+}
+
+:root[data-style="tactile"] .route-card:hover,
+:root[data-style="tactile"] .area-card:hover {
+  border-color: var(--accent);
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--tactile-shadow-hover);
+}
+
+:root[data-style="tactile"] .area-card {
+  border-top: 3px solid var(--area-color, var(--accent));
+}
+
+:root[data-style="tactile"] .area-card:hover {
+  border-color: var(--area-color, var(--accent));
+  box-shadow: 3px 3px 0 color-mix(in oklch, var(--area-color, var(--accent)) 52%, var(--bg-canvas));
+}
+
+:root[data-style="tactile"] .route-card h3,
+:root[data-style="tactile"] .area-card-header h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.1rem;
+  letter-spacing: -0.01em;
+}
+
+:root[data-style="tactile"] .route-card-subtitle {
+  color: var(--accent-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+:root[data-style="tactile"] .route-card-actions {
+  border-top-color: var(--border);
+  padding-top: 10px;
+}
+
+:root[data-style="tactile"] .area-card-header {
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 12px;
+}
+
+:root[data-style="tactile"] .ordered-concept-list {
+  font-variant-numeric: tabular-nums;
+}
+
+:root[data-style="tactile"] .ordered-concept-list li::marker {
+  font-family: var(--font-mono);
+  font-size: 0.8em;
+  color: var(--text-muted);
+}
+
+:root[data-style="tactile"] .wikilink-row {
+  padding: 2px 5px;
+  border-radius: 3px;
+  transition: background-color 0.12s var(--ease-out), color 0.12s var(--ease-out);
+}
+
+:root[data-style="tactile"] .wikilink-row:hover {
+  background: var(--bg-hover);
+  text-decoration: none;
+}
+
+:root[data-style="tactile"] .bridge-sublist {
+  border-top: 1.5px dashed var(--border);
+}
+
+/* Reader, Section Numbering, Booktabs Tables, Callouts & Code */
+:root[data-style="tactile"] .note-container {
+  background: var(--surface-reader);
+  border: 1.5px solid var(--border);
+  border-radius: 6px;
+  padding: clamp(24px, 3vw, 38px) clamp(22px, 3.6vw, 44px);
+  box-shadow: 3px 3px 0 var(--tactile-shadow);
+}
+
+:root[data-style="tactile"] .note-header {
+  margin-bottom: 26px;
+  padding-bottom: 18px;
+  border-bottom: 1.5px solid var(--border);
+}
+
+:root[data-style="tactile"] .area-pill,
+:root[data-style="tactile"] .route-pill {
+  font-variant-numeric: tabular-nums;
+  transition: transform 0.12s var(--ease-out), box-shadow 0.12s var(--ease-out),
+    border-color 0.12s var(--ease-out), background-color 0.12s var(--ease-out),
+    color 0.12s var(--ease-out);
+}
+
+:root[data-style="tactile"] .route-pill:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent);
+  box-shadow: 2px 2px 0 var(--tactile-shadow);
+  transform: translate(-1px, -1px);
+  text-decoration: none;
+}
+
+:root[data-style="tactile"] .meta-details-card {
+  border-radius: 4px;
+  border: 1.5px solid var(--border);
+  background: var(--bg-canvas);
+  font-variant-numeric: tabular-nums;
+}
+
+:root[data-style="tactile"] .prereq-chip {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent-border-soft);
+  transition: transform 0.12s var(--ease-out), box-shadow 0.12s var(--ease-out),
+    border-color 0.12s var(--ease-out);
+}
+
+:root[data-style="tactile"] .prereq-chip:hover {
+  border-color: var(--accent-border);
+  box-shadow: 2px 2px 0 var(--tactile-shadow);
+  transform: translate(-1px, -1px);
+  text-decoration: none;
+}
+
+:root[data-style="tactile"] .kb-prose {
+  line-height: 1.75;
+}
+
+:root[data-style="tactile"] .kb-prose:not(.map-prose) {
+  counter-reset: kb-h2;
+}
+
+:root[data-style="tactile"] .kb-prose:not(.map-prose) h2 {
+  counter-increment: kb-h2;
+  counter-reset: kb-h3;
+}
+
+:root[data-style="tactile"] .kb-prose:not(.map-prose) h2::before {
+  content: counter(kb-h2) ". ";
+  font-family: var(--font-mono);
+  font-size: 0.78em;
+  font-weight: 600;
+  color: var(--accent-secondary);
+  margin-right: 0.25em;
+}
+
+:root[data-style="tactile"] .kb-prose:not(.map-prose) h3 {
+  counter-increment: kb-h3;
+}
+
+:root[data-style="tactile"] .kb-prose:not(.map-prose) h3::before {
+  content: counter(kb-h2) "." counter(kb-h3) " ";
+  font-family: var(--font-mono);
+  font-size: 0.8em;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-right: 0.28em;
+}
+
+:root[data-style="tactile"] .kb-prose h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.42rem;
+  letter-spacing: -0.015em;
+  margin: 2.3rem 0 0.85rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1.5px solid var(--border);
+}
+
+:root[data-style="tactile"] .kb-prose h3 {
+  margin: 1.65rem 0 0.6rem;
+  letter-spacing: -0.01em;
+}
+
+:root[data-style="tactile"] .kb-prose hr {
+  border: none;
+  border-top: 1.5px solid var(--border);
+  margin: 2rem 0;
+}
+
+:root[data-style="tactile"] .kb-prose blockquote {
+  margin: 1rem 0;
+  padding: 4px 0 4px 14px;
+  border-left: 3px solid var(--border-strong);
+  color: var(--text-secondary);
+}
+
+/* Academic Booktabs Tables (horizontal rules only) */
+:root[data-style="tactile"] .kb-prose table {
+  border-collapse: collapse;
+  margin: 1.25rem 0;
+  font-variant-numeric: tabular-nums;
+}
+
+:root[data-style="tactile"] .kb-prose th,
+:root[data-style="tactile"] .kb-prose td {
+  border: none;
+  padding: 9px 12px;
+}
+
+:root[data-style="tactile"] .kb-prose thead tr:first-child th {
+  border-top: 2px solid var(--border-strong);
+}
+
+:root[data-style="tactile"] .kb-prose thead th {
+  background: transparent;
+  border-bottom: 1.5px solid var(--border-strong);
+  font-weight: 700;
+  font-size: 0.83rem;
+  letter-spacing: 0.02em;
+  color: var(--text-primary);
+}
+
+:root[data-style="tactile"] .kb-prose tbody td {
+  border-bottom: 1px solid var(--border);
+}
+
+:root[data-style="tactile"] .kb-prose tbody tr:last-child td {
+  border-bottom: 2px solid var(--border-strong);
+}
+
+:root[data-style="tactile"] .callout {
+  border-radius: 5px;
+  padding: 14px 16px;
+  border: 1.5px solid color-mix(in oklch, var(--callout-color) 40%, var(--border));
+  border-left: 4px solid var(--callout-color);
+  box-shadow: 2px 2px 0 color-mix(in oklch, var(--callout-color) 42%, var(--bg-canvas));
+}
+
+:root[data-style="tactile"] .callout-title {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+
+:root[data-style="tactile"] .kb-prose code {
+  border-radius: 3px;
+  background: var(--tactile-tag-bg);
+  border: 1px solid var(--border);
+}
+
+:root[data-style="tactile"] .kb-prose .kb-code-block {
+  border-radius: 5px;
+  border: 1.5px solid var(--border-strong);
+  box-shadow: 2px 2px 0 var(--tactile-shadow);
+}
+
+:root[data-style="tactile"] .kb-prose .code-header {
+  border-bottom: 1.5px solid var(--border);
+}
+
+:root[data-style="tactile"] .kb-prose .code-gutter {
+  border-right: 1.5px solid var(--border);
+}
+
+:root[data-style="tactile"] .kb-prose > pre {
+  border-radius: 5px;
+  border: 1.5px solid var(--border-strong);
+  box-shadow: 2px 2px 0 var(--tactile-shadow);
+  padding: 16px 18px;
+}
+
+:root[data-style="tactile"] .kb-prose .kb-code-block pre {
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 14px 16px;
+}
+
+:root[data-style="tactile"] .kb-prose pre code {
+  background: transparent;
+  border: none;
+}
+
+:root[data-style="tactile"] .kb-figure img,
+:root[data-style="tactile"] .kb-prose img[src*="assets/"] {
+  border-radius: 5px;
+  border: 1.5px solid var(--figure-border);
+}
+
+:root[data-style="tactile"] .mermaid-host {
+  border-radius: 5px;
+  border: 1.5px solid var(--border);
+  background: var(--bg-surface);
+  padding: 16px;
+}
+
+:root[data-style="tactile"] .note-pager {
+  border-top: 1.5px solid var(--border);
+}
+
+:root[data-style="tactile"] .pager-context {
+  font-variant-numeric: tabular-nums;
+}
+
+:root[data-style="tactile"] .pager-card {
+  border-radius: 5px;
+  border: 1.5px solid var(--border);
+  background: var(--bg-surface);
+  box-shadow: 2px 2px 0 var(--tactile-shadow);
+  transition: transform 0.14s var(--ease-out), box-shadow 0.14s var(--ease-out),
+    border-color 0.14s var(--ease-out);
+}
+
+:root[data-style="tactile"] .pager-card:hover {
+  border-color: var(--accent);
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--tactile-shadow-hover);
+}
+
+:root[data-style="tactile"] .pager-card:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--tactile-shadow);
+}
+
+:root[data-style="tactile"] .pager-card:hover .pager-dir {
+  color: var(--accent);
+}
+
+/* Overlays, Modals, Sliders & Tactile Focus */
+:root[data-style="tactile"] .layout-popover,
+:root[data-style="tactile"] .hovercard,
+:root[data-style="tactile"] .graph-settings-drawer,
+:root[data-style="tactile"] dialog:modal,
+:root[data-style="tactile"] .graph-legend,
+:root[data-style="tactile"] .graph-canvas-controls {
+  background: var(--bg-elevated);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 6px;
+  box-shadow: var(--shadow-lg);
+}
+
+:root[data-style="tactile"] .graph-local-legend,
+:root[data-style="tactile"] .graph-local-empty-hint,
+:root[data-style="tactile"] .graph-canvas-controls.is-compact {
+  background: var(--bg-elevated);
+  border: 1.5px solid var(--border);
+  border-radius: 4px;
+  box-shadow: var(--shadow-sm);
+}
+
+:root[data-style="tactile"] dialog::backdrop {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+:root[data-style="tactile"] .palette-input-row:focus-within {
+  border-bottom-color: var(--border-strong);
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+
+:root[data-style="tactile"] .palette-item {
+  position: relative;
+  border-radius: 4px;
+}
+
+:root[data-style="tactile"] .palette-item.is-selected {
+  background: var(--bg-active);
+}
+
+:root[data-style="tactile"] .palette-item.is-selected::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 6px;
+  bottom: 6px;
+  width: 3px;
+  border-radius: 1px;
+  background: var(--accent-secondary);
+}
+
+:root[data-style="tactile"] .palette-item.is-selected .palette-item-title {
+  color: var(--accent);
+}
+
+:root[data-style="tactile"] .graph-search-box,
+:root[data-style="tactile"] .graph-isolate-btn,
+:root[data-style="tactile"] .graph-add-group-btn {
+  border-radius: 4px;
+  border: 1.5px solid var(--border);
+}
+
+:root[data-style="tactile"] .graph-isolate-btn.is-active,
+:root[data-style="tactile"] .graph-add-group-btn {
+  border-color: var(--accent-border);
+  box-shadow: 1px 1px 0 var(--tactile-shadow);
+}
+
+:root[data-style="tactile"] .graph-search-box:focus-within {
+  border-color: var(--border-strong);
+  box-shadow: 2px 2px 0 var(--accent);
+}
+
+:root[data-style="tactile"] .area-filter-pill {
+  opacity: 0.62;
+}
+
+:root[data-style="tactile"] .area-filter-pill:hover {
+  opacity: 1;
+  border-color: var(--border-strong);
+}
+
+:root[data-style="tactile"] .area-filter-pill.is-active {
+  opacity: 1;
+  background: var(--bg-surface);
+  border-color: var(--border-strong);
+  box-shadow: 1px 1px 0 var(--tactile-shadow);
+}
+
+:root[data-style="tactile"] .area-filter-pill.is-pinned {
+  border-color: var(--accent);
+  box-shadow: 2px 2px 0 var(--accent);
+}
+
+:root[data-style="tactile"] .graph-group-row {
+  border-radius: 4px;
+  border: 1.5px solid var(--border);
+}
+
+:root[data-style="tactile"] .graph-group-count {
+  border-radius: 3px;
+}
+
+:root[data-style="tactile"] .graph-subarea-swatch {
+  border-radius: 3px;
+  border: 1px solid var(--border-strong);
+  box-shadow: 1px 1px 0 var(--tactile-shadow);
+}
+
+:root[data-style="tactile"] .graph-subarea-name-input {
+  border-radius: 4px;
+}
+
+:root[data-style="tactile"] .graph-inline-reset {
+  border-radius: 3px;
+  font-family: var(--font-mono);
+}
+
+:root[data-style="tactile"] .layout-popover input[type="range"],
+:root[data-style="tactile"] .graph-settings-drawer input[type="range"] {
+  --slider-track-radius: 2px;
+  --slider-thumb-radius: 3px;
+}
+
+:root[data-style="tactile"] .layout-popover input[type="range"]::-webkit-slider-thumb,
+:root[data-style="tactile"] .graph-settings-drawer input[type="range"]::-webkit-slider-thumb {
+  border: 1.5px solid var(--border-strong);
+  box-shadow: 1px 1px 0 var(--tactile-shadow);
+}
+
+:root[data-style="tactile"] .layout-popover input[type="range"]::-moz-range-thumb,
+:root[data-style="tactile"] .graph-settings-drawer input[type="range"]::-moz-range-thumb {
+  border: 1.5px solid var(--border-strong);
+  box-shadow: 1px 1px 0 var(--tactile-shadow);
+}
+
+:root[data-style="tactile"] :where(a, button, summary, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 2px;
+}
+
+:root[data-style="tactile"] .layout-popover input[type="range"]:focus-visible,
+:root[data-style="tactile"] .graph-settings-drawer input[type="range"]:focus-visible {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-style="tactile"] * {
+    transition-duration: 0.01ms !important;
+    transform: none !important;
+  }
+}

@@ -1,0 +1,846 @@
+/* Ethereal Glacial + T1 Editorial Typography (Newsreader + Plus Jakarta Sans + JetBrains Mono) */
+
+:root[data-style="ethereal"] {
+  --font-display: "Newsreader Variable", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono Variable", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --topbar-height: 54px;
+
+  /* Ethereal Glacial Dark tokens */
+  --bg-canvas: #090d16;
+  --bg-surface: #101624;
+  --bg-elevated: #141c2f;
+  --bg-hover: rgba(186, 230, 253, 0.08);
+  --bg-active: rgba(125, 211, 252, 0.14);
+
+  --surface-chrome: rgba(14, 20, 34, 0.72);
+  --surface-reader: #0d1320;
+  --surface-glass: rgba(15, 21, 36, 0.94);
+
+  --text-primary: #eef4ff;
+  --text-secondary: #a8b8d0;
+  --text-muted: #7889a4;
+
+  --border: rgba(125, 211, 252, 0.21);
+  --border-strong: rgba(165, 180, 252, 0.38);
+  --border-specular: rgba(186, 230, 253, 0.30);
+  --border-specular-soft: rgba(186, 230, 253, 0.14);
+
+  --accent: #7dd3fc;
+  --accent-hover: #bae6fd;
+  --accent-secondary: #b69eff;
+  --accent-secondary-soft: rgba(182, 158, 255, 0.14);
+  --accent-secondary-border: rgba(182, 158, 255, 0.42);
+  --accent-soft: rgba(125, 211, 252, 0.12);
+  --accent-contrast: #061926;
+  --accent-border: rgba(125, 211, 252, 0.42);
+  --accent-border-soft: rgba(125, 211, 252, 0.28);
+  --accent-underline: rgba(125, 211, 252, 0.45);
+  --glow-accent: color-mix(in oklch, var(--accent) 55%, transparent);
+  --glow-secondary: color-mix(in oklch, var(--accent-secondary) 48%, transparent);
+  --glow-text: color-mix(in oklch, var(--accent) 36%, transparent);
+
+  --shadow-sm: 0 4px 16px rgba(3, 7, 18, 0.36);
+  --shadow-lg: 0 24px 60px rgba(2, 6, 23, 0.68), 0 0 0 1px rgba(125, 211, 252, 0.20);
+  --modal-backdrop: rgba(4, 7, 15, 0.72);
+  --drawer-backdrop: rgba(4, 7, 15, 0.56);
+  --figure-border: rgba(125, 211, 252, 0.28);
+  --figure-shadow: 0 10px 28px rgba(2, 6, 23, 0.42);
+
+  /* Callouts (Ethereal Dark) */
+  --callout-note-color: #7dd3fc;
+  --callout-note-bg: color-mix(in oklch, #7dd3fc 9%, transparent);
+  --callout-important-color: var(--accent-secondary);
+  --callout-important-bg: color-mix(in oklch, var(--accent-secondary) 13%, transparent);
+  --callout-tip-color: #5eead4;
+  --callout-tip-bg: color-mix(in oklch, #5eead4 9%, transparent);
+  --callout-warning-color: #fcd34d;
+  --callout-warning-bg: color-mix(in oklch, #fcd34d 9%, transparent);
+
+  /* Graph Canvas tokens (Ethereal Dark) */
+  --graph-edge-prereq: rgba(182, 158, 255, 0.66);
+  --graph-edge-prereq-dim: rgba(148, 163, 184, 0.12);
+  --graph-edge-link: rgba(125, 211, 252, 0.34);
+  --graph-edge-link-dim: rgba(148, 163, 184, 0.08);
+  --graph-role-prereq: #fcd34d;
+  --graph-role-dependent: #7dd3fc;
+  --graph-role-related: rgba(168, 184, 208, 0.68);
+  --graph-node-halo: rgba(186, 230, 253, 0.18);
+  --graph-node-stroke: #090d16;
+  --graph-node-stroke-active: #eef4ff;
+  --graph-label-bg: rgba(16, 22, 36, 0.92);
+  --graph-label-border: rgba(186, 230, 253, 0.28);
+  --graph-label-outline: rgba(9, 13, 22, 0.9);
+  --graph-label-text: #eef4ff;
+  --graph-area-outline: rgba(9, 13, 22, 0.88);
+  --graph-font: "Plus Jakarta Sans Variable", system-ui, sans-serif;
+
+  /* Syntax highlighting */
+  --hljs-bg: #0c1220;
+  --hljs-header-bg: #11192c;
+  --hljs-gutter: #556581;
+  --hljs-keyword: #fda4af;
+  --hljs-string: #bae6fd;
+  --hljs-title: #c4b5fd;
+  --hljs-number: #7dd3fc;
+  --hljs-comment: #6f819d;
+  --hljs-builtin: #fcd34d;
+  --hljs-variable: #e2e8f0;
+  --hljs-operator: #94a3b8;
+  --hljs-literal: #67e8f9;
+
+  --scrollbar-track: #0b101b;
+  --scrollbar-thumb: rgba(148, 163, 184, 0.32);
+
+  /* Atmospheric backdrop layers (smooth full-viewport aurora, zero grain) */
+  --aurora-ambient:
+    radial-gradient(58% 46% at 24% 8%, oklch(75% 0.13 226 / 0.15) 0%, oklch(75% 0.13 226 / 0.04) 42%, transparent 74%),
+    radial-gradient(56% 48% at 78% 14%, oklch(68% 0.19 282 / 0.28) 0%, oklch(68% 0.17 282 / 0.09) 46%, transparent 76%),
+    radial-gradient(56% 48% at 58% 86%, oklch(72% 0.11 196 / 0.09) 0%, transparent 72%),
+    radial-gradient(54% 48% at 16% 80%, oklch(65% 0.17 276 / 0.20) 0%, oklch(65% 0.15 276 / 0.05) 45%, transparent 74%),
+    linear-gradient(128deg, oklch(74% 0.10 220 / 0.04) 0%, transparent 40%, oklch(67% 0.16 280 / 0.10) 100%);
+  --aurora-hero:
+    radial-gradient(85% 95% at 10% 0%, oklch(74% 0.12 230 / 0.18) 0%, transparent 64%),
+    radial-gradient(75% 85% at 92% 10%, oklch(68% 0.18 282 / 0.28) 0%, transparent 68%);
+}
+
+:root[data-style="ethereal"][data-theme="light"] {
+  --bg-canvas: #f2f6fc;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-hover: rgba(15, 23, 42, 0.045);
+  --bg-active: rgba(3, 105, 161, 0.09);
+
+  --surface-chrome: rgba(248, 251, 255, 0.78);
+  --surface-reader: #ffffff;
+  --surface-glass: rgba(255, 255, 255, 0.95);
+
+  --text-primary: #121a2a;
+  --text-secondary: #4a5974;
+  --text-muted: #5d6c86;
+
+  --border: rgba(15, 23, 42, 0.09);
+  --border-strong: rgba(15, 23, 42, 0.18);
+  --border-specular: rgba(255, 255, 255, 0.9);
+  --border-specular-soft: rgba(255, 255, 255, 0.75);
+
+  --accent: #0369a1;
+  --accent-hover: #075985;
+  --accent-secondary: #6346e8;
+  --accent-secondary-soft: rgba(99, 70, 232, 0.10);
+  --accent-secondary-border: rgba(99, 70, 232, 0.30);
+  --accent-soft: rgba(3, 105, 161, 0.09);
+  --accent-contrast: #ffffff;
+  --accent-border: rgba(3, 105, 161, 0.28);
+  --accent-border-soft: rgba(3, 105, 161, 0.2);
+  --accent-underline: rgba(3, 105, 161, 0.38);
+  --glow-accent: color-mix(in oklch, var(--accent) 26%, transparent);
+  --glow-secondary: color-mix(in oklch, var(--accent-secondary) 24%, transparent);
+  --glow-text: color-mix(in oklch, var(--accent) 16%, transparent);
+
+  --shadow-sm: 0 3px 12px rgba(15, 23, 42, 0.06);
+  --shadow-lg: 0 22px 54px rgba(15, 23, 42, 0.14), 0 0 0 1px rgba(15, 23, 42, 0.06);
+  --modal-backdrop: rgba(15, 23, 42, 0.28);
+  --drawer-backdrop: rgba(15, 23, 42, 0.22);
+  --figure-border: rgba(15, 23, 42, 0.11);
+  --figure-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+
+  /* Callouts (Ethereal Light) */
+  --callout-note-color: #0369a1;
+  --callout-note-bg: color-mix(in oklch, #0369a1 7%, #ffffff);
+  --callout-important-color: var(--accent-secondary);
+  --callout-important-bg: color-mix(in oklch, var(--accent-secondary) 9%, #ffffff);
+  --callout-tip-color: #0f766e;
+  --callout-tip-bg: color-mix(in oklch, #0f766e 7%, #ffffff);
+  --callout-warning-color: #b45309;
+  --callout-warning-bg: color-mix(in oklch, #d97706 8%, #ffffff);
+
+  /* Graph Canvas tokens (Ethereal Light) */
+  --graph-edge-prereq: rgba(99, 70, 232, 0.54);
+  --graph-edge-prereq-dim: rgba(71, 85, 105, 0.12);
+  --graph-edge-link: rgba(3, 105, 161, 0.34);
+  --graph-edge-link-dim: rgba(100, 116, 139, 0.08);
+  --graph-role-prereq: #b45309;
+  --graph-role-dependent: #0369a1;
+  --graph-role-related: rgba(74, 89, 116, 0.7);
+  --graph-node-halo: rgba(3, 105, 161, 0.14);
+  --graph-node-stroke: #ffffff;
+  --graph-node-stroke-active: #0f172a;
+  --graph-label-bg: rgba(255, 255, 255, 0.94);
+  --graph-label-border: rgba(15, 23, 42, 0.16);
+  --graph-label-outline: rgba(244, 247, 252, 0.94);
+  --graph-label-text: #121a2a;
+  --graph-area-outline: rgba(244, 247, 252, 0.92);
+
+  --hljs-bg: #eef3fa;
+  --hljs-header-bg: #e4ecf7;
+  --hljs-gutter: #7b8ba5;
+  --hljs-keyword: #be123c;
+  --hljs-string: #0c4a6e;
+  --hljs-title: #6346e8;
+  --hljs-number: #0369a1;
+  --hljs-comment: #64748b;
+  --hljs-builtin: #b45309;
+  --hljs-variable: #1e293b;
+  --hljs-operator: #475569;
+  --hljs-literal: #0e7490;
+
+  --scrollbar-track: #e9eff8;
+  --scrollbar-thumb: rgba(100, 116, 139, 0.35);
+
+  --aurora-ambient:
+    radial-gradient(58% 46% at 24% 8%, oklch(76% 0.11 226 / 0.15) 0%, oklch(76% 0.11 226 / 0.04) 42%, transparent 74%),
+    radial-gradient(56% 48% at 78% 14%, oklch(70% 0.16 282 / 0.24) 0%, oklch(70% 0.14 282 / 0.08) 46%, transparent 76%),
+    radial-gradient(56% 48% at 58% 86%, oklch(78% 0.09 196 / 0.11) 0%, transparent 72%),
+    radial-gradient(54% 48% at 16% 80%, oklch(70% 0.14 276 / 0.17) 0%, oklch(70% 0.12 276 / 0.04) 45%, transparent 74%),
+    linear-gradient(128deg, oklch(76% 0.08 220 / 0.045) 0%, transparent 40%, oklch(70% 0.13 280 / 0.09) 100%);
+  --aurora-hero:
+    radial-gradient(85% 95% at 10% 0%, oklch(76% 0.10 230 / 0.14) 0%, transparent 64%),
+    radial-gradient(75% 85% at 92% 10%, oklch(70% 0.15 282 / 0.22) 0%, transparent 68%);
+}
+
+/* Atmospheric layer + Ethereal shell (Phase 2) */
+:root[data-style="ethereal"] body {
+  background-color: var(--bg-canvas);
+}
+
+:root[data-style="ethereal"] body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background: var(--aurora-ambient);
+  background-repeat: no-repeat;
+}
+
+/* TopBar & Chrome */
+:root[data-style="ethereal"] .topbar {
+  border-bottom-color: var(--border);
+  backdrop-filter: blur(18px) saturate(145%);
+  -webkit-backdrop-filter: blur(18px) saturate(145%);
+  box-shadow: 0 1px 0 var(--border-specular-soft);
+}
+
+:root[data-style="ethereal"] .brand-mark {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border-soft);
+  box-shadow: 0 0 8px -4px var(--glow-accent);
+}
+
+:root[data-style="ethereal"] .brand-link:hover {
+  text-shadow: 0 0 8px color-mix(in oklch, var(--glow-text) 55%, transparent);
+}
+
+:root[data-style="ethereal"] .search-trigger {
+  border-radius: 999px;
+  background: color-mix(in oklch, var(--bg-canvas) 70%, transparent);
+  border-color: var(--border-specular);
+}
+
+@media (min-width: 821px) {
+  :root[data-style="ethereal"] .search-trigger {
+    min-width: 215px;
+    padding: 0 8px 0 12px;
+  }
+
+  :root[data-style="ethereal"] .search-trigger .kbd-hint {
+    margin-left: auto;
+    border-radius: 999px;
+    padding: 1px 7px;
+  }
+}
+
+:root[data-style="ethereal"] .search-trigger:hover {
+  border-color: var(--accent-border);
+  background: var(--bg-surface);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+:root[data-style="ethereal"] .action-btn,
+:root[data-style="ethereal"] .icon-btn,
+:root[data-style="ethereal"] .icon-btn-xs,
+:root[data-style="ethereal"] .meta-toggle-btn,
+:root[data-style="ethereal"] .code-copy-btn,
+:root[data-style="ethereal"] .code-wrap-btn {
+  border-color: var(--border);
+  background: color-mix(in oklch, var(--bg-surface) 64%, transparent);
+  box-shadow: inset 0 1px 0 var(--border-specular-soft);
+  transition: background-color 0.18s var(--ease-out), color 0.18s var(--ease-out),
+    border-color 0.18s var(--ease-out), box-shadow 0.18s var(--ease-out),
+    opacity 0.16s var(--ease-out);
+}
+
+:root[data-style="ethereal"] .action-btn:hover,
+:root[data-style="ethereal"] .icon-btn:hover,
+:root[data-style="ethereal"] .icon-btn-xs:hover,
+:root[data-style="ethereal"] .meta-toggle-btn:hover,
+:root[data-style="ethereal"] .code-copy-btn:hover,
+:root[data-style="ethereal"] .code-wrap-btn:hover {
+  border-color: var(--border-specular);
+  background: color-mix(in oklch, var(--bg-elevated) 86%, transparent);
+  box-shadow: inset 0 1px 0 var(--border-specular-soft), 0 2px 8px rgba(2, 6, 23, 0.14);
+}
+
+:root[data-style="ethereal"] .action-btn.is-active,
+:root[data-style="ethereal"] .icon-btn.is-active,
+:root[data-style="ethereal"] .meta-toggle-btn[aria-expanded="true"],
+:root[data-style="ethereal"] .route-map-link.is-active,
+:root[data-style="ethereal"] .code-wrap-btn.is-active {
+  background: var(--bg-active);
+  color: var(--accent);
+  border-color: var(--accent-border-soft);
+  text-shadow: 0 0 12px var(--glow-text);
+  box-shadow: inset 0 1px 0 var(--border-specular-soft), 0 0 14px -3px var(--glow-accent);
+}
+
+:root[data-style="ethereal"] .topbar .action-btn.is-active,
+:root[data-style="ethereal"] .topbar .icon-btn.is-active {
+  text-shadow: none;
+  box-shadow: inset 0 1px 0 var(--border-specular-soft), 0 0 6px -4px var(--glow-accent);
+}
+
+:root[data-style="ethereal"] .meta-toggle-btn {
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+
+:root[data-style="ethereal"] .code-copy-btn,
+:root[data-style="ethereal"] .code-wrap-btn {
+  border-radius: 7px;
+}
+
+:root[data-style="ethereal"] input[type="checkbox"] {
+  accent-color: var(--accent);
+}
+
+/* Sidebar & Right Inspector */
+:root[data-style="ethereal"] .sidebar-left,
+:root[data-style="ethereal"] .inspector-right {
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border-color: var(--border);
+}
+
+:root[data-style="ethereal"] .sidebar-header {
+  border-bottom-color: transparent;
+  padding: 12px 12px 8px;
+}
+
+:root[data-style="ethereal"] .mode-switch,
+:root[data-style="ethereal"] .layout-style-switch,
+:root[data-style="ethereal"] .hop-switch,
+:root[data-style="ethereal"] .graph-segmented-group {
+  background: color-mix(in oklch, var(--bg-canvas) 72%, transparent);
+  border: 1px solid var(--border);
+}
+
+:root[data-style="ethereal"] .mode-switch,
+:root[data-style="ethereal"] .layout-style-switch {
+  border-radius: 10px;
+}
+
+:root[data-style="ethereal"] .hop-switch,
+:root[data-style="ethereal"] .graph-segmented-group {
+  gap: 2px;
+  padding: 2px;
+  border-radius: 8px;
+}
+
+:root[data-style="ethereal"] .mode-tab,
+:root[data-style="ethereal"] .layout-style-btn,
+:root[data-style="ethereal"] .hop-btn,
+:root[data-style="ethereal"] .graph-seg-btn {
+  border: 1px solid transparent;
+  border-radius: 6px;
+  transition: background-color 0.16s var(--ease-out), color 0.16s var(--ease-out),
+    border-color 0.16s var(--ease-out), box-shadow 0.16s var(--ease-out);
+}
+
+:root[data-style="ethereal"] .mode-tab,
+:root[data-style="ethereal"] .layout-style-btn {
+  border-radius: 7px;
+}
+
+:root[data-style="ethereal"] .graph-seg-btn + .graph-seg-btn {
+  border-left-color: transparent;
+}
+
+:root[data-style="ethereal"] .mode-tab:hover,
+:root[data-style="ethereal"] .layout-style-btn:hover,
+:root[data-style="ethereal"] .hop-btn:hover,
+:root[data-style="ethereal"] .graph-seg-btn:hover {
+  color: var(--text-primary);
+  background: var(--bg-hover);
+}
+
+:root[data-style="ethereal"] .mode-tab.is-active,
+:root[data-style="ethereal"] .layout-style-btn.is-active,
+:root[data-style="ethereal"] .hop-btn.is-active,
+:root[data-style="ethereal"] .graph-seg-btn.is-active {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  border-color: var(--border);
+  font-weight: 600;
+  text-shadow: 0 0 12px var(--glow-text);
+  box-shadow: 0 1px 4px rgba(2, 6, 23, 0.2), inset 0 1px 0 var(--border-specular),
+    0 0 12px -4px var(--glow-accent);
+}
+
+:root[data-style="ethereal"] .mode-tab.is-active {
+  text-shadow: none;
+  box-shadow: 0 1px 3px rgba(2, 6, 23, 0.16), inset 0 1px 0 var(--border-specular-soft);
+}
+
+:root[data-style="ethereal"] .hop-btn.is-active,
+:root[data-style="ethereal"] .graph-seg-btn.is-active {
+  color: var(--accent);
+}
+
+:root[data-style="ethereal"] .nav-item.is-active,
+:root[data-style="ethereal"] .toc-item a.is-active {
+  background: linear-gradient(90deg, var(--bg-active), color-mix(in oklch, var(--bg-active) 35%, transparent));
+  text-shadow: 0 0 14px var(--glow-text);
+}
+
+:root[data-style="ethereal"] .route-title-text.is-active {
+  text-shadow: 0 0 14px var(--glow-text);
+}
+
+:root[data-style="ethereal"] .nav-item.is-active::before,
+:root[data-style="ethereal"] .toc-item a.is-active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 4px;
+  bottom: 4px;
+  width: 2.5px;
+  border-radius: 999px;
+  background: var(--accent);
+  box-shadow: 0 0 10px var(--glow-accent);
+}
+
+:root[data-style="ethereal"] .nav-item.is-active {
+  padding-left: 10px;
+}
+
+:root[data-style="ethereal"] .toc-list {
+  border-left: 1px solid var(--border);
+  padding-left: 6px;
+}
+
+:root[data-style="ethereal"] .toc-item a.is-active {
+  padding-left: 10px;
+}
+
+:root[data-style="ethereal"] .toc-item.level-3 a.is-active {
+  padding-left: 18px;
+}
+
+:root[data-style="ethereal"] .inspector-block + .inspector-block {
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+:root[data-style="ethereal"] .graph-canvas-wrap {
+  border-radius: 12px;
+  border-color: var(--border-specular);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), var(--shadow-sm);
+}
+
+/* Home View */
+:root[data-style="ethereal"] .home-hero {
+  padding: 32px 36px;
+  border-radius: 16px;
+  background: var(--aurora-hero), var(--surface-reader);
+  border-color: var(--border-specular);
+  box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+:root[data-style="ethereal"] .hero-kicker {
+  letter-spacing: 0.09em;
+  font-size: 0.74rem;
+  text-shadow: 0 0 14px var(--glow-text);
+}
+
+:root[data-style="ethereal"] .route-card-subtitle,
+:root[data-style="ethereal"] .btn-link-primary:hover {
+  text-shadow: 0 0 14px var(--glow-text);
+}
+
+:root[data-style="ethereal"] .home-hero h1,
+:root[data-style="ethereal"] .note-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+:root[data-style="ethereal"] .home-hero h1 {
+  font-size: clamp(2.05rem, 3.2vw, 2.65rem);
+  line-height: 1.12;
+}
+
+:root[data-style="ethereal"] .note-title {
+  font-size: clamp(1.9rem, 2.7vw, 2.4rem);
+  line-height: 1.16;
+}
+
+:root[data-style="ethereal"] .btn-primary {
+  background: linear-gradient(
+    180deg,
+    color-mix(in oklch, var(--accent) 92%, white 14%),
+    var(--accent)
+  );
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 4px 14px color-mix(in oklch, var(--accent) 26%, transparent);
+  transition: transform 0.18s var(--ease-out), filter 0.18s var(--ease-out), box-shadow 0.18s var(--ease-out);
+}
+
+:root[data-style="ethereal"] .btn-primary:hover {
+  background: linear-gradient(
+    180deg,
+    color-mix(in oklch, var(--accent-hover) 94%, white 10%),
+    var(--accent)
+  );
+  transform: translateY(-1px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 8px 20px color-mix(in oklch, var(--accent) 32%, transparent);
+}
+
+:root[data-style="ethereal"] .btn-secondary {
+  background: linear-gradient(
+    180deg,
+    color-mix(in oklch, var(--bg-elevated) 92%, transparent),
+    color-mix(in oklch, var(--bg-surface) 84%, transparent)
+  );
+  border-color: var(--border-strong);
+  box-shadow: inset 0 1px 0 var(--border-specular-soft), 0 2px 10px rgba(2, 6, 23, 0.12);
+  transition: transform 0.18s var(--ease-out), background-color 0.18s var(--ease-out),
+    border-color 0.18s var(--ease-out), box-shadow 0.18s var(--ease-out);
+}
+
+:root[data-style="ethereal"] .btn-secondary:hover {
+  background: var(--bg-elevated);
+  border-color: var(--accent-secondary-border);
+  transform: translateY(-1px);
+  box-shadow: inset 0 1px 0 var(--border-specular), var(--shadow-sm), 0 0 14px -5px var(--glow-secondary);
+}
+
+:root[data-style="ethereal"] .hero-stat-pill {
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: color-mix(in oklch, var(--bg-canvas) 62%, transparent);
+  border: 1px solid var(--border);
+  font-size: 0.8rem;
+}
+
+:root[data-style="ethereal"] .hero-stat-pill + .hero-stat-pill::before {
+  display: none;
+}
+
+:root[data-style="ethereal"] .route-card,
+:root[data-style="ethereal"] .area-card {
+  border-radius: 14px;
+  background: color-mix(in oklch, var(--bg-surface) 88%, transparent);
+  border-color: var(--border);
+  box-shadow: inset 0 1px 0 var(--border-specular-soft);
+}
+
+:root[data-style="ethereal"]:not([data-theme="light"]) .route-card {
+  border-color: color-mix(in oklch, var(--accent) 26%, var(--border));
+}
+
+:root[data-style="ethereal"]:not([data-theme="light"]) .area-card {
+  border-color: color-mix(in oklch, var(--area-color, var(--accent)) 32%, var(--border));
+}
+
+:root[data-style="ethereal"] .route-card:hover,
+:root[data-style="ethereal"] .area-card:hover {
+  border-color: color-mix(in oklch, var(--accent-secondary) 52%, var(--accent-border));
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm), inset 0 1px 0 var(--border-specular), 0 0 18px -8px var(--glow-secondary);
+}
+
+:root[data-style="ethereal"]:not([data-theme="light"]) .area-card:hover {
+  border-color: color-mix(in oklch, var(--area-color, var(--accent)) 68%, var(--border-strong));
+  box-shadow: var(--shadow-sm), inset 0 1px 0 var(--border-specular),
+    0 0 20px -8px color-mix(in oklch, var(--area-color, var(--accent)) 58%, transparent);
+}
+
+:root[data-style="ethereal"] .route-card h3,
+:root[data-style="ethereal"] .area-card-header h3 {
+  letter-spacing: -0.015em;
+}
+
+:root[data-style="ethereal"] .block-chip {
+  border-radius: 6px;
+  background: color-mix(in oklch, var(--bg-canvas) 70%, transparent);
+}
+
+/* Editorial Reader, Callouts & Code (Phase 3) */
+:root[data-style="ethereal"] .note-container {
+  background: var(--surface-reader);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: clamp(24px, 3vw, 38px) clamp(22px, 3.6vw, 44px);
+  box-shadow: var(--shadow-sm);
+}
+
+:root[data-style="ethereal"] .note-header {
+  margin-bottom: 28px;
+  padding-bottom: 18px;
+  border-bottom-color: var(--border);
+}
+
+:root[data-style="ethereal"] .area-pill,
+:root[data-style="ethereal"] .route-pill {
+  background: color-mix(in oklch, var(--bg-surface) 80%, transparent);
+  border-color: var(--border);
+  box-shadow: inset 0 1px 0 var(--border-specular-soft);
+  font-variant-numeric: tabular-nums;
+  transition: background-color 0.16s var(--ease-out), border-color 0.16s var(--ease-out),
+    color 0.16s var(--ease-out), transform 0.16s var(--ease-out);
+}
+
+:root[data-style="ethereal"] .route-pill:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent);
+  text-shadow: 0 0 12px var(--glow-text);
+  box-shadow: inset 0 1px 0 var(--border-specular-soft), 0 0 14px -3px var(--glow-accent);
+  transform: translateY(-1px);
+}
+
+:root[data-style="ethereal"] .meta-details-card {
+  border-radius: 10px;
+  background: var(--bg-surface);
+  border-color: var(--border);
+  font-variant-numeric: tabular-nums;
+}
+
+:root[data-style="ethereal"] .prereq-chip {
+  border-radius: 999px;
+  padding: 2px 10px;
+  background: var(--accent-secondary-soft);
+  border-color: var(--accent-secondary-border);
+  color: var(--accent-secondary);
+  box-shadow: inset 0 1px 0 var(--border-specular-soft);
+}
+
+:root[data-style="ethereal"] .prereq-chip:hover {
+  background: color-mix(in oklch, var(--accent-secondary) 22%, transparent);
+  text-shadow: 0 0 12px var(--glow-secondary);
+  box-shadow: inset 0 1px 0 var(--border-specular-soft), 0 0 14px -3px var(--glow-secondary);
+}
+
+:root[data-style="ethereal"] .kb-prose a.wikilink:hover {
+  text-shadow: 0 0 12px var(--glow-text);
+}
+
+:root[data-style="ethereal"] .rel-badge.rel-prerequisite {
+  background: var(--accent-secondary-soft);
+  border-color: var(--accent-secondary-border);
+  color: var(--accent-secondary);
+  box-shadow: none;
+}
+
+:root[data-style="ethereal"] .kb-prose {
+  line-height: 1.75;
+}
+
+:root[data-style="ethereal"] .kb-prose h2 {
+  margin: 2.4rem 0 0.85rem;
+  padding-bottom: 0.45rem;
+  border-bottom: none;
+  position: relative;
+  letter-spacing: -0.015em;
+}
+
+:root[data-style="ethereal"] .kb-prose h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    var(--accent-border-soft),
+    color-mix(in oklch, var(--accent-secondary) 48%, transparent) 38%,
+    var(--border) 68%,
+    transparent
+  );
+}
+
+:root[data-style="ethereal"] .kb-prose h3 {
+  margin: 1.7rem 0 0.6rem;
+  letter-spacing: -0.01em;
+}
+
+:root[data-style="ethereal"] .callout {
+  border-radius: 10px;
+  padding: 14px 16px;
+  border: 1px solid color-mix(in oklch, var(--callout-color) 24%, transparent);
+  border-left: 2.5px solid var(--callout-color);
+  box-shadow: -3px 0 14px -6px color-mix(in oklch, var(--callout-color) 42%, transparent);
+}
+
+:root[data-style="ethereal"] .callout-title {
+  letter-spacing: 0.01em;
+  margin-bottom: 6px;
+}
+
+:root[data-style="ethereal"] .kb-prose .kb-code-block {
+  border-radius: 12px;
+  border-color: var(--border);
+  box-shadow: inset 0 1px 0 var(--border-specular-soft);
+}
+
+:root[data-style="ethereal"] .kb-prose > pre {
+  border-radius: 12px;
+  padding: 16px 18px;
+  border-color: var(--border);
+}
+
+:root[data-style="ethereal"] .mermaid-host {
+  border-radius: 12px;
+  padding: 16px;
+  background: var(--bg-surface);
+  border-color: var(--border);
+}
+
+:root[data-style="ethereal"] .note-pager {
+  margin-top: 44px;
+  padding-top: 22px;
+}
+
+:root[data-style="ethereal"] .pager-context {
+  font-variant-numeric: tabular-nums;
+}
+
+:root[data-style="ethereal"] .pager-card {
+  border-radius: 12px;
+  padding: 14px 16px;
+  background: color-mix(in oklch, var(--bg-surface) 80%, transparent);
+  border-color: var(--border);
+}
+
+:root[data-style="ethereal"] .pager-card:hover {
+  border-color: var(--accent-border);
+  background: var(--bg-elevated);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm), 0 0 16px -6px var(--glow-accent);
+}
+
+:root[data-style="ethereal"] .pager-card:hover .pager-dir {
+  color: var(--accent);
+  text-shadow: 0 0 12px var(--glow-text);
+}
+
+/* Overlays, Modals & Graph UI (Phase 3) */
+:root[data-style="ethereal"] .layout-popover,
+:root[data-style="ethereal"] .hovercard,
+:root[data-style="ethereal"] .graph-settings-drawer {
+  background: color-mix(in oklch, var(--bg-elevated) 95%, transparent);
+  backdrop-filter: blur(12px) saturate(125%);
+  -webkit-backdrop-filter: blur(12px) saturate(125%);
+  border-color: var(--border-strong);
+  border-radius: 14px;
+}
+
+:root[data-style="ethereal"] dialog:modal {
+  background: var(--surface-glass);
+  backdrop-filter: blur(14px) saturate(130%);
+  -webkit-backdrop-filter: blur(14px) saturate(130%);
+  border-color: var(--border-specular);
+  border-radius: 14px;
+}
+
+:root[data-style="ethereal"] .graph-legend,
+:root[data-style="ethereal"] .graph-local-legend,
+:root[data-style="ethereal"] .graph-local-empty-hint,
+:root[data-style="ethereal"] .graph-canvas-controls {
+  background: var(--surface-glass);
+  backdrop-filter: blur(12px) saturate(135%);
+  -webkit-backdrop-filter: blur(12px) saturate(135%);
+  border-color: var(--border-specular);
+  border-radius: 10px;
+}
+
+:root[data-style="ethereal"] .graph-local-legend,
+:root[data-style="ethereal"] .graph-local-empty-hint,
+:root[data-style="ethereal"] .graph-canvas-controls.is-compact {
+  border-radius: 8px;
+}
+
+:root[data-style="ethereal"] .area-filter-pill {
+  padding: 4px 10px;
+  border-color: var(--border);
+  background: color-mix(in oklch, var(--bg-surface) 45%, transparent);
+  opacity: 0.72;
+  transition: background-color 0.16s var(--ease-out), border-color 0.16s var(--ease-out),
+    color 0.16s var(--ease-out), opacity 0.16s var(--ease-out), box-shadow 0.16s var(--ease-out);
+}
+
+:root[data-style="ethereal"] .area-filter-pill:hover {
+  opacity: 0.96;
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+  background: var(--bg-hover);
+}
+
+:root[data-style="ethereal"] .area-filter-pill.is-active {
+  opacity: 1;
+  background: var(--bg-elevated);
+  border-color: var(--border-specular);
+  box-shadow: inset 0 1px 0 var(--border-specular-soft), 0 1px 4px rgba(2, 6, 23, 0.16),
+    0 0 12px -4px var(--glow-accent);
+}
+
+:root[data-style="ethereal"] .area-filter-pill.is-pinned {
+  border-color: var(--accent-border);
+  box-shadow: inset 0 1px 0 var(--border-specular-soft), 0 0 14px -3px var(--glow-accent);
+}
+
+:root[data-style="ethereal"] .graph-inline-reset {
+  padding: 2px 7px;
+  border-radius: 999px;
+  transition: background-color 0.16s var(--ease-out), color 0.16s var(--ease-out);
+}
+
+:root[data-style="ethereal"] .route-section-toggle,
+:root[data-style="ethereal"] .nav-group-toggle,
+:root[data-style="ethereal"] .route-map-link,
+:root[data-style="ethereal"] .backlink-item {
+  border-radius: 8px;
+  transition: background-color 0.16s var(--ease-out), color 0.16s var(--ease-out);
+}
+
+:root[data-style="ethereal"] .palette-item {
+  position: relative;
+  border-radius: 9px;
+  transition: background-color 0.14s var(--ease-out);
+}
+
+:root[data-style="ethereal"] .palette-item.is-selected {
+  background: linear-gradient(90deg, var(--bg-active), color-mix(in oklch, var(--bg-active) 35%, transparent));
+}
+
+:root[data-style="ethereal"] .palette-item.is-selected .palette-item-title {
+  color: var(--accent);
+  text-shadow: 0 0 14px var(--glow-text);
+}
+
+:root[data-style="ethereal"] .palette-item.is-selected::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 7px;
+  bottom: 7px;
+  width: 2.5px;
+  border-radius: 999px;
+  background: var(--accent);
+  box-shadow: 0 0 10px var(--glow-accent);
+}

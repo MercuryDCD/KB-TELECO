@@ -1,0 +1,17 @@
+{
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "assets",
+  "userIgnoreFilters": [
+    "_templates/",
+    "web/",
+    ".github/"
+  ],
+  "readableLineLength": false,
+  "propertiesInDocument": "visible",
+  "foldHeading": true,
+  "foldIndent": true,
+  "showInlineTitle": false,
+  "showLineNumber": false
+}
