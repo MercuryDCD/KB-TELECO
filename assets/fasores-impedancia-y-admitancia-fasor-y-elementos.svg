@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430">
+  <defs>
+    <marker id="arrowSky" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowAmber" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#34d399"/>
+    </marker>
+    <marker id="arrowMuted" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="430" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Fasor Rotatorio, Desfase en R, L, C e Impedancia Compleja Z(jω)</text>
+
+  <!-- Panel Izquierdo: Plano Complejo -->
+  <rect x="24" y="52" width="420" height="354" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="234" y="78" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">1. Plano Complejo del Fasor Rotatorio X·e^(jωt)</text>
+
+  <!-- Ejes y circulo -->
+  <circle cx="195" cy="195" r="82" fill="none" stroke="#30363d" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="85" y1="195" x2="325" y2="195" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrowMuted)"/>
+  <line x1="195" y1="295" x2="195" y2="104" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrowMuted)"/>
+  <text x="330" y="199" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Re</text>
+  <text x="195" y="99" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Im</text>
+
+  <!-- Fasor en t=0 (30 deg) -->
+  <line x1="195" y1="195" x2="262" y2="156" stroke="#38bdf8" stroke-width="2.6" marker-end="url(#arrowSky)"/>
+  <text x="275" y="156" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">X = Aₘe^(jφ)  (t = 0)</text>
+
+  <!-- Arco fase phi -->
+  <path d="M 227 195 A 32 32 0 0 0 223 179" fill="none" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="234" y="189" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">φ</text>
+
+  <!-- Fasor rotado en t1 (72 deg) -->
+  <line x1="195" y1="195" x2="219" y2="120" stroke="#fbbf24" stroke-width="2.6" marker-end="url(#arrowAmber)"/>
+  <text x="228" y="120" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">X·e^(jωt)</text>
+
+  <!-- Arco velocidad angular omega -->
+  <path d="M 244 166 A 56 56 0 0 0 214 142" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-dasharray="3 2" marker-end="url(#arrowAmber)"/>
+  <text x="245" y="144" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">ω</text>
+
+  <!-- Proyeccion al eje real -->
+  <line x1="220" y1="120" x2="220" y2="195" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <circle cx="220" cy="195" r="4" fill="#34d399"/>
+  <text x="195" y="313" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Proyección real: x(t) = Re[X·e^(jωt)] = Aₘcos(ωt + φ)</text>
+
+  <!-- Caja resumen desfases -->
+  <rect x="40" y="326" width="388" height="66" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="234" y="346" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Desfase entre V y I (convenio pasivo)</text>
+  <text x="54" y="366" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">• R: φᵥ = φᵢ (en fase)</text>
+  <text x="236" y="366" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">• L: φᵥ = φᵢ + π/2 (+90°)</text>
+  <text x="54" y="383" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">• C: φᵥ = φᵢ − π/2 (−90°, corriente adelantada)</text>
+
+  <!-- Panel Derecho: Impedancia y Admitancia -->
+  <rect x="460" y="52" width="436" height="354" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="678" y="78" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">2. Operador jω, Triángulo de Impedancia y Elementos</text>
+
+  <!-- Caja operadores -->
+  <rect x="478" y="92" width="400" height="44" rx="8" fill="#161b22" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="678" y="119" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">En RPS:   d/dt  ⟷  jω       |       ∫ dt  ⟷  1 / (jω)</text>
+
+  <!-- Triangulo de impedancia -->
+  <line x1="494" y1="264" x2="624" y2="264" stroke="#38bdf8" stroke-width="2.6"/>
+  <line x1="624" y1="264" x2="624" y2="174" stroke="#fbbf24" stroke-width="2.6"/>
+  <line x1="494" y1="264" x2="624" y2="174" stroke="#34d399" stroke-width="2.8" marker-end="url(#arrowGreen)"/>
+  <rect x="614" y="254" width="10" height="10" fill="none" stroke="#94a3b8" stroke-width="1.2"/>
+  <path d="M 528 264 A 34 34 0 0 0 522 245" fill="none" stroke="#e6edf3" stroke-width="1.4"/>
+  <text x="536" y="256" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">θ_Z</text>
+  <text x="559" y="282" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">R(ω) (Resistencia)</text>
+  <text x="632" y="222" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">jX(ω)</text>
+  <text x="632" y="238" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">(Reactancia)</text>
+  <text x="530" y="202" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Z(jω) = R + jX</text>
+
+  <!-- Tabla de elementos Z e Y -->
+  <rect x="698" y="152" width="182" height="134" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="789" y="172" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">Z (Ω)  y  Y = 1/Z (S)</text>
+  <line x1="708" y1="180" x2="870" y2="180" stroke="#30363d" stroke-width="1"/>
+  <text x="708" y="202" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">R:  Z = R   |   Y = 1/R</text>
+  <text x="708" y="234" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">L:  Z = jωL  |  Y = −j/(ωL)</text>
+  <text x="708" y="266" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">C:  Z = −j/(ωC)  |  Y = jωC</text>
+
+  <!-- Caja inferior -->
+  <rect x="478" y="302" width="400" height="90" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="678" y="324" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Relación Impedancia-Admitancia (Inmitancias)</text>
+  <text x="678" y="346" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12">Z(jω) = V / I = R + jX      ⟷      Y(jω) = I / V = 1/Z = G + jB</text>
+  <text x="678" y="368" text-anchor="middle" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Atención: si X ≠ 0, entonces G = R/(R²+X²) ≠ 1/R</text>
+  <text x="678" y="384" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Si hay varias frecuencias ω₁ ≠ ω₂, resuelve por superposición en el tiempo.</text>
+</svg>

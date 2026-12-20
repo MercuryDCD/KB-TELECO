@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 480" width="920" height="480">
+  <rect width="920" height="480" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Modelos Equivalentes de Bobina y Condensador (t = 0⁺ frente a t → ∞)</text>
+
+  <!-- Panel Izquierdo: t = 0+ -->
+  <rect x="24" y="54" width="534" height="402" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="291" y="80" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">1. En el instante de conmutación t = 0⁺ (i_L y v_C continuas)</text>
+
+  <!-- Fila 1: Bobina descargada -->
+  <rect x="40" y="96" width="502" height="78" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="54" y="114" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Bobina sin energía inicial: i_L(0⁻) = 0</text>
+  <circle cx="72" cy="146" r="3.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="75" y1="146" x2="100" y2="146" stroke="#e6edf3" stroke-width="2"/>
+  <path d="M 100 146 C 100 132, 114 132, 114 146 C 114 132, 128 132, 128 146 C 128 132, 142 132, 142 146 C 142 132, 156 132, 156 146" fill="none" stroke="#38bdf8" stroke-width="2.2"/>
+  <line x1="156" y1="146" x2="180" y2="146" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="183" cy="146" r="3.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <text x="128" y="128" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">L</text>
+  <!-- Flecha implicación -->
+  <line x1="208" y1="146" x2="250" y2="146" stroke="#38bdf8" stroke-width="2.4"/>
+  <polygon points="248,140 260,146 248,152" fill="#38bdf8"/>
+  <!-- Circuito abierto -->
+  <circle cx="290" cy="146" r="4" fill="#161b22" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="378" cy="146" r="4" fill="#161b22" stroke="#38bdf8" stroke-width="2"/>
+  <text x="334" y="150" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">i_L(0⁺) = 0</text>
+  <text x="410" y="150" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Circuito abierto</text>
+
+  <!-- Fila 2: Bobina cargada -->
+  <rect x="40" y="184" width="502" height="78" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="54" y="202" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Bobina con corriente inicial: i_L(0⁻) = I₀</text>
+  <circle cx="72" cy="234" r="3.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="75" y1="234" x2="100" y2="234" stroke="#34d399" stroke-width="2.2"/>
+  <polygon points="88,229 97,234 88,239" fill="#34d399"/>
+  <text x="86" y="222" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">I₀</text>
+  <path d="M 100 234 C 100 220, 114 220, 114 234 C 114 220, 128 220, 128 234 C 128 220, 142 220, 142 234 C 142 220, 156 220, 156 234" fill="none" stroke="#38bdf8" stroke-width="2.2"/>
+  <line x1="156" y1="234" x2="180" y2="234" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="183" cy="234" r="3.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <text x="128" y="216" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">L</text>
+  <line x1="208" y1="234" x2="250" y2="234" stroke="#34d399" stroke-width="2.4"/>
+  <polygon points="248,228 260,234 248,240" fill="#34d399"/>
+  <!-- Fuente corriente I0 -->
+  <circle cx="290" cy="234" r="3.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="294" y1="234" x2="314" y2="234" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="326" cy="234" r="12" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <circle cx="342" cy="234" r="12" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <line x1="354" y1="234" x2="374" y2="234" stroke="#34d399" stroke-width="2.2"/>
+  <polygon points="362,229 371,234 362,239" fill="#34d399"/>
+  <circle cx="378" cy="234" r="3.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <text x="334" y="216" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">I₀</text>
+  <text x="410" y="230" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Fuente de corriente</text>
+  <text x="410" y="246" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11">i_L(0⁺) = I₀</text>
+
+  <!-- Fila 3: Condensador descargado -->
+  <rect x="40" y="272" width="502" height="78" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="54" y="290" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Condensador sin energía inicial: v_C(0⁻) = 0</text>
+  <circle cx="72" cy="322" r="3.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="75" y1="322" x2="122" y2="322" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="122" y1="306" x2="122" y2="338" stroke="#fbbf24" stroke-width="2.5"/>
+  <line x1="134" y1="306" x2="134" y2="338" stroke="#fbbf24" stroke-width="2.5"/>
+  <line x1="134" y1="322" x2="180" y2="322" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="183" cy="322" r="3.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <text x="148" y="313" text-anchor="start" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">C</text>
+  <line x1="208" y1="322" x2="250" y2="322" stroke="#fbbf24" stroke-width="2.4"/>
+  <polygon points="248,316 260,322 248,328" fill="#fbbf24"/>
+  <!-- Cortocircuito -->
+  <circle cx="290" cy="322" r="4" fill="#161b22" stroke="#fbbf24" stroke-width="2"/>
+  <line x1="294" y1="322" x2="374" y2="322" stroke="#fbbf24" stroke-width="2.6"/>
+  <circle cx="378" cy="322" r="4" fill="#161b22" stroke="#fbbf24" stroke-width="2"/>
+  <text x="334" y="312" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">v_C(0⁺) = 0</text>
+  <text x="410" y="326" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Cortocircuito</text>
+
+  <!-- Fila 4: Condensador cargado -->
+  <rect x="40" y="360" width="502" height="84" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="54" y="378" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Condensador con tensión inicial: v_C(0⁻) = V₀</text>
+  <circle cx="72" cy="408" r="3.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="75" y1="408" x2="122" y2="408" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="122" y1="392" x2="122" y2="424" stroke="#fbbf24" stroke-width="2.5"/>
+  <line x1="134" y1="392" x2="134" y2="424" stroke="#fbbf24" stroke-width="2.5"/>
+  <line x1="134" y1="408" x2="180" y2="408" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="183" cy="408" r="3.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <text x="106" y="400" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+</text>
+  <text x="142" y="400" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">−</text>
+  <text x="128" y="437" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">V₀</text>
+  <line x1="208" y1="408" x2="250" y2="408" stroke="#fbbf24" stroke-width="2.4"/>
+  <polygon points="248,402 260,408 248,414" fill="#fbbf24"/>
+  <!-- Fuente tension V0 -->
+  <circle cx="290" cy="408" r="3.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="294" y1="408" x2="319" y2="408" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="334" cy="408" r="15" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="325" y="412" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">+</text>
+  <text x="342" y="412" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">−</text>
+  <line x1="349" y1="408" x2="374" y2="408" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="378" cy="408" r="3.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <text x="334" y="388" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">V₀</text>
+  <text x="410" y="404" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Fuente de tensión</text>
+  <text x="410" y="420" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11">v_C(0⁺) = V₀</text>
+
+  <!-- Panel Derecho Arriba: t -> inf -->
+  <rect x="574" y="54" width="322" height="226" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="735" y="80" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">2. Continua estable (t → ∞)</text>
+  <text x="735" y="98" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Las derivadas temporales se anulan</text>
+
+  <!-- Bobina t->inf -->
+  <rect x="590" y="114" width="290" height="72" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="604" y="132" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">Bobina L: di/dt = 0 ⇒ v_L = 0</text>
+  <circle cx="614" cy="158" r="3" fill="#161b22" stroke="#e6edf3" stroke-width="1.8"/>
+  <path d="M 617 158 L 630 158 C 630 146, 642 146, 642 158 C 642 146, 654 146, 654 158 C 654 146, 666 146, 666 158 L 678 158" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="681" cy="158" r="3" fill="#161b22" stroke="#e6edf3" stroke-width="1.8"/>
+  <line x1="696" y1="158" x2="722" y2="158" stroke="#34d399" stroke-width="2.2"/>
+  <polygon points="720,153 730,158 720,163" fill="#34d399"/>
+  <circle cx="744" cy="158" r="3.5" fill="#161b22" stroke="#34d399" stroke-width="2"/>
+  <line x1="748" y1="158" x2="806" y2="158" stroke="#34d399" stroke-width="2.5"/>
+  <circle cx="810" cy="158" r="3.5" fill="#161b22" stroke="#34d399" stroke-width="2"/>
+  <text x="822" y="162" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Corto</text>
+
+  <!-- Condensador t->inf -->
+  <rect x="590" y="196" width="290" height="72" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="604" y="214" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">Condensador C: dv/dt = 0 ⇒ i_C = 0</text>
+  <circle cx="614" cy="240" r="3" fill="#161b22" stroke="#e6edf3" stroke-width="1.8"/>
+  <line x1="617" y1="240" x2="642" y2="240" stroke="#e6edf3" stroke-width="1.8"/>
+  <line x1="642" y1="228" x2="642" y2="252" stroke="#fbbf24" stroke-width="2.2"/>
+  <line x1="652" y1="228" x2="652" y2="252" stroke="#fbbf24" stroke-width="2.2"/>
+  <line x1="652" y1="240" x2="678" y2="240" stroke="#e6edf3" stroke-width="1.8"/>
+  <circle cx="681" cy="240" r="3" fill="#161b22" stroke="#e6edf3" stroke-width="1.8"/>
+  <line x1="696" y1="240" x2="722" y2="240" stroke="#fbbf24" stroke-width="2.2"/>
+  <polygon points="720,235 730,240 720,245" fill="#fbbf24"/>
+  <circle cx="744" cy="240" r="3.5" fill="#161b22" stroke="#fbbf24" stroke-width="2"/>
+  <circle cx="810" cy="240" r="3.5" fill="#161b22" stroke="#fbbf24" stroke-width="2"/>
+  <text x="822" y="244" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Abierto</text>
+
+  <!-- Panel Derecho Abajo: Escalon u(t) -->
+  <rect x="574" y="294" width="322" height="162" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="735" y="318" text-anchor="middle" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">3. Interruptor ≡ Escalón unidad u(t)</text>
+  <!-- Interruptor -->
+  <circle cx="604" cy="370" r="3.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="607" y1="370" x2="638" y2="352" stroke="#a78bfa" stroke-width="2.2"/>
+  <path d="M 624 350 A 22 22 0 0 1 638 364" fill="none" stroke="#34d399" stroke-width="1.8"/>
+  <polygon points="634,363 640,367 641,360" fill="#34d399"/>
+  <circle cx="650" cy="370" r="3.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <text x="627" y="394" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Cierra en t = t₀</text>
+  <!-- Grafica u(t-t0) -->
+  <line x1="714" y1="420" x2="862" y2="420" stroke="#94a3b8" stroke-width="1.6"/>
+  <polygon points="860,416 869,420 860,424" fill="#94a3b8"/>
+  <line x1="734" y1="432" x2="734" y2="342" stroke="#94a3b8" stroke-width="1.6"/>
+  <polygon points="730,344 734,335 738,344" fill="#94a3b8"/>
+  <polyline points="718,420 776,420 776,366 854,366" fill="none" stroke="#a78bfa" stroke-width="2.6"/>
+  <text x="776" y="435" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11">t₀</text>
+  <text x="726" y="370" text-anchor="end" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">1</text>
+  <text x="816" y="358" text-anchor="middle" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">u(t − t₀)</text>
+</svg>

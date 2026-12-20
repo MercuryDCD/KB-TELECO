@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420">
+  <defs>
+    <marker id="arrow-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb7185"/>
+    </marker>
+  </defs>
+
+  <rect width="880" height="420" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="440" y="34" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Convenio de Referencia Asociado y Elementos Lineales</text>
+
+  <!-- Panel Izquierdo: Convenio de Referencia -->
+  <rect x="24" y="54" width="380" height="342" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="214" y="82" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">1. Sentido de Referencia Asociado</text>
+
+  <!-- Caso Pasivo -->
+  <text x="115" y="114" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Absorbe energía (p = v·i)</text>
+  <line x1="115" y1="130" x2="115" y2="170" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="115" cy="130" r="4" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="115" y1="135" x2="115" y2="162" stroke="#34d399" stroke-width="2.5" marker-end="url(#arrow-emerald)"/>
+  <text x="130" y="156" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">i(t)</text>
+  <text x="95" y="142" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">+</text>
+  <rect x="93" y="170" width="44" height="72" rx="4" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="115" y="211" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="13">Rama</text>
+  <line x1="115" y1="242" x2="115" y2="282" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="115" cy="282" r="4" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <text x="95" y="280" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">−</text>
+  <line x1="72" y1="274" x2="72" y2="140" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow-amber)"/>
+  <text x="46" y="212" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">v(t)</text>
+  <text x="115" y="312" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">i(t) entra por el polo +</text>
+  <text x="115" y="330" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12">p(t) &gt; 0: consume potencia</text>
+
+  <!-- Divisor -->
+  <line x1="214" y1="100" x2="214" y2="376" stroke="#30363d" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Caso Activo -->
+  <text x="310" y="114" text-anchor="middle" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Entrega energía (p = v·i)</text>
+  <line x1="310" y1="130" x2="310" y2="170" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="310" cy="130" r="4" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="310" y1="164" x2="310" y2="138" stroke="#fb7185" stroke-width="2.5" marker-end="url(#arrow-rose)"/>
+  <text x="325" y="156" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">i(t)</text>
+  <text x="290" y="142" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">+</text>
+  <rect x="288" y="170" width="44" height="72" rx="4" fill="#292524" stroke="#fb7185" stroke-width="2"/>
+  <text x="310" y="211" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="13">Fuente</text>
+  <line x1="310" y1="242" x2="310" y2="282" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="310" cy="282" r="4" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <text x="290" y="280" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">−</text>
+  <line x1="268" y1="274" x2="268" y2="140" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow-amber)"/>
+  <text x="242" y="212" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">v(t)</text>
+  <text x="310" y="312" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">i(t) sale por el polo +</text>
+  <text x="310" y="330" text-anchor="middle" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="12">p(t) &gt; 0: suministra potencia</text>
+
+  <text x="214" y="372" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Flecha de v(t) apunta al terminal + (notación IACR)</text>
+
+  <!-- Panel Derecho: Relaciones entre magnitudes y R, L, C -->
+  <rect x="424" y="54" width="432" height="342" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="640" y="82" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">2. Mapa de Variables y Elementos Pasivos</text>
+
+  <rect x="580" y="102" width="120" height="38" rx="18" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>
+  <text x="640" y="126" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Carga q(t)</text>
+
+  <rect x="444" y="200" width="126" height="40" rx="18" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <text x="507" y="225" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Corriente i(t)</text>
+
+  <rect x="710" y="200" width="126" height="40" rx="18" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="773" y="225" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Tensión v(t)</text>
+
+  <rect x="572" y="302" width="136" height="38" rx="18" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="640" y="326" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Flujo φ(t)</text>
+
+  <path d="M 578 124 Q 508 140 504 194" fill="none" stroke="#a78bfa" stroke-width="1.8" marker-end="url(#arrow-sky)"/>
+  <text x="480" y="150" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12">i = dq/dt</text>
+
+  <path d="M 702 124 Q 770 140 774 194" fill="none" stroke="#fbbf24" stroke-width="1.8"/>
+  <text x="790" y="150" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">q = C·v</text>
+
+  <path d="M 504 244 Q 512 298 566 318" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="484" y="294" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">φ = L·i</text>
+
+  <path d="M 712 318 Q 772 298 776 246" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-sky)"/>
+  <text x="794" y="294" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12">v = dφ/dt</text>
+
+  <line x1="576" y1="220" x2="704" y2="220" stroke="#34d399" stroke-width="2.2"/>
+  <text x="640" y="208" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">R: v = R·i</text>
+  <text x="640" y="242" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11">C: i = C·dv/dt</text>
+  <text x="640" y="258" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11">L: v = L·di/dt</text>
+
+  <text x="640" y="370" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">R disipa potencia · L guarda campo magnético · C guarda campo eléctrico</text>
+</svg>

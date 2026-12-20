@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430">
+  <defs>
+    <marker id="arrowSky" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowAmber" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#34d399"/>
+    </marker>
+    <marker id="arrowRose" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#fb7185"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="430" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Equivalentes de Thévenin y Norton en Bornes</text>
+
+  <!-- Panel Superior: Red lineal -> Thevenin <-> Norton -->
+  <rect x="24" y="52" width="872" height="176" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="460" y="76" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">1. Sustitución del Circuito Fuente Lineal manteniendo v(t) e i(t) sobre la Carga</text>
+
+  <!-- Circuito Fuente + Carga -->
+  <rect x="38" y="102" width="100" height="96" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="88" y="144" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Circuito</text>
+  <text x="88" y="162" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Fuente</text>
+  <text x="88" y="180" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">(lineal)</text>
+
+  <line x1="138" y1="124" x2="224" y2="124" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="138" y1="180" x2="224" y2="180" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="146" y1="124" x2="172" y2="124" stroke="#34d399" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <text x="160" y="112" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">i(t)</text>
+  <circle cx="212" cy="124" r="4" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="212" cy="180" r="4" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="168" y1="172" x2="168" y2="132" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrowSky)"/>
+  <text x="176" y="157" text-anchor="start" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">v(t)</text>
+
+  <rect x="224" y="110" width="72" height="82" rx="8" fill="#161b22" stroke="#94a3b8" stroke-width="1.6"/>
+  <text x="260" y="155" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">Carga</text>
+
+  <!-- Flecha a Thevenin -->
+  <line x1="306" y1="150" x2="334" y2="150" stroke="#fbbf24" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+
+  <!-- Modelo Thevenin -->
+  <rect x="346" y="94" width="248" height="118" rx="8" fill="#161b22" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="470" y="112" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Thévenin: v(t) = V_TH(t) − R_TH·i(t)</text>
+  <line x1="398" y1="132" x2="398" y2="142" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="398" cy="158" r="15" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+  <text x="398" y="154" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">+</text>
+  <text x="398" y="168" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">−</text>
+  <text x="378" y="162" text-anchor="end" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">V_TH</text>
+  <line x1="398" y1="173" x2="398" y2="192" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="398" y1="132" x2="426" y2="132" stroke="#e6edf3" stroke-width="2"/>
+  <path d="M 426 132 L 432 125 L 439 139 L 446 125 L 453 139 L 460 125 L 467 139 L 473 132 L 516 132" fill="none" stroke="#e6edf3" stroke-width="2"/>
+  <text x="450" y="149" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">R_TH</text>
+  <line x1="398" y1="192" x2="516" y2="192" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="500" cy="132" r="4" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="500" cy="192" r="4" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <rect x="516" y="122" width="62" height="78" rx="6" fill="#0d1117" stroke="#94a3b8" stroke-width="1.4"/>
+  <text x="547" y="165" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Carga</text>
+
+  <!-- Doble flecha Thevenin <-> Norton -->
+  <line x1="600" y1="150" x2="626" y2="150" stroke="#34d399" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <line x1="628" y1="160" x2="602" y2="160" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrowAmber)"/>
+
+  <!-- Modelo Norton -->
+  <rect x="636" y="94" width="248" height="118" rx="8" fill="#161b22" stroke="#34d399" stroke-width="1.4"/>
+  <text x="760" y="112" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">Norton: i(t) = I_N(t) − v(t)/R_N</text>
+  <line x1="682" y1="132" x2="682" y2="144" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="682" cy="155" r="11" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <circle cx="682" cy="171" r="11" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <line x1="682" y1="178" x2="682" y2="150" stroke="#34d399" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+  <text x="665" y="166" text-anchor="end" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">I_N</text>
+  <line x1="682" y1="182" x2="682" y2="192" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="682" y1="132" x2="804" y2="132" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="682" y1="192" x2="804" y2="192" stroke="#e6edf3" stroke-width="2"/>
+  <path d="M 736 132 L 736 140 L 744 145 L 728 152 L 744 159 L 728 166 L 744 173 L 728 180 L 736 184 L 736 192" fill="none" stroke="#e6edf3" stroke-width="2"/>
+  <text x="751" y="166" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">R_N</text>
+  <circle cx="788" cy="132" r="4" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="788" cy="192" r="4" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <rect x="804" y="122" width="62" height="78" rx="6" fill="#0d1117" stroke="#94a3b8" stroke-width="1.4"/>
+  <text x="835" y="165" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Carga</text>
+
+  <!-- Panel Inferior: Tres ensayos en bornes -->
+  <rect x="24" y="242" width="872" height="168" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="460" y="266" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">2. Ensayos en Bornes para Obtener los Parámetros (R_TH = R_N)</text>
+
+  <!-- Ensayo 1: Circuito Abierto -->
+  <rect x="42" y="282" width="262" height="114" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="173" y="302" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">A) Circuito Abierto (i = 0)</text>
+  <rect x="64" y="318" width="88" height="60" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="108" y="346" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Circuito</text>
+  <text x="108" y="362" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Fuente</text>
+  <line x1="152" y1="330" x2="196" y2="330" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="152" y1="366" x2="196" y2="366" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="200" cy="330" r="4" fill="#161b22" stroke="#fbbf24" stroke-width="2"/>
+  <circle cx="200" cy="366" r="4" fill="#161b22" stroke="#fbbf24" stroke-width="2"/>
+  <line x1="216" y1="362" x2="216" y2="334" stroke="#fbbf24" stroke-width="1.8" marker-end="url(#arrowAmber)"/>
+  <text x="226" y="352" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">V_TH = v_OC</text>
+
+  <!-- Ensayo 2: Cortocircuito -->
+  <rect x="329" y="282" width="262" height="114" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="460" y="302" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">B) Cortocircuito (v = 0)</text>
+  <rect x="351" y="318" width="88" height="60" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="395" y="346" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Circuito</text>
+  <text x="395" y="362" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Fuente</text>
+  <line x1="439" y1="330" x2="492" y2="330" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="439" y1="366" x2="492" y2="366" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="492" y1="330" x2="492" y2="366" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="452" y1="330" x2="478" y2="330" stroke="#34d399" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <circle cx="492" cy="330" r="3.5" fill="#161b22" stroke="#34d399" stroke-width="2"/>
+  <circle cx="492" cy="366" r="3.5" fill="#161b22" stroke="#34d399" stroke-width="2"/>
+  <text x="504" y="352" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">I_N = i_SC</text>
+
+  <!-- Ensayo 3: Generador Auxiliar -->
+  <rect x="616" y="282" width="262" height="114" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="747" y="302" text-anchor="middle" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">C) Fuentes Indep. Anuladas</text>
+  <rect x="626" y="318" width="84" height="60" rx="6" fill="#1e293b" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="668" y="344" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Solo R y</text>
+  <text x="668" y="360" text-anchor="middle" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">dependientes</text>
+  <line x1="710" y1="330" x2="752" y2="330" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="710" y1="366" x2="752" y2="366" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="752" cy="348" r="13" fill="#1e293b" stroke="#fb7185" stroke-width="2"/>
+  <text x="752" y="344" text-anchor="middle" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">+</text>
+  <text x="752" y="357" text-anchor="middle" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">−</text>
+  <line x1="742" y1="330" x2="720" y2="330" stroke="#fb7185" stroke-width="1.8" marker-end="url(#arrowRose)"/>
+  <text x="731" y="321" text-anchor="middle" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">i</text>
+  <text x="818" y="344" text-anchor="middle" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">V_aux</text>
+  <text x="818" y="366" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">R_TH = V_aux / i</text>
+</svg>

@@ -21,15 +21,15 @@ taxonomy:
   # Las macro-áreas y subáreas se crean y auditan sobre la marcha al ingerir asignaturas.
   # Tras añadir o modificar áreas aquí, ejecuta: python scripts/validate_kb.py --sync-obsidian
   defaultArea: general
-  areas: []
-  # Ejemplo de formato cuando vayas creando áreas:
-  #   - id: senales-y-sistemas
-  #     label: Señales y Sistemas
-  #     color: "#38bdf8"
-  #     order: 1
-  #     subareas:
-  #       - analisis-de-fourier
-  #       - filtros-digitales
+  areas:
+    - id: circuitos-y-electronica
+      label: "Circuitos y Electrónica"
+      color: "#f59e0b"
+      order: 1
+      subareas:
+        - fundamentos-de-circuitos
+        - analisis-temporal-y-fasorial
+        - acoplamiento-potencia-y-resonancia
 
 
 concepts:

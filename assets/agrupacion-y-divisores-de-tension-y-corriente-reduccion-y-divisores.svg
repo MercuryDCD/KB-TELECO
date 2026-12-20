@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430">
+  <defs>
+    <marker id="arrowSky" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowAmber" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="430" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Transformación de Generadores Reales y Divisores</text>
+
+  <!-- Panel Superior: Transformacion de Generadores Reales -->
+  <rect x="24" y="52" width="872" height="176" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="460" y="76" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">1. Equivalencia Externa entre Generadores Reales (misma R_g, idéntica respuesta v(t), i(t))</text>
+
+  <!-- Izquierda: Fuente real de tension -->
+  <line x1="96" y1="120" x2="96" y2="132" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="96" cy="152" r="18" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="96" y="147" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">+</text>
+  <text x="96" y="164" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">−</text>
+  <text x="70" y="156" text-anchor="end" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">V_g(t)</text>
+  <line x1="96" y1="170" x2="96" y2="196" stroke="#e6edf3" stroke-width="2"/>
+
+  <!-- Cable superior + R_g serie -->
+  <line x1="96" y1="120" x2="142" y2="120" stroke="#e6edf3" stroke-width="2"/>
+  <path d="M 142 120 L 149 111 L 157 129 L 165 111 L 173 129 L 181 111 L 189 129 L 196 120 L 236 120" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <text x="169" y="103" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">R_g</text>
+  <line x1="96" y1="196" x2="236" y2="196" stroke="#e6edf3" stroke-width="2"/>
+
+  <!-- Flecha corriente i(t) y bornes -->
+  <line x1="204" y1="120" x2="226" y2="120" stroke="#34d399" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <text x="215" y="108" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">i(t)</text>
+  <circle cx="240" cy="120" r="4.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="240" cy="196" r="4.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="256" y1="186" x2="256" y2="132" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrowSky)"/>
+  <text x="266" y="162" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">v(t)</text>
+
+  <!-- Caja central de formulas -->
+  <rect x="320" y="100" width="254" height="106" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="447" y="124" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">I_g(t) = V_g(t) / R_g</text>
+  <text x="447" y="148" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">V_g(t) = I_g(t) · R_g</text>
+  <line x1="340" y1="162" x2="554" y2="162" stroke="#30363d" stroke-width="1"/>
+  <text x="447" y="182" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">v(t) = V_g(t) − R_g · i(t)</text>
+  <text x="447" y="198" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">i(t) = I_g(t) − v(t) / R_g</text>
+  <line x1="294" y1="153" x2="314" y2="153" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrowAmber)"/>
+  <line x1="606" y1="153" x2="582" y2="153" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrowAmber)"/>
+
+  <!-- Derecha: Fuente real de corriente -->
+  <line x1="676" y1="120" x2="676" y2="132" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="676" cy="146" r="13" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <circle cx="676" cy="164" r="13" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <line x1="676" y1="172" x2="676" y2="142" stroke="#34d399" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+  <text x="652" y="158" text-anchor="end" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">I_g(t)</text>
+  <line x1="676" y1="177" x2="676" y2="196" stroke="#e6edf3" stroke-width="2"/>
+
+  <!-- R_g en paralelo -->
+  <line x1="676" y1="120" x2="824" y2="120" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="676" y1="196" x2="824" y2="196" stroke="#e6edf3" stroke-width="2"/>
+  <path d="M 744 120 L 744 134 L 753 140 L 735 148 L 753 156 L 735 164 L 753 172 L 735 180 L 744 186 L 744 196" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <text x="762" y="162" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">R_g</text>
+  <line x1="786" y1="120" x2="810" y2="120" stroke="#34d399" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <text x="798" y="108" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">i(t)</text>
+  <circle cx="828" cy="120" r="4.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="828" cy="196" r="4.5" fill="#161b22" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="846" y1="186" x2="846" y2="132" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrowSky)"/>
+  <text x="862" y="162" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600">v(t)</text>
+
+  <!-- Panel Inferior Izquierdo: Divisor de Tension -->
+  <rect x="24" y="242" width="424" height="168" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="236" y="266" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">2. Divisor de Tensión (serie sin carga)</text>
+
+  <!-- Fuente V_g -->
+  <line x1="70" y1="288" x2="70" y2="320" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="70" cy="338" r="17" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="70" y="333" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">+</text>
+  <text x="70" y="350" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">−</text>
+  <text x="48" y="342" text-anchor="end" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">V_g</text>
+  <line x1="70" y1="355" x2="70" y2="388" stroke="#e6edf3" stroke-width="2"/>
+
+  <!-- R1 y R2 en serie -->
+  <line x1="70" y1="288" x2="156" y2="288" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="70" y1="388" x2="156" y2="388" stroke="#e6edf3" stroke-width="2"/>
+  <path d="M 156 288 L 156 296 L 164 301 L 148 307 L 164 313 L 148 319 L 164 325 L 148 331 L 156 335 L 156 342" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <path d="M 156 342 L 156 349 L 164 353 L 148 359 L 164 365 L 148 371 L 164 377 L 148 383 L 156 386 L 156 388" fill="none" stroke="#34d399" stroke-width="2"/>
+  <text x="138" y="319" text-anchor="end" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">R₁</text>
+  <text x="138" y="370" text-anchor="end" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">R₂</text>
+
+  <!-- Salida en R2 sin corriente -->
+  <line x1="156" y1="342" x2="206" y2="342" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="156" y1="388" x2="206" y2="388" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="210" cy="342" r="4" fill="#161b22" stroke="#34d399" stroke-width="2"/>
+  <circle cx="210" cy="388" r="4" fill="#161b22" stroke="#34d399" stroke-width="2"/>
+  <line x1="224" y1="382" x2="224" y2="346" stroke="#34d399" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+  <text x="234" y="368" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">v₂(t)</text>
+
+  <rect x="274" y="294" width="158" height="92" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="353" y="324" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">v₂ = V_g · R₂ / (R₁ + R₂)</text>
+  <text x="353" y="352" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Exige i_salida = 0</text>
+  <text x="353" y="370" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">(circuito abierto)</text>
+
+  <!-- Panel Inferior Derecho: Divisor de Corriente -->
+  <rect x="472" y="242" width="424" height="168" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="684" y="266" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="700">3. Divisor de Corriente (ramas en paralelo)</text>
+
+  <!-- Fuente I_g -->
+  <line x1="518" y1="294" x2="518" y2="314" stroke="#e6edf3" stroke-width="2"/>
+  <circle cx="518" cy="328" r="12" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="518" cy="346" r="12" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="518" y1="354" x2="518" y2="324" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrowSky)"/>
+  <text x="498" y="341" text-anchor="end" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">I_g</text>
+  <line x1="518" y1="358" x2="518" y2="386" stroke="#e6edf3" stroke-width="2"/>
+
+  <!-- Ramas R1 y R2 en paralelo -->
+  <line x1="518" y1="294" x2="652" y2="294" stroke="#e6edf3" stroke-width="2"/>
+  <line x1="518" y1="386" x2="652" y2="386" stroke="#e6edf3" stroke-width="2"/>
+  <path d="M 584 294 L 584 316 L 592 322 L 576 330 L 592 338 L 576 346 L 592 354 L 576 362 L 584 368 L 584 386" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <path d="M 652 294 L 652 316 L 660 322 L 644 330 L 660 338 L 644 346 L 660 354 L 644 362 L 652 368 L 652 386" fill="none" stroke="#34d399" stroke-width="2"/>
+  <line x1="584" y1="297" x2="584" y2="312" stroke="#fbbf24" stroke-width="1.8" marker-end="url(#arrowAmber)"/>
+  <line x1="652" y1="297" x2="652" y2="312" stroke="#34d399" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+  <text x="568" y="312" text-anchor="end" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">i₁</text>
+  <text x="636" y="312" text-anchor="end" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">i₂</text>
+  <text x="568" y="346" text-anchor="end" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">R₁</text>
+  <text x="636" y="346" text-anchor="end" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">R₂</text>
+
+  <rect x="690" y="294" width="190" height="92" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="785" y="321" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">i₁ = I_g · G₁ / (G₁ + G₂)</text>
+  <text x="785" y="345" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">2 ramas: i₁ = I_g · R₂ / (R₁ + R₂)</text>
+  <text x="785" y="370" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Pasa más corriente por menor R</text>
+</svg>
