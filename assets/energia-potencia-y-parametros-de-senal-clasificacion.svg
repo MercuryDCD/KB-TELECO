@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460">
+  <defs>
+    <marker id="arrowSky" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowAmber" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#34d399"/>
+    </marker>
+    <marker id="arrowRose" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#fb7185"/>
+    </marker>
+    <marker id="arrowViolet" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#a78bfa"/>
+    </marker>
+    <marker id="arrowMuted" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="920" height="460" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Clasificación Energética de Señales y Efecto del Escalado Temporal</text>
+
+  <!-- Tarjeta 1: Energia Finita -->
+  <rect x="24" y="54" width="276" height="238" rx="10" fill="#0d1117" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="162" y="80" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">1. Energía Finita</text>
+  <text x="162" y="100" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Duración limitada o decaimiento rápido</text>
+  <line x1="46" y1="210" x2="274" y2="210" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#arrowMuted)"/>
+  <line x1="92" y1="224" x2="92" y2="124" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#arrowMuted)"/>
+  <path d="M 41.6,210.0 L 44.1,210.0 L 46.5,210.0 L 49.0,210.0 L 51.4,210.0 L 53.9,210.0 L 56.3,210.0 L 58.8,210.0 L 61.2,210.0 L 63.7,210.0 L 66.1,210.0 L 68.6,210.0 L 71.0,210.0 L 73.5,210.0 L 76.0,210.0 L 78.4,210.0 L 80.9,210.0 L 83.3,210.0 L 85.8,210.0 L 88.2,210.0 L 90.7,210.0 L 93.1,147.5 L 95.6,150.7 L 98.0,153.8 L 100.5,156.7 L 102.9,159.4 L 105.4,162.0 L 107.9,164.4 L 110.3,166.8 L 112.8,169.0 L 115.2,171.1 L 117.7,173.1 L 120.1,175.0 L 122.6,176.8 L 125.0,178.5 L 127.5,180.1 L 129.9,181.6 L 132.4,183.1 L 134.8,184.4 L 137.3,185.8 L 139.8,187.0 L 142.2,188.2 L 144.7,189.3 L 147.1,190.4 L 149.6,191.4 L 152.0,192.3 L 154.5,193.2 L 156.9,194.1 L 159.4,194.9 L 161.8,195.7 L 164.3,196.4 L 166.8,197.1 L 169.2,197.8 L 171.7,198.4 L 174.1,199.0 L 176.6,199.5 L 179.0,200.1 L 181.5,200.6 L 183.9,201.1 L 186.4,201.5 L 188.8,202.0 L 191.3,202.4 L 193.7,202.8 L 196.2,203.1 L 198.7,203.5 L 201.1,203.8 L 203.6,204.1 L 206.0,204.4 L 208.5,204.7 L 210.9,205.0 L 213.4,205.3 L 215.8,205.5 L 218.3,205.7 L 220.7,205.9 L 223.2,206.2 L 225.6,206.3 L 228.1,206.5 L 230.6,206.7 L 233.0,206.9 L 235.5,207.0 L 237.9,207.2 L 240.4,207.3 L 242.8,207.5 L 245.3,207.6 L 247.7,207.7 L 250.2,207.8 L 252.6,208.0 L 255.1,208.1 L 257.5,208.2 L 260.0,208.3" fill="none" stroke="#38bdf8" stroke-width="2.4"/>
+  <text x="180" y="142" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11">e^(−at)u(t), a&gt;0</text>
+  <rect x="40" y="232" width="244" height="46" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="162" y="251" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">0 ≤ Eₓ &lt; ∞   |   P_av = 0</text>
+  <text x="162" y="269" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Admite Transformada de Fourier clásica</text>
+
+  <!-- Tarjeta 2: Potencia Media Finita -->
+  <rect x="322" y="54" width="276" height="238" rx="10" fill="#0d1117" stroke="#34d399" stroke-width="1.5"/>
+  <text x="460" y="80" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">2. Potencia Media Finita</text>
+  <text x="460" y="100" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Ilimitadas en t pero amplitud acotada</text>
+  <line x1="344" y1="180" x2="574" y2="180" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#arrowMuted)"/>
+  <line x1="365" y1="222" x2="365" y2="124" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#arrowMuted)"/>
+  <line x1="355" y1="148" x2="568" y2="148" stroke="#a78bfa" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="355" y1="212" x2="568" y2="212" stroke="#a78bfa" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <path d="M 365.0,180.0 L 367.3,175.5 L 369.5,171.1 L 371.8,166.9 L 374.1,163.0 L 376.3,159.4 L 378.6,156.4 L 380.9,153.9 L 383.1,152.0 L 385.4,150.7 L 387.7,150.1 L 389.9,150.1 L 392.2,150.9 L 394.4,152.3 L 396.7,154.3 L 399.0,156.9 L 401.2,160.1 L 403.5,163.7 L 405.8,167.7 L 408.0,171.9 L 410.3,176.4 L 412.6,180.9 L 414.8,185.4 L 417.1,189.8 L 419.4,193.9 L 421.6,197.8 L 423.9,201.2 L 426.2,204.2 L 428.4,206.6 L 430.7,208.4 L 433.0,209.5 L 435.2,210.0 L 437.5,209.8 L 439.8,208.9 L 442.0,207.4 L 444.3,205.2 L 446.5,202.5 L 448.8,199.2 L 451.1,195.5 L 453.3,191.5 L 455.6,187.2 L 457.9,182.7 L 460.1,178.2 L 462.4,173.7 L 464.7,169.4 L 466.9,165.3 L 469.2,161.5 L 471.5,158.2 L 473.7,155.3 L 476.0,153.0 L 478.3,151.4 L 480.5,150.3 L 482.8,150.0 L 485.1,150.3 L 487.3,151.3 L 489.6,153.0 L 491.8,155.3 L 494.1,158.1 L 496.4,161.5 L 498.6,165.2 L 500.9,169.3 L 503.2,173.7 L 505.4,178.1 L 507.7,182.7 L 510.0,187.1 L 512.2,191.4 L 514.5,195.5 L 516.8,199.2 L 519.0,202.4 L 521.3,205.2 L 523.6,207.3 L 525.8,208.9 L 528.1,209.8 L 530.4,210.0 L 532.6,209.5 L 534.9,208.4 L 537.2,206.6 L 539.4,204.2 L 541.7,201.3 L 543.9,197.8 L 546.2,194.0 L 548.5,189.8 L 550.7,185.5 L 553.0,181.0 L 555.3,176.5 L 557.5,172.0 L 559.8,167.8 L 562.1,163.8 L 564.3,160.2 L 566.6,157.0" fill="none" stroke="#34d399" stroke-width="2.4"/>
+  <text x="460" y="136" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11">Periódicas, escalón u(t)</text>
+  <rect x="338" y="232" width="244" height="46" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="460" y="251" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Eₓ = ∞   |   0 &lt; P_av &lt; ∞</text>
+  <text x="460" y="269" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Valor eficaz: x_ef = √P_av</text>
+
+  <!-- Tarjeta 3: Ni E ni P finitas -->
+  <rect x="620" y="54" width="276" height="238" rx="10" fill="#0d1117" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="758" y="80" text-anchor="middle" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">3. Ni Eₓ ni P_av Finitas</text>
+  <text x="758" y="100" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Ilimitadas en t y amplitud no acotada</text>
+  <line x1="642" y1="210" x2="872" y2="210" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#arrowMuted)"/>
+  <line x1="710" y1="224" x2="710" y2="124" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#arrowMuted)"/>
+  <polyline points="650,210 710,210 840,132" fill="none" stroke="#fb7185" stroke-width="2.5"/>
+  <text x="880" y="144" text-anchor="end" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="11">r(t) = t·u(t), eᵃᵗ</text>
+  <rect x="636" y="232" width="244" height="46" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="758" y="251" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Eₓ = ∞   |   P_av = ∞</text>
+  <text x="758" y="269" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Requiere Laplace / Transformada Z</text>
+
+  <!-- Panel Inferior: Invariancia y escalado -->
+  <rect x="24" y="308" width="872" height="130" rx="10" fill="#0d1117" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="460" y="334" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Efecto de las Transformaciones Temporales sobre Eₓ y P_av (Normalizadas en 1 Ω)</text>
+
+  <rect x="44" y="350" width="260" height="72" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="174" y="372" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Desplazamiento y Reflexión</text>
+  <text x="174" y="392" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">x(t − t₀)  o  x(−t)</text>
+  <text x="174" y="410" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">E_y = Eₓ   y   P_av(y) = P_av(x)</text>
+
+  <rect x="326" y="350" width="276" height="72" rx="8" fill="#161b22" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="464" y="372" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Escalado Continuo  y(t) = x(a·t)</text>
+  <text x="464" y="392" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">E_y = (1 / |a|) · Eₓ   |   P_av(y) = P_av(x)</text>
+  <text x="464" y="410" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Comprimir (|a|&gt;1) reduce la energía, no la potencia</text>
+
+  <rect x="624" y="350" width="252" height="72" rx="8" fill="#161b22" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="750" y="372" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Puente Físico (Circuitos)</text>
+  <text x="750" y="392" text-anchor="middle" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">P_real = R · P_av = R · x_ef²</text>
+  <text x="750" y="410" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Señales normalizan R = 1 Ω para aislar forma</text>
+</svg>

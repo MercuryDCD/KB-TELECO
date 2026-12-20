@@ -143,4 +143,9 @@ Si una red incluye varios condensadores o bobinas que pueden agruparse en serie 
 - [[teoremas-de-thevenin-y-norton]] — Permite comprimir cualquier red lineal arbitraria vista desde el elemento dinámico para obtener $R_{\text{TH}}$, $V_g$ o $I_g$.
 - [[elementos-con-memoria-y-condiciones-iniciales]] — Proporciona los valores iniciales $v_C(0^+)$ e $i_L(0^+)$, el valor final en continua $x(\infty)$ y el escalón unidad $u(t)$.
 - [[fasores-impedancia-y-admitancia]] — Sustituye el tanteo diferencial sinusoidal por el método de fasores (complejos con amplitud y fase) tras apagarse el transitorio.
+- [[resonancia-y-respuesta-en-frecuencia-rlc]] — Extiende las ecuaciones diferenciales de primer orden al caso de segundo orden con bobina y condensador simultáneos, donde aparecen oscilaciones y resonancia.
+- [[senales-basicas-impulso-escalon-y-exponenciales]] — Fundamenta las señales exponenciales y el escalón unidad $u(t)$ que describen la respuesta natural y forzada de circuitos de primer orden.
+- [[sistemas-sli-respuesta-al-impulso-y-convolucion]] — Interpreta los circuitos $RC$ y $RL$ descargados como sistemas lineales e invariantes (SLI) causales y estables cuya respuesta al impulso decae exponencialmente.
+- [[ecuaciones-diferenciales-y-en-diferencias-sli]] — Generaliza la ecuación de primer orden y la descomposición ZSR/ZIR a ecuaciones diferenciales y en diferencias de orden $N$ bajo reposo inicial.
+- [[enventanado-temporal-y-filtros-continuos]] — Reinterpreta el circuito $RC$ en frecuencia como filtro paso bajo de Butterworth de primer orden con corte a $-3\text{ dB}$ en $\omega_c = 1/RC$.
 - [[map-circuitos-iacr]] — Completa el bloque de análisis temporal en el dominio del tiempo y prepara la transición al régimen sinusoidal permanente.

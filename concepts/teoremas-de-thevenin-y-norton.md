@@ -131,4 +131,6 @@ Además, las fuentes controladas pueden producir una **resistencia equivalente n
 - [[circuitos-de-primer-orden-rc-y-rl]] — Comprime la red lineal vista desde el condensador o la bobina para calcular su constante de tiempo $\tau$ (escala de duración del transitorio).
 - [[fasores-impedancia-y-admitancia]] — Extiende Thévenin y Norton al régimen sinusoidal con un fasor de tensión y una impedancia compleja $Z_{\text{TH}}$ según la frecuencia $\omega$.
 - [[analisis-por-mallas-y-nudos]] — Usa las transformaciones entre fuentes reales y los equivalentes en bornes para simplificar la formulación sistemática por mallas o nudos.
+- [[maxima-transferencia-de-potencia-y-everitt]] — Comprime la red fuente vista desde la carga en $(V_{\text{TH}}, Z_{\text{TH}})$ para hallar la carga óptima conjugada (misma resistencia, reactancia opuesta).
+- [[sistemas-interconexion-y-propiedades]] — Formaliza la propiedad general de linealidad y superposición que sustenta la reducción de redes activas a equivalentes de Thévenin y Norton.
 - [[map-circuitos-iacr]] — Ubica los teoremas de equivalencia en bornes como cierre del bloque de análisis elemental y puente hacia circuitos con memoria.

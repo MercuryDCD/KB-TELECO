@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430">
+  <defs>
+    <marker id="arrSky" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrAmber" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrGreen" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#34d399"/>
+    </marker>
+    <marker id="arrViolet" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#a78bfa"/>
+    </marker>
+    <marker id="arrMuted" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#e6edf3"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="430" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Interconexiones Básicas de Sistemas y Composición de Propiedades</text>
+
+  <!-- Panel 1: Serie / Cascada -->
+  <rect x="24" y="54" width="424" height="162" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="42" y="78" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">1. Conexión en Serie (Cascada)</text>
+  <text x="42" y="96" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">La salida intermedia v(·) alimenta directamente al segundo sistema</text>
+
+  <text x="48" y="143" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">x(·)</text>
+  <line x1="72" y1="139" x2="112" y2="139" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrSky)"/>
+  <rect x="118" y="120" width="96" height="38" rx="7" fill="#1e293b" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="166" y="144" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">T₁{·}</text>
+  <line x1="214" y1="139" x2="262" y2="139" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrSky)"/>
+  <text x="240" y="131" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">v(·)</text>
+  <rect x="268" y="120" width="96" height="38" rx="7" fill="#1e293b" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="316" y="144" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">T₂{·}</text>
+  <line x1="364" y1="139" x2="404" y2="139" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrSky)"/>
+  <text x="414" y="143" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">y(·)</text>
+
+  <rect x="82" y="174" width="308" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="236" y="192" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">y(·) = T₂{ v(·) } = T₂{ T₁{ x(·) } }</text>
+
+  <!-- Panel 2: Paralelo -->
+  <rect x="472" y="54" width="424" height="162" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="490" y="78" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">2. Conexión en Paralelo</text>
+  <text x="490" y="96" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Misma entrada x(·) a ambas ramas; las salidas se suman punto a punto</text>
+
+  <text x="496" y="144" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">x(·)</text>
+  <line x1="520" y1="140" x2="554" y2="140" stroke="#34d399" stroke-width="2"/>
+  <circle cx="554" cy="140" r="3.5" fill="#34d399"/>
+  <polyline points="554,140 554,117 604,117" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <polyline points="554,140 554,163 604,163" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#arrGreen)"/>
+
+  <rect x="610" y="102" width="92" height="30" rx="6" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+  <text x="656" y="121" text-anchor="middle" fill="#d1fae5" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">T₁{·}</text>
+  <rect x="610" y="148" width="92" height="30" rx="6" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+  <text x="656" y="167" text-anchor="middle" fill="#d1fae5" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">T₂{·}</text>
+
+  <polyline points="702,117 766,117 766,125" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <polyline points="702,163 766,163 766,155" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <circle cx="766" cy="140" r="13" fill="#161b22" stroke="#34d399" stroke-width="1.8"/>
+  <text x="766" y="145" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">+</text>
+  <line x1="779" y1="140" x2="824" y2="140" stroke="#34d399" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <text x="836" y="144" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">y(·)</text>
+
+  <rect x="530" y="182" width="308" height="24" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="684" y="198" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">y(·) = T₁{ x(·) } + T₂{ x(·) }</text>
+
+  <!-- Panel 3: Realimentada -->
+  <rect x="24" y="232" width="424" height="174" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="42" y="256" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">3. Conexión Realimentada (Lazo Cerrado)</text>
+  <text x="42" y="274" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Parte de la salida y(·) vuelve a la entrada; puede crear memoria o inestabilidad</text>
+
+  <text x="48" y="307" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">x(·)</text>
+  <line x1="72" y1="303" x2="122" y2="303" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrAmber)"/>
+  <circle cx="140" cy="303" r="13" fill="#161b22" stroke="#fbbf24" stroke-width="1.8"/>
+  <text x="140" y="308" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">+</text>
+  <text x="114" y="295" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">+</text>
+  <text x="147" y="325" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="10">±</text>
+
+  <line x1="153" y1="303" x2="202" y2="303" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrAmber)"/>
+  <text x="178" y="295" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">e(·)</text>
+
+  <rect x="208" y="286" width="102" height="34" rx="7" fill="#292524" stroke="#fbbf24" stroke-width="1.6"/>
+  <text x="259" y="307" text-anchor="middle" fill="#fef3c7" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">T₁{·}</text>
+  <line x1="310" y1="303" x2="394" y2="303" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrAmber)"/>
+  <text x="404" y="307" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">y(·)</text>
+
+  <circle cx="352" cy="303" r="3.5" fill="#fbbf24"/>
+  <polyline points="352,303 352,350 314,350" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrAmber)"/>
+  <rect x="208" y="333" width="102" height="34" rx="7" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="259" y="354" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">T₂{·}</text>
+  <polyline points="208,350 140,350 140,320" fill="none" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrViolet)"/>
+
+  <text x="236" y="392" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">y(·) = T₁{ x(·) ± T₂{ y(·) } }</text>
+
+  <!-- Panel 4: Herencia y Ruptura de Propiedades -->
+  <rect x="472" y="232" width="424" height="174" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="490" y="256" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">4. Herencia y Trampas en Interconexiones</text>
+
+  <text x="490" y="284" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">✓ Serie y paralelo heredan propiedades:</text>
+  <text x="502" y="302" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11">Si T₁ y T₂ son lineales, invariantes, causales o estables BIBO,</text>
+  <text x="502" y="317" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11">su serie o paralelo también lo es (pueden cancelarse no-causalidades).</text>
+
+  <text x="490" y="346" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">⚠ La realimentación puede romper la estabilidad:</text>
+  <text x="502" y="364" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11">Incluso con T₁ y T₂ estables, el eco en lazo positivo satura (BIBO falla).</text>
+  <text x="502" y="384" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">Ej.: T₁(x)=x, T₂(y)=y (con retardo) acumula muestras indefinidamente.</text>
+</svg>

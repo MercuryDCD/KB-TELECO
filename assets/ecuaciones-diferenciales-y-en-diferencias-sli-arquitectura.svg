@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460">
+  <defs>
+    <marker id="aSky" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#38bdf8"/>
+    </marker>
+    <marker id="aAmber" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#fbbf24"/>
+    </marker>
+    <marker id="aGreen" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#34d399"/>
+    </marker>
+    <marker id="aRose" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#fb7185"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="460" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Arquitectura de Filtro Discreto en Diferencias: FIR frente a IIR</text>
+  <text x="460" y="54" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12">y[n] = (1/a₀) · { ∑ bₗ x[n−l]  −  ∑ aₖ y[n−k] }   (D = retardo de 1 muestra; en continuo, D = derivador d/dt)</text>
+
+  <!-- Diagrama principal -->
+  <rect x="24" y="70" width="590" height="366" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Entrada x[n] y cadena de retardos izquierda -->
+  <text x="46" y="114" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">x[n]</text>
+  <line x1="78" y1="110" x2="236" y2="110" stroke="#38bdf8" stroke-width="2" marker-end="url(#aSky)"/>
+  <text x="165" y="102" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">b₀</text>
+  <circle cx="112" cy="110" r="3.5" fill="#38bdf8"/>
+
+  <!-- D1 entrada -->
+  <line x1="112" y1="110" x2="112" y2="144" stroke="#38bdf8" stroke-width="2" marker-end="url(#aSky)"/>
+  <rect x="92" y="148" width="40" height="28" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="112" y="167" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">D</text>
+  <line x1="112" y1="176" x2="112" y2="212" stroke="#38bdf8" stroke-width="2" marker-end="url(#aSky)"/>
+  <text x="72" y="199" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">x[n−1]</text>
+  <circle cx="112" cy="195" r="3.5" fill="#38bdf8"/>
+  <line x1="112" y1="195" x2="236" y2="195" stroke="#38bdf8" stroke-width="2" marker-end="url(#aSky)"/>
+  <text x="174" y="187" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">b₁</text>
+
+  <!-- D2 entrada -->
+  <rect x="92" y="216" width="40" height="28" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="112" y="235" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">D</text>
+  <line x1="112" y1="244" x2="112" y2="274" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="112" cy="264" r="3.5" fill="#38bdf8"/>
+  <text x="72" y="268" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">x[n−2]</text>
+  <line x1="112" y1="264" x2="236" y2="264" stroke="#38bdf8" stroke-width="2" marker-end="url(#aSky)"/>
+  <text x="174" y="256" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">b₂</text>
+
+  <text x="112" y="302" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">⋮</text>
+  <text x="252" y="302" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">⋮</text>
+
+  <!-- DM entrada -->
+  <line x1="112" y1="316" x2="112" y2="338" stroke="#38bdf8" stroke-width="2" marker-end="url(#aSky)"/>
+  <rect x="92" y="342" width="40" height="28" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="112" y="361" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">D</text>
+  <polyline points="112,370 112,394 252,394 252,279" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#aSky)"/>
+  <text x="72" y="396" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11">x[n−M]</text>
+  <text x="174" y="386" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">b_M</text>
+
+  <!-- Sumadores columna izquierda -->
+  <circle cx="252" cy="110" r="12" fill="#161b22" stroke="#34d399" stroke-width="1.8"/>
+  <text x="252" y="115" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">+</text>
+  <circle cx="252" cy="195" r="12" fill="#161b22" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="252" y="200" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">+</text>
+  <circle cx="252" cy="264" r="12" fill="#161b22" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="252" y="269" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">+</text>
+  <line x1="252" y1="252" x2="252" y2="211" stroke="#38bdf8" stroke-width="2" marker-end="url(#aSky)"/>
+  <line x1="252" y1="183" x2="252" y2="126" stroke="#38bdf8" stroke-width="2" marker-end="url(#aSky)"/>
+
+  <!-- Conexion a sumador de salida -->
+  <line x1="264" y1="110" x2="352" y2="110" stroke="#34d399" stroke-width="2" marker-end="url(#aGreen)"/>
+  <circle cx="370" cy="110" r="12" fill="#161b22" stroke="#34d399" stroke-width="1.8"/>
+  <text x="370" y="115" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">+</text>
+  <text x="348" y="101" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11">+</text>
+  <text x="378" y="131" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">−</text>
+
+  <!-- Ganancia 1/a0 y salida y[n] -->
+  <line x1="382" y1="110" x2="554" y2="110" stroke="#34d399" stroke-width="2" marker-end="url(#aGreen)"/>
+  <rect x="424" y="95" width="46" height="30" rx="6" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+  <text x="447" y="114" text-anchor="middle" fill="#d1fae5" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">1/a₀</text>
+  <text x="568" y="114" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">y[n]</text>
+
+  <!-- Cadena de retardos derecha (realimentacion IIR) -->
+  <circle cx="514" cy="110" r="3.5" fill="#fb7185"/>
+  <line x1="514" y1="110" x2="514" y2="144" stroke="#fb7185" stroke-width="2" marker-end="url(#aRose)"/>
+  <rect x="494" y="148" width="40" height="28" rx="5" fill="#4c0519" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="514" y="167" text-anchor="middle" fill="#ffe4e6" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">D</text>
+  <line x1="514" y1="176" x2="514" y2="212" stroke="#fb7185" stroke-width="2" marker-end="url(#aRose)"/>
+  <text x="556" y="199" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11">y[n−1]</text>
+  <circle cx="514" cy="195" r="3.5" fill="#fb7185"/>
+  <line x1="514" y1="195" x2="386" y2="195" stroke="#fb7185" stroke-width="2" marker-end="url(#aRose)"/>
+  <text x="448" y="187" text-anchor="middle" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">a₁</text>
+
+  <rect x="494" y="216" width="40" height="28" rx="5" fill="#4c0519" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="514" y="235" text-anchor="middle" fill="#ffe4e6" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">D</text>
+  <line x1="514" y1="244" x2="514" y2="274" stroke="#fb7185" stroke-width="2"/>
+  <circle cx="514" cy="264" r="3.5" fill="#fb7185"/>
+  <text x="556" y="268" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11">y[n−2]</text>
+  <line x1="514" y1="264" x2="386" y2="264" stroke="#fb7185" stroke-width="2" marker-end="url(#aRose)"/>
+  <text x="448" y="256" text-anchor="middle" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">a₂</text>
+
+  <text x="514" y="302" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">⋮</text>
+  <text x="370" y="302" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">⋮</text>
+
+  <line x1="514" y1="316" x2="514" y2="338" stroke="#fb7185" stroke-width="2" marker-end="url(#aRose)"/>
+  <rect x="494" y="342" width="40" height="28" rx="5" fill="#4c0519" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="514" y="361" text-anchor="middle" fill="#ffe4e6" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">D</text>
+  <polyline points="514,370 514,394 370,394 370,279" fill="none" stroke="#fb7185" stroke-width="2" marker-end="url(#aRose)"/>
+  <text x="556" y="396" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11">y[n−N]</text>
+  <text x="448" y="386" text-anchor="middle" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">a_N</text>
+
+  <!-- Sumadores columna derecha -->
+  <circle cx="370" cy="195" r="12" fill="#161b22" stroke="#fb7185" stroke-width="1.6"/>
+  <text x="370" y="200" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">+</text>
+  <circle cx="370" cy="264" r="12" fill="#161b22" stroke="#fb7185" stroke-width="1.6"/>
+  <text x="370" y="269" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">+</text>
+  <line x1="370" y1="252" x2="370" y2="211" stroke="#fb7185" stroke-width="2" marker-end="url(#aRose)"/>
+  <line x1="370" y1="183" x2="370" y2="126" stroke="#fb7185" stroke-width="2" marker-end="url(#aRose)"/>
+
+  <!-- Panel derecho: Clasificacion y Condiciones Iniciales -->
+  <rect x="630" y="70" width="266" height="114" rx="10" fill="#0d1117" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="646" y="94" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Filtro FIR (aₖ = 0, k ≥ 1)</text>
+  <text x="646" y="114" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Sin lazo rojo de realimentación</text>
+  <text x="646" y="132" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11">• h[n] = ∑ (bₗ/a₀) δ[n−l], 0 ≤ n ≤ M</text>
+  <text x="646" y="150" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Duración finita y siempre BIBO estable</text>
+  <text x="646" y="168" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">• No requiere condiciones iniciales en y</text>
+
+  <rect x="630" y="196" width="266" height="118" rx="10" fill="#0d1117" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="646" y="220" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Filtro IIR (algún aₖ ≠ 0, k ≥ 1)</text>
+  <text x="646" y="240" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Realimentación recursiva de la salida</text>
+  <text x="646" y="258" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11">• h[n] puede durar indefinidamente</text>
+  <text x="646" y="276" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11">• Puede volverse inestable si crece</text>
+  <text x="646" y="294" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">• Almacena N estados previos y[n₀−1..N]</text>
+
+  <rect x="630" y="326" width="266" height="110" rx="10" fill="#0d1117" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="646" y="350" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Reposo Inicial (Resto Nulo)</text>
+  <text x="646" y="370" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11">Estados iniciales nulos en t₀⁻ o n₀:</text>
+  <text x="646" y="388" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11">g(CI) = 0  ⇒  y = y_forzada</text>
+  <text x="646" y="408" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11">Garantiza que el sistema sea lineal,</text>
+  <text x="646" y="423" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11">invariante en el tiempo y causal.</text>
+</svg>

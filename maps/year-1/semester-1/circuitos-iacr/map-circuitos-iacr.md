@@ -1,7 +1,7 @@
 ---
 subject: "Introducción al Análisis de Circuitos"
 source: "[[circuitos-iacr]]"
-status: in-progress
+status: completed
 updated: 2026-12-20
 ---
 # Introducción al Análisis de Circuitos
@@ -51,11 +51,9 @@ Una vez extinguida la respuesta transitoria bajo excitaciones alternas, resolver
 
 ## 5. Acoplamiento Magnético, Potencia y Resonancia
 
-Cuando dos devanados comparten flujo magnético, la corriente de una rama induce tensión en la otra y exige ampliar las ecuaciones fasoriales. Este bloque modela primero la inducción mutua e idealiza el transformador para escalar impedancias. Luego cuantifica la potencia compleja y el valor eficaz en régimen sinusoidal.
+Cuando dos devanados comparten flujo magnético, la corriente de una rama induce tensión en la otra y exige ampliar las ecuaciones fasoriales. Este bloque modela primero la inducción mutua y el transformador ideal, y cuantifica después la potencia compleja y el valor eficaz. Luego maximiza la potencia entregada a la carga mediante adaptación conjugada y etapas sin pérdidas. Cierra el curso unificando el dominio del tiempo y la frecuencia con la resonancia, el factor de calidad y la función de transferencia.
 
 - [[bobinas-acopladas-y-transformador-ideal]] — Estudia la inductancia mutua, la regla del punto, el coeficiente de acoplo y la reflexión de impedancias en el transformador ideal.
 - [[potencia-compleja-y-valor-eficaz]] — Separa la potencia activa consumida de la potencia reactiva oscilante, define el valor eficaz (RMS) y formula la superposición de potencias medias.
-
----
-
-En el último lote esta ruta cerrará el bloque con la adaptación de impedancias, Everitt y la resonancia.
+- [[maxima-transferencia-de-potencia-y-everitt]] — Deduce la condición de adaptación conjugada, calcula la potencia disponible del generador y extiende el acoplo sin pérdidas mediante el teorema de Everitt.
+- [[resonancia-y-respuesta-en-frecuencia-rlc]] — Cierra la asignatura conectando amortiguamiento temporal, equilibrio energético en resonancia, factor de calidad y ancho de banda de la función de transferencia.

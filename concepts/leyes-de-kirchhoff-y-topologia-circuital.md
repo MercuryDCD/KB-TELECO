@@ -98,4 +98,5 @@ Otro error frecuente ocurre al olvidar la referencia en redes no conexas. Si el 
 - [[fasores-impedancia-y-admitancia]] — Traslada LKI y LKV sin cambios de forma al dominio fasorial (números complejos con amplitud y fase) para resolver redes en régimen sinusoidal estable.
 - [[analisis-por-mallas-y-nudos]] — Convierte directamente los $E$ enlaces y los $A = N - 1$ nodos independientes en sistemas matriciales por inspección.
 - [[bobinas-acopladas-y-transformador-ideal]] — Usa LKV para sumar las tensiones inducidas por acoplamiento magnético entre bobinas ($\pm M\,di/dt$, donde $M$ es la inductancia mutua).
+- [[resonancia-y-respuesta-en-frecuencia-rlc]] — Plantea ecuaciones de segundo orden (con dos almacenes de energía) en circuitos $RLC$ (resistencia, bobina y condensador) mediante LKI y LKV.
 - [[map-circuitos-iacr]] — Sitúa el análisis topológico y las leyes de conservación dentro del primer bloque estructural del curso.

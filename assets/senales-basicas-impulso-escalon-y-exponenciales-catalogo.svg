@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470">
+  <defs>
+    <marker id="arrowSky" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowAmber" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#34d399"/>
+    </marker>
+    <marker id="arrowRose" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#fb7185"/>
+    </marker>
+    <marker id="arrowViolet" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#a78bfa"/>
+    </marker>
+    <marker id="arrowMuted" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="920" height="470" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Señales Básicas: Impulso, Escalón, Rampa y Exponenciales Complejas</text>
+
+  <!-- Panel Izquierdo -->
+  <rect x="24" y="52" width="424" height="394" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="236" y="78" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">1. Familia Impulso — Escalón — Rampa</text>
+
+  <!-- Cadena de operadores -->
+  <rect x="44" y="96" width="102" height="50" rx="8" fill="#161b22" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="95" y="118" text-anchor="middle" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Impulso δ</text>
+  <text x="95" y="136" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">δ(t)  |  δ[n]</text>
+
+  <rect x="185" y="96" width="102" height="50" rx="8" fill="#161b22" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="236" y="118" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Escalón u</text>
+  <text x="236" y="136" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">u(t)  |  u[n]</text>
+
+  <rect x="326" y="96" width="102" height="50" rx="8" fill="#161b22" stroke="#34d399" stroke-width="1.5"/>
+  <text x="377" y="118" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Rampa r</text>
+  <text x="377" y="136" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">t·u(t) | (n+1)u[n]</text>
+
+  <line x1="146" y1="112" x2="181" y2="112" stroke="#34d399" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+  <text x="164" y="106" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="10">∫ / Σ</text>
+  <line x1="185" y1="132" x2="150" y2="132" stroke="#fbbf24" stroke-width="1.8" marker-end="url(#arrowAmber)"/>
+  <text x="167" y="146" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="10">d/dt | Δ₁</text>
+
+  <line x1="287" y1="112" x2="322" y2="112" stroke="#34d399" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+  <text x="305" y="106" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="10">∫ / Σ</text>
+  <line x1="326" y1="132" x2="291" y2="132" stroke="#fbbf24" stroke-width="1.8" marker-end="url(#arrowAmber)"/>
+  <text x="308" y="146" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="10">d/dt | Δ₁</text>
+
+  <!-- Aproximacion Delta de Dirac -->
+  <text x="46" y="182" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Aproximación asintótica δ_Δ(t) → δ(t)  (Área = 1)</text>
+  <line x1="60" y1="268" x2="245" y2="268" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#arrowMuted)"/>
+  <line x1="145" y1="278" x2="145" y2="195" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#arrowMuted)"/>
+  <rect x="125" y="220" width="40" height="48" fill="rgba(251,191,36,0.18)" stroke="#fbbf24" stroke-width="1.8" stroke-dasharray="4 2"/>
+  <line x1="145" y1="268" x2="145" y2="202" stroke="#fb7185" stroke-width="2.8" marker-end="url(#arrowRose)"/>
+  <text x="155" y="206" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">δ(t) (1)</text>
+  <text x="172" y="236" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">1/Δ</text>
+  <text x="145" y="284" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">ancho Δ → 0</text>
+
+  <!-- Tamizado / Muestreo -->
+  <rect x="262" y="196" width="166" height="86" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="345" y="216" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">Tamizado / Muestreo</text>
+  <text x="345" y="238" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11">x(t)·δ(t−t₀) = x(t₀)δ(t−t₀)</text>
+  <text x="345" y="258" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11">∫ x(t)δ(t−t₀)dt = x(t₀)</text>
+  <text x="345" y="274" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">Discreto: Σ x[k]δ[n−k]</text>
+
+  <!-- Derivada de discontinuidad -->
+  <rect x="44" y="302" width="384" height="128" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="236" y="322" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Derivada de discontinuidad de salto en t₀</text>
+  <line x1="64" y1="398" x2="210" y2="398" stroke="#94a3b8" stroke-width="1.1" marker-end="url(#arrowMuted)"/>
+  <path d="M 70 385 Q 100 380, 128 370" fill="none" stroke="#38bdf8" stroke-width="2.2"/>
+  <circle cx="128" cy="370" r="3" fill="#0d1117" stroke="#38bdf8" stroke-width="1.8"/>
+  <circle cx="128" cy="342" r="3" fill="#38bdf8"/>
+  <path d="M 128 342 Q 160 338, 196 346" fill="none" stroke="#38bdf8" stroke-width="2.2"/>
+  <line x1="128" y1="398" x2="128" y2="372" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="128" y="414" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">t₀ (salto Δx)</text>
+
+  <line x1="218" y1="368" x2="246" y2="368" stroke="#fbbf24" stroke-width="1.8" marker-end="url(#arrowAmber)"/>
+  <text x="232" y="358" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="10">d/dt</text>
+
+  <line x1="256" y1="398" x2="412" y2="398" stroke="#94a3b8" stroke-width="1.1" marker-end="url(#arrowMuted)"/>
+  <line x1="302" y1="398" x2="302" y2="338" stroke="#fb7185" stroke-width="2.6" marker-end="url(#arrowRose)"/>
+  <text x="420" y="346" text-anchor="end" fill="#fb7185" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">[x(t₀⁺)−x(t₀⁻)]δ(t−t₀)</text>
+  <text x="332" y="416" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">+ derivada en tramos suaves</text>
+
+  <!-- Panel Derecho -->
+  <rect x="468" y="52" width="428" height="394" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="682" y="78" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">2. Exponencial Compleja y Periodicidad Discreta</text>
+
+  <!-- Exponencial compleja amortiguada -->
+  <text x="488" y="106" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">Envolvente real + oscilación: Re[c·eᵃᵗ] con Re(a) &lt; 0</text>
+  <line x1="488" y1="168" x2="866" y2="168" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#arrowMuted)"/>
+  <line x1="500" y1="216" x2="500" y2="116" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#arrowMuted)"/>
+  <path d="M 500.0,126.0 L 503.4,126.8 L 506.9,127.6 L 510.3,128.4 L 513.8,129.1 L 517.2,129.9 L 520.7,130.6 L 524.1,131.3 L 527.6,132.1 L 531.0,132.7 L 534.4,133.4 L 537.9,134.1 L 541.3,134.7 L 544.8,135.4 L 548.2,136.0 L 551.7,136.6 L 555.1,137.2 L 558.6,137.8 L 562.0,138.4 L 565.4,139.0 L 568.9,139.5 L 572.3,140.1 L 575.8,140.6 L 579.2,141.1 L 582.7,141.7 L 586.1,142.2 L 589.6,142.7 L 593.0,143.2 L 596.4,143.6 L 599.9,144.1 L 603.3,144.6 L 606.8,145.0 L 610.2,145.5 L 613.7,145.9 L 617.1,146.3 L 620.6,146.7 L 624.0,147.1 L 627.4,147.5 L 630.9,147.9 L 634.3,148.3 L 637.8,148.7 L 641.2,149.1 L 644.7,149.4 L 648.1,149.8 L 651.6,150.1 L 655.0,150.5 L 658.4,150.8 L 661.9,151.2 L 665.3,151.5 L 668.8,151.8 L 672.2,152.1 L 675.7,152.4 L 679.1,152.7 L 682.6,153.0 L 686.0,153.3 L 689.4,153.6 L 692.9,153.9 L 696.3,154.1 L 699.8,154.4 L 703.2,154.7 L 706.7,154.9 L 710.1,155.2 L 713.6,155.4 L 717.0,155.7 L 720.4,155.9 L 723.9,156.1 L 727.3,156.4 L 730.8,156.6 L 734.2,156.8 L 737.7,157.0 L 741.1,157.2 L 744.6,157.4 L 748.0,157.6 L 751.4,157.8 L 754.9,158.0 L 758.3,158.2 L 761.8,158.4 L 765.2,158.6 L 768.7,158.8 L 772.1,159.0 L 775.6,159.1 L 779.0,159.3 L 782.4,159.5 L 785.9,159.6 L 789.3,159.8 L 792.8,160.0 L 796.2,160.1 L 799.7,160.3 L 803.1,160.4 L 806.6,160.6 L 810.0,160.7 L 813.4,160.8 L 816.9,161.0 L 820.3,161.1 L 823.8,161.2 L 827.2,161.4 L 830.7,161.5 L 834.1,161.6 L 837.6,161.8 L 841.0,161.9" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <path d="M 500.0,210.0 L 503.4,209.2 L 506.9,208.4 L 510.3,207.6 L 513.8,206.9 L 517.2,206.1 L 520.7,205.4 L 524.1,204.7 L 527.6,203.9 L 531.0,203.3 L 534.4,202.6 L 537.9,201.9 L 541.3,201.3 L 544.8,200.6 L 548.2,200.0 L 551.7,199.4 L 555.1,198.8 L 558.6,198.2 L 562.0,197.6 L 565.4,197.0 L 568.9,196.5 L 572.3,195.9 L 575.8,195.4 L 579.2,194.9 L 582.7,194.3 L 586.1,193.8 L 589.6,193.3 L 593.0,192.8 L 596.4,192.4 L 599.9,191.9 L 603.3,191.4 L 606.8,191.0 L 610.2,190.5 L 613.7,190.1 L 617.1,189.7 L 620.6,189.3 L 624.0,188.9 L 627.4,188.5 L 630.9,188.1 L 634.3,187.7 L 637.8,187.3 L 641.2,186.9 L 644.7,186.6 L 648.1,186.2 L 651.6,185.9 L 655.0,185.5 L 658.4,185.2 L 661.9,184.8 L 665.3,184.5 L 668.8,184.2 L 672.2,183.9 L 675.7,183.6 L 679.1,183.3 L 682.6,183.0 L 686.0,182.7 L 689.4,182.4 L 692.9,182.1 L 696.3,181.9 L 699.8,181.6 L 703.2,181.3 L 706.7,181.1 L 710.1,180.8 L 713.6,180.6 L 717.0,180.3 L 720.4,180.1 L 723.9,179.9 L 727.3,179.6 L 730.8,179.4 L 734.2,179.2 L 737.7,179.0 L 741.1,178.8 L 744.6,178.6 L 748.0,178.4 L 751.4,178.2 L 754.9,178.0 L 758.3,177.8 L 761.8,177.6 L 765.2,177.4 L 768.7,177.2 L 772.1,177.0 L 775.6,176.9 L 779.0,176.7 L 782.4,176.5 L 785.9,176.4 L 789.3,176.2 L 792.8,176.0 L 796.2,175.9 L 799.7,175.7 L 803.1,175.6 L 806.6,175.4 L 810.0,175.3 L 813.4,175.2 L 816.9,175.0 L 820.3,174.9 L 823.8,174.8 L 827.2,174.6 L 830.7,174.5 L 834.1,174.4 L 837.6,174.2 L 841.0,174.1" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <path d="M 500.0,126.0 L 503.4,127.7 L 506.9,131.1 L 510.3,136.1 L 513.8,142.2 L 517.2,149.2 L 520.7,156.8 L 524.1,164.6 L 527.6,172.2 L 531.0,179.4 L 534.4,185.8 L 537.9,191.2 L 541.3,195.3 L 544.8,198.1 L 548.2,199.4 L 551.7,199.4 L 555.1,197.9 L 558.6,195.2 L 562.0,191.4 L 565.4,186.7 L 568.9,181.4 L 572.3,175.7 L 575.8,169.9 L 579.2,164.2 L 582.7,158.9 L 586.1,154.2 L 589.6,150.2 L 593.0,147.3 L 596.4,145.3 L 599.9,144.4 L 603.3,144.6 L 606.8,145.8 L 610.2,147.9 L 613.7,150.9 L 617.1,154.4 L 620.6,158.5 L 624.0,162.8 L 627.4,167.1 L 630.9,171.4 L 634.3,175.3 L 637.8,178.7 L 641.2,181.6 L 644.7,183.7 L 648.1,185.1 L 651.6,185.7 L 655.0,185.5 L 658.4,184.5 L 661.9,182.8 L 665.3,180.5 L 668.8,177.8 L 672.2,174.8 L 675.7,171.5 L 679.1,168.3 L 682.6,165.1 L 686.0,162.2 L 689.4,159.7 L 692.9,157.6 L 696.3,156.1 L 699.8,155.1 L 703.2,154.7 L 706.7,155.0 L 710.1,155.8 L 713.6,157.1 L 717.0,158.8 L 720.4,160.9 L 723.9,163.2 L 727.3,165.6 L 730.8,168.1 L 734.2,170.4 L 737.7,172.6 L 741.1,174.4 L 744.6,175.9 L 748.0,177.0 L 751.4,177.7 L 754.9,177.9 L 758.3,177.7 L 761.8,177.0 L 765.2,176.0 L 768.7,174.7 L 772.1,173.1 L 775.6,171.4 L 779.0,169.5 L 782.4,167.7 L 785.9,166.0 L 789.3,164.4 L 792.8,163.0 L 796.2,161.9 L 799.7,161.1 L 803.1,160.7 L 806.6,160.6 L 810.0,160.8 L 813.4,161.3 L 816.9,162.1 L 820.3,163.1 L 823.8,164.3 L 827.2,165.6 L 830.7,167.0 L 834.1,168.4 L 837.6,169.7 L 841.0,170.8" fill="none" stroke="#38bdf8" stroke-width="2.2"/>
+  <text x="720" y="132" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">|c|·e^(Re(a)t)</text>
+
+  <line x1="486" y1="230" x2="878" y2="230" stroke="#30363d" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Periodicidad en pulsacion 2pi -->
+  <text x="488" y="254" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Solapamiento en frecuencia discreta: Ω₀ = 0 ≡ Ω₀ = 2π</text>
+  <text x="488" y="274" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.8">Muestrear en n ∈ ℤ hace indistinguible e^(jΩ₀n) de e^(j(Ω₀+2πk)n)</text>
+
+  <line x1="488" y1="345" x2="866" y2="345" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#arrowMuted)"/>
+  <line x1="500" y1="382" x2="500" y2="294" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#arrowMuted)"/>
+  <path d="M 500.0,315.0 L 503.9,317.8 L 507.8,325.8 L 511.7,337.4 L 515.6,350.4 L 519.5,362.4 L 523.4,371.1 L 527.3,374.9 L 531.2,373.1 L 535.1,365.9 L 539.0,354.9 L 542.9,341.9 L 546.8,329.6 L 550.7,320.1 L 554.6,315.4 L 558.5,316.2 L 562.4,322.4 L 566.3,333.0 L 570.2,345.7 L 574.1,358.4 L 578.0,368.5 L 581.9,374.2 L 585.8,374.4 L 589.7,369.0 L 593.6,359.1 L 597.5,346.6 L 601.4,333.7 L 605.3,323.0 L 609.2,316.4 L 613.1,315.2 L 617.0,319.7 L 620.9,328.9 L 624.8,341.1 L 628.7,354.1 L 632.6,365.3 L 636.5,372.8 L 640.4,375.0 L 644.3,371.5 L 648.2,363.1 L 652.1,351.2 L 656.0,338.2 L 659.9,326.4 L 663.8,318.2 L 667.7,315.0 L 671.6,317.5 L 675.6,325.1 L 679.5,336.5 L 683.4,349.5 L 687.3,361.7 L 691.2,370.7 L 695.1,374.8 L 699.0,373.4 L 702.9,366.5 L 706.8,355.7 L 710.7,342.8 L 714.6,330.3 L 718.5,320.6 L 722.4,315.5 L 726.3,316.0 L 730.2,321.9 L 734.1,332.2 L 738.0,344.9 L 741.9,357.6 L 745.8,368.0 L 749.7,374.0 L 753.6,374.5 L 757.5,369.5 L 761.4,359.9 L 765.3,347.4 L 769.2,334.5 L 773.1,323.6 L 777.0,316.7 L 780.9,315.1 L 784.8,319.2 L 788.7,328.1 L 792.6,340.3 L 796.5,353.3 L 800.4,364.7 L 804.3,372.4 L 808.2,375.0 L 812.1,371.9 L 816.0,363.7 L 819.9,352.0 L 823.8,339.0 L 827.7,327.1 L 831.6,318.6 L 835.5,315.0 L 839.4,317.2 L 843.3,324.5 L 847.2,335.7" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <line x1="500" y1="345" x2="500" y2="315" stroke="#34d399" stroke-width="2.2"/><circle cx="500" cy="315" r="4.2" fill="#34d399"/><line x1="556" y1="345" x2="556" y2="315" stroke="#34d399" stroke-width="2.2"/><circle cx="556" cy="315" r="4.2" fill="#34d399"/><line x1="612" y1="345" x2="612" y2="315" stroke="#34d399" stroke-width="2.2"/><circle cx="612" cy="315" r="4.2" fill="#34d399"/><line x1="668" y1="345" x2="668" y2="315" stroke="#34d399" stroke-width="2.2"/><circle cx="668" cy="315" r="4.2" fill="#34d399"/><line x1="724" y1="345" x2="724" y2="315" stroke="#34d399" stroke-width="2.2"/><circle cx="724" cy="315" r="4.2" fill="#34d399"/><line x1="780" y1="345" x2="780" y2="315" stroke="#34d399" stroke-width="2.2"/><circle cx="780" cy="315" r="4.2" fill="#34d399"/><line x1="836" y1="345" x2="836" y2="315" stroke="#34d399" stroke-width="2.2"/><circle cx="836" cy="315" r="4.2" fill="#34d399"/>
+  <text x="860" y="360" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">n</text>
+
+  <!-- Nota inferior periodicidad temporal -->
+  <rect x="488" y="388" width="388" height="44" rx="8" fill="#161b22" stroke="#34d399" stroke-width="1.2"/>
+  <text x="682" y="407" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">Periodicidad temporal discreta: x[n] = e^(jΩ₀n) periódica</text>
+  <text x="682" y="424" text-anchor="middle" fill="#e6edf3" font-family="Segoe UI, Arial, sans-serif" font-size="11">solo si Ω₀/(2π) = k/N₀ ∈ ℚ  (p. ej. cos(n) NO es periódica)</text>
+</svg>

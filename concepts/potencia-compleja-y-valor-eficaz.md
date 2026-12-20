@@ -164,4 +164,7 @@ Aunque la potencia reactiva $Q$ tiene media nula y no realiza trabajo útil en l
 - [[elementos-con-memoria-y-condiciones-iniciales]] — Explica cómo bobinas y condensadores almacenan energía temporalmente en sus campos, dando lugar a $Q \neq 0$ y $p(t) < 0$ en partes del ciclo.
 - [[fasores-impedancia-y-admitancia]] — Define los fasores $V, I$, la impedancia $Z(j\omega) = R + jX$ y la admitancia $Y(j\omega) = G + jB$ sobre los que se calcula $S = P + jQ$.
 - [[bobinas-acopladas-y-transformador-ideal]] — Muestra cómo un transformador ideal transfiere la potencia compleja sin pérdidas ni almacenamiento ($S_1 + S_2 = 0$).
+- [[maxima-transferencia-de-potencia-y-everitt]] — Maximiza la potencia media entregada a la carga igualando resistencias y conjugando la impedancia del generador $Z_g$ ($Z_L = Z_g^*$).
+- [[resonancia-y-respuesta-en-frecuencia-rlc]] — Usa la potencia media $P_{\text{av}}$ y las energías medias almacenadas para definir el factor de calidad $Q$ (distinto de la potencia reactiva).
+- [[energia-potencia-y-parametros-de-senal]] — Generaliza la potencia media y el valor eficaz normalizados sobre $1\,\Omega$ para clasificar cualquier señal continua o discreta en el dominio del tiempo.
 - [[map-circuitos-iacr]] — Ubica la potencia compleja y el valor eficaz dentro del bloque de acoplamiento, potencia y resonancia.

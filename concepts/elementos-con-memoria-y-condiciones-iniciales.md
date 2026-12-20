@@ -135,4 +135,8 @@ Si dos condensadores cargados a tensiones distintas se unen de golpe en paralelo
 - [[circuitos-de-primer-orden-rc-y-rl]] — Utiliza las condiciones iniciales $v_C(0^+)$ o $i_L(0^+)$ y el escalón unidad aquí definidos para resolver la evolución exponencial completa en el tiempo.
 - [[bobinas-acopladas-y-transformador-ideal]] — Extiende la energía magnética $W_M$ a pares de bobinas acopladas y muestra el límite del transformador ideal sin memoria.
 - [[potencia-compleja-y-valor-eficaz]] — Relaciona el almacenamiento reversible de $W_M$ y $W_E$ con la potencia reactiva y las energías medias en régimen sinusoidal.
+- [[resonancia-y-respuesta-en-frecuencia-rlc]] — Muestra cómo la energía total entre bobina y condensador permanece constante durante la resonancia al intercambiar $W_E$ y $W_M$.
+- [[senales-basicas-impulso-escalon-y-exponenciales]] — Formaliza mediante la delta de Dirac $\delta(t)$ y el escalón unidad $u(t)$ los saltos bruscos y conmutaciones instantáneas en bobinas y condensadores ideales.
+- [[sistemas-interconexion-y-propiedades]] — Generaliza el concepto físico de memoria en $L$ y $C$ a la definición matemática de sistemas dinámicos, causales e invariantes.
+- [[ecuaciones-diferenciales-y-en-diferencias-sli]] — Explica cómo $v_C(0^-)$ e $i_L(0^-)$ generan una respuesta propia y por qué anularlas garantiza linealidad en sistemas lineales e invariantes (SLI).
 - [[map-circuitos-iacr]] — Sitúa los elementos con memoria y el método de evaluación inicial como puerta de entrada al bloque de régimen transitorio.

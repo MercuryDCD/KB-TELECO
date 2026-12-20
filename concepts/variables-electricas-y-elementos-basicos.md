@@ -109,4 +109,7 @@ El modelo lineal falla ante excitaciones extremas o semiconductores. Un diodo re
 - [[fasores-impedancia-y-admitancia]] — Convierte las leyes de $R$, $L$ y $C$ en impedancias y admitancias (oposición y facilidad de paso según la frecuencia) en régimen sinusoidal.
 - [[bobinas-acopladas-y-transformador-ideal]] — Generaliza el flujo magnético de una bobina al enlace mutuo entre dos devanados y al transformador ideal.
 - [[potencia-compleja-y-valor-eficaz]] — Extiende la potencia instantánea y $P_{\text{av}}$ al dominio fasorial (números complejos de amplitud y fase) mediante la potencia compleja y el valor eficaz.
+- [[maxima-transferencia-de-potencia-y-everitt]] — Usa la conservación de potencia en elementos pasivos para hallar la carga óptima y demostrar el teorema de Everitt en redes $LC$ sin pérdidas.
+- [[resonancia-y-respuesta-en-frecuencia-rlc]] — Combina $R$, $L$ y $C$ en un circuito de segundo orden (con dos almacenes de energía) para equilibrar sus energías en resonancia.
+- [[energia-potencia-y-parametros-de-senal]] — Abstrae la potencia eléctrica física $p(t)=R\,i^2(t)$ al convenio normalizado de $1\,\Omega$ en señales continuas y discretas.
 - [[map-circuitos-iacr]] — Ubica esta nota como punto de partida del bloque de fundamentos en el mapa de la asignatura.

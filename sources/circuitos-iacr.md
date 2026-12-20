@@ -1,7 +1,6 @@
 ---
 subject: "Introducción al Análisis de Circuitos"
-source_root: "C:/Users/Dani/Desktop/Carpetas/TELECOBBDD/year-1/semester-1/circuitos-iacr"
-status: in-progress
+status: completed
 map_note: "[[map-circuitos-iacr]]"
 updated: 2026-12-20
 ---
@@ -48,10 +47,10 @@ updated: 2026-12-20
 - [x] `concepts/potencia-compleja-y-valor-eficaz.md` — **CREATE** | Fuentes: `.cache/circuitos-iacr/IACR_Tema_VI_v3.md`, `FORMULARIO IACR.md` (potencia instantánea, activa $P$, reactiva $Q$, compleja $S$, valor eficaz RMS)
 
 ### Lote 6 — Transferencia Máxima, Resonancia y Respuesta en Frecuencia
-- [ ] `concepts/maxima-transferencia-de-potencia-y-everitt.md` — **CREATE** | Fuentes: `.cache/circuitos-iacr/IACR_Tema_VI_v3.md` (adaptación conjugada de impedancias, rendimiento, teorema de Everitt)
-- [ ] `concepts/resonancia-y-respuesta-en-frecuencia-rlc.md` — **CREATE** | Fuentes: `.cache/circuitos-iacr/IACR_Tema_VI_v3.md`, `FORMULARIO IACR.md` (circuitos resonantes serie y paralelo, factor de calidad $Q$, función de transferencia $H(j\omega)$ y amortiguamiento)
+- [x] `concepts/maxima-transferencia-de-potencia-y-everitt.md` — **CREATE** | Fuentes: `.cache/circuitos-iacr/IACR_Tema_VI_v3.md` (adaptación conjugada de impedancias, rendimiento, teorema de Everitt)
+- [x] `concepts/resonancia-y-respuesta-en-frecuencia-rlc.md` — **CREATE** | Fuentes: `.cache/circuitos-iacr/IACR_Tema_VI_v3.md`, `FORMULARIO IACR.md` (circuitos resonantes serie y paralelo, factor de calidad $Q$, función de transferencia $H(j\omega)$ y amortiguamiento)
 
 ## Checklist de Cierre de Archivo
-- [ ] Crear/actualizar `maps/year-1/semester-1/circuitos-iacr/map-circuitos-iacr.md` organizado por bloques conceptuales (nunca `Lote N` ni `Tema/Clase N`)
-- [ ] Eliminar `source_root` y cualquier ruta absoluta de este plan al cerrar la asignatura
-- [ ] Cambiar `status` a `completed` y actualizar `updated`
+- [x] Crear/actualizar `maps/year-1/semester-1/circuitos-iacr/map-circuitos-iacr.md` organizado por bloques conceptuales (nunca `Lote N` ni `Tema/Clase N`)
+- [x] Eliminar `source_root` y cualquier ruta absoluta de este plan al cerrar la asignatura
+- [x] Cambiar `status` a `completed` y actualizar `updated`

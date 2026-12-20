@@ -30,6 +30,25 @@ taxonomy:
         - fundamentos-de-circuitos
         - analisis-temporal-y-fasorial
         - acoplamiento-potencia-y-resonancia
+    - id: matematicas
+      label: "Matemáticas"
+      color: "#38bdf8"
+      order: 2
+      subareas:
+        - logica-y-estructuras-discretas
+        - algebra-lineal-y-matricial
+        - geometria-euclidea-y-espectral
+        - fundamentos-del-analisis-real
+        - calculo-diferencial-e-integral
+        - sucesiones-y-series
+    - id: senales-y-sistemas
+      label: "Señales y Sistemas"
+      color: "#10b981"
+      order: 3
+      subareas:
+        - analisis-temporal-y-sistemas-sli
+        - fourier-y-analisis-espectral
+        - laplace-z-y-muestreo
 
 
 concepts:

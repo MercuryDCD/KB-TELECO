@@ -171,4 +171,8 @@ Aquí cada fasor toma por módulo la amplitud de pico $A_m$. En redes de potenci
 - [[analisis-por-mallas-y-nudos]] — Usa directamente impedancias y admitancias para construir sistemas matriciales sistemáticos de corrientes de malla o tensiones de nudo.
 - [[bobinas-acopladas-y-transformador-ideal]] — Convierte la inducción entre bobinas en reactancias mutuas $j\omega M$ (donde $M$ es la inductancia mutua) y escala impedancias según la relación de espiras $(N_1/N_2)^2$.
 - [[potencia-compleja-y-valor-eficaz]] — Calcula potencia activa, reactiva y aparente a partir de fasores de pico o valores eficaces (RMS).
+- [[maxima-transferencia-de-potencia-y-everitt]] — Aplica la conjugación de impedancias ($Z_L = Z_g^*$, entre carga $Z_L$ y generador $Z_g$) para maximizar la potencia media entregada.
+- [[resonancia-y-respuesta-en-frecuencia-rlc]] — Estudia cómo varían $Z(j\omega)$ e $Y(j\omega)$ con la frecuencia en redes $RLC$ hasta anular su parte imaginaria en resonancia.
+- [[senales-basicas-impulso-escalon-y-exponenciales]] — Generaliza las sinusoides en el tiempo mediante exponenciales complejas continuas y discretas antes de pasar al análisis frecuencial.
+- [[autofunciones-sli-y-series-de-fourier]] — Extiende el análisis fasorial a excitaciones periódicas arbitrarias mediante la respuesta en frecuencia $H(j\omega)$ y la serie de Fourier.
 - [[map-circuitos-iacr]] — Sitúa el análisis fasorial como puerta de entrada al bloque de régimen permanente sinusoidal del curso.

@@ -174,4 +174,5 @@ En componentes reales, ninguna hipótesis ideal se cumple al $100\,\%$. El cobre
 - [[fasores-impedancia-y-admitancia]] — Transforma las derivadas mutuas $M\,di/dt$ en reactancias mutuas algebraicas $j\omega M$ en régimen sinusoidal estable.
 - [[analisis-por-mallas-y-nudos]] — Integra los términos mutuos $\pm j\omega M$ fuera de la diagonal en la matriz de impedancias $\mathbf{Z}$ por corrientes de malla.
 - [[potencia-compleja-y-valor-eficaz]] — Cuantifica la potencia activa y reactiva que atraviesa bobinas acopladas y explica la conservación de potencia en el transformador ideal.
+- [[maxima-transferencia-de-potencia-y-everitt]] — Usa el cambio de escala $(N_1/N_2)^2$ del transformador ideal para adaptar resistencias de carga distintas y lograr máxima potencia.
 - [[map-circuitos-iacr]] — Sitúa el acoplamiento magnético y el transformador ideal dentro del bloque de acoplamiento, potencia y resonancia.
