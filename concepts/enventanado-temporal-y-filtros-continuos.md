@@ -152,4 +152,8 @@ En el filtro inverso del $RC$, el término derivador hace que $|H_{\text{inv}}(j
 - [[resonancia-y-respuesta-en-frecuencia-rlc]] — Conecta los filtros de segundo orden, el corte a $-3\text{ dB}$, el diagrama de polos en el plano $s$ y el amortiguamiento $\zeta$ con circuitos reales.
 - [[circuitos-de-primer-orden-rc-y-rl]] — Estudia en el dominio temporal el circuito $RC$ analizado aquí como filtro paso bajo de Butterworth de primer orden.
 - [[sistemas-sli-respuesta-al-impulso-y-convolucion]] — Define la estabilidad BIBO ($\int|h(t)|dt < \infty$) y la invertibilidad ($h * h_{\text{inv}} = \delta$) en tiempo antes de traducirlas a polos y ceros.
+- [[funcion-de-transferencia-polos-ceros-y-laplace-unilateral]] — Generaliza $H(j\omega)$ a la función de transferencia $H(s)$ para sistemas inestables o con condiciones iniciales no nulas mediante polos, ceros y región de convergencia.
+- [[teorema-de-muestreo-nyquist-y-aliasing]] — Emplea el filtro paso bajo ideal $H_R(j\omega)$ como reconstructor teórico de señales muestreadas y explica los límites físicos de su respuesta `sinc` no causal.
+- [[muestreo-no-ideal-y-procesado-discreto-de-continuos]] — Aplica la inversión espectral de filtros para compensar la caída del retenedor de orden cero y traduce filtros continuos $H_c(j\omega)$ a equivalentes discretos.
+- [[enventanado-y-filtros-en-tiempo-discreto]] — Traslada el análisis de resolución, fuga espectral, filtros ideales y polos causales del semiplano izquierdo continuo al círculo unidad discreto.
 - [[map-ssit]] — Cierra el estudio del análisis de Fourier en tiempo continuo y prepara la generalización hacia la Transformada de Laplace bilateral.

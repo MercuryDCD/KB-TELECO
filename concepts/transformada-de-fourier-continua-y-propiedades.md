@@ -173,4 +173,8 @@ El espectro queda real y par, en consonancia con una señal real y par.
 - [[energia-potencia-y-parametros-de-senal]] — Define la energía total $E_x$ y distingue señales de energía finita frente a potencia media finita para saber qué forma de Parseval aplicar.
 - [[sistemas-sli-respuesta-al-impulso-y-convolucion]] — Define la integral de convolución y la condición de estabilidad BIBO que garantiza la existencia de $H(j\omega)$.
 - [[enventanado-temporal-y-filtros-continuos]] — Aplica la propiedad de modulación al recorte finito de señales y usa $Y(j\omega) = H(j\omega)X(j\omega)$ para analizar filtros ideales, redes $RC$ y filtros inversos.
+- [[teorema-de-muestreo-nyquist-y-aliasing]] — Aplica la transformada del tren de impulsos, la modulación y la dualidad con `sinc`. Permite muestrear y reconstruir señales continuas sin pérdida.
+- [[muestreo-no-ideal-y-procesado-discreto-de-continuos]] — Reutiliza la transformada de trenes periódicos de pulsos y del pulso rectangular desplazado para modelar el muestreo natural y el retenedor de orden cero.
+- [[transformada-de-laplace-bilateral-y-roc]] — Extiende la Transformada de Fourier al plano complejo $s = \sigma + j\omega$ para analizar señales crecientes que carecen de TF clásica.
+- [[transformada-de-fourier-en-tiempo-discreto-dtft]] — Adapta la descomposición espectral a secuencias de tiempo discreto, generando espectros continuos periódicos cada $2\pi$.
 - [[map-ssit]] — Sitúa la Transformada de Fourier y sus propiedades en el corazón del bloque espectral en tiempo continuo.

@@ -172,5 +172,9 @@ En procesado digital, calcular la suma de convolución directa exige un coste co
 - [[circuitos-de-primer-orden-rc-y-rl]] — Proporciona ejemplos físicos causales y estables de respuesta impulsiva exponencial $h(t) = \frac{1}{\tau}e^{-t/\tau}u(t)$, donde $\tau$ es la constante de tiempo.
 - [[autofunciones-sli-y-series-de-fourier]] — Demuestra que las exponenciales complejas atraviesan la convolución solo multiplicadas por $H(j\omega)$, abriendo el análisis espectral.
 - [[transformada-de-fourier-continua-y-propiedades]] — Sustituye la integral de convolución temporal por un producto directo de espectros $Y(j\omega) = X(j\omega)H(j\omega)$ en sistemas estables.
+- [[transformada-de-laplace-bilateral-y-roc]] — Extiende la transformación de la convolución al producto $X(s)H(s)$ cuando las señales o respuestas impulsivas crecen y carecen de TF.
 - [[enventanado-temporal-y-filtros-continuos]] — Resuelve la ecuación de invertibilidad $h * h_{\text{inv}} = \delta$ en frecuencia y traduce la estabilidad BIBO a polos en el semiplano izquierdo.
+- [[enventanado-y-filtros-en-tiempo-discreto]] — Traslada las condiciones temporales de causalidad y estabilidad BIBO de $h[n]$ al interior del círculo unidad en filtros discretos.
+- [[transformada-z-bilateral-y-roc]] — Extiende la convolución discreta al producto $X(z)H(z)$ cuando la respuesta al impulso o la entrada divergen sobre la circunferencia unidad.
+- [[analisis-en-plano-z-estabilidad-y-z-unilateral]] — Traduce directamente los criterios temporales de causalidad, estabilidad BIBO e invertibilidad de $h[n]$ a regiones de convergencia respecto a $|z| = 1$.
 - [[map-ssit]] — Ubica la caracterización impulsiva y la convolución como el núcleo central del bloque de sistemas SLI en el dominio del tiempo.

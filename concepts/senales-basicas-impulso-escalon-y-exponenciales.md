@@ -139,4 +139,8 @@ En circuitos ideales (como en [[elementos-con-memoria-y-condiciones-iniciales]])
 - [[sistemas-sli-respuesta-al-impulso-y-convolucion]] — Usa los impulsos $\delta(t)$ y $\delta[n]$ junto con el tamizado para deducir la convolución en sistemas lineales e invariantes (SLI).
 - [[autofunciones-sli-y-series-de-fourier]] — Emplea las sinusoides complejas armónicas como base ortogonal para descomponer señales periódicas y estudiar su paso por sistemas SLI.
 - [[transformada-de-fourier-continua-y-propiedades]] — Aprovecha la delta de Dirac en frecuencia para construir la transformada generalizada de sinusoides, constantes y trenes de impulsos.
+- [[teorema-de-muestreo-nyquist-y-aliasing]] — Modela el muestreo ideal mediante un tren de deltas de Dirac y conecta la periodicidad módulo $2\pi$ de las sinusoides discretas con el solapamiento espectral.
+- [[transformada-de-fourier-en-tiempo-discreto-dtft]] — Usa las exponenciales discretas $e^{j\Omega n}$, la delta de Kronecker $\delta[n]$ y el escalón $u[n]$ como base de sus pares canónicos periódicos.
+- [[transformada-de-laplace-bilateral-y-roc]] — Toma las exponenciales causales y anticausales junto con $\delta(t)$ y $u(t)$ como base de sus pares canónicos en $s$.
+- [[transformada-z-bilateral-y-roc]] — Usa la delta de Kronecker $\delta[n]$, el escalón $u[n]$ y las exponenciales discretas $a^n u[n]$ y $-a^n u[-n-1]$ como pares fundamentales en el plano $z$.
 - [[map-ssit]] — Integra el catálogo de señales elementales como cierre de la caja de herramientas previa al estudio de parámetros energéticos y sistemas SLI.

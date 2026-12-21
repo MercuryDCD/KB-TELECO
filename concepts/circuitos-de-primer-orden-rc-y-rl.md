@@ -148,4 +148,5 @@ Si una red incluye varios condensadores o bobinas que pueden agruparse en serie 
 - [[sistemas-sli-respuesta-al-impulso-y-convolucion]] — Interpreta los circuitos $RC$ y $RL$ descargados como sistemas lineales e invariantes (SLI) causales y estables cuya respuesta al impulso decae exponencialmente.
 - [[ecuaciones-diferenciales-y-en-diferencias-sli]] — Generaliza la ecuación de primer orden y la descomposición ZSR/ZIR a ecuaciones diferenciales y en diferencias de orden $N$ bajo reposo inicial.
 - [[enventanado-temporal-y-filtros-continuos]] — Reinterpreta el circuito $RC$ en frecuencia como filtro paso bajo de Butterworth de primer orden con corte a $-3\text{ dB}$ en $\omega_c = 1/RC$.
+- [[funcion-de-transferencia-polos-ceros-y-laplace-unilateral]] — Resuelve en el dominio $s$ la respuesta completa (ZSR y ZIR) de redes de primer orden incorporando directamente $v_C(0^-)$ o $i_L(0^-)$.
 - [[map-circuitos-iacr]] — Completa el bloque de análisis temporal en el dominio del tiempo y prepara la transición al régimen sinusoidal permanente.

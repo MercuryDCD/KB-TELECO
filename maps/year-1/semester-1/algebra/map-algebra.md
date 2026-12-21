@@ -2,7 +2,7 @@
 subject: "Álgebra"
 source: "[[algebra]]"
 status: in-progress
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 # Álgebra
 
@@ -28,6 +28,29 @@ Antes de operar con matrices o vectores, hace falta un lenguaje exacto que impid
 - [[logica-proposicional-predicados-y-demostracion]] — Empieza aquí para dominar conectivos lógicos, cuantificadores, demostraciones por inducción o absurdo y árboles de refutación.
 - [[teoria-de-conjuntos-y-funciones]] — Continúa con este concepto para evitar paradojas en conjuntos, operar colecciones y caracterizar aplicaciones inyectivas, sobreyectivas y biyectivas.
 
+## 2. Álgebra de Boole y Estructuras Algebraicas
+
+Con los conjuntos y la lógica ya fijados, el siguiente paso consiste en abstraer sus reglas operativas en estructuras reutilizables. Aquí se unifica el álgebra booleana de proposiciones, partes de un conjunto y bits mediante axiomas simétricos y dualidad. A continuación se clasifican las leyes de composición interna en grupos, anillos y cuerpos, distinguiendo cuándo existen inversos y divisores de cero en aritmética modular.
+
+- [[algebra-de-boole]] — Abstrae las leyes lógicas, conjuntistas y binarias bajo cuatro axiomas simétricos, el principio de dualidad y las leyes de De Morgan y absorción.
+- [[grupos-anillos-y-cuerpos]] — Clasifica las estructuras algebraicas de una y dos operaciones internas hasta llegar a los cuerpos reales, complejos y finitos necesarios para el álgebra lineal.
+
+## 3. Matrices, Rango y Sistemas Lineales
+
+Una vez fijadas las reglas de los cuerpos numéricos, pasamos a resolver sistemas de muchas ecuaciones e incógnitas de forma mecánica. Las matrices agrupan coeficientes en tablas ordenadas, las operaciones elementales desacoplan variables sin perder soluciones y las simetrías estructurales aceleran los cálculos. Finalmente, los determinantes y el rango deciden si un sistema carece de solución, tiene una única respuesta o deja variables libres.
+
+- [[matrices-operaciones-y-eliminacion-gaussiana]] — Empieza aquí para dominar la aritmética matricial, la trasposición, las operaciones elementales por filas, Gauss-Jordan y el cálculo de la inversa por bloques.
+- [[matrices-especiales-y-determinantes]] — Clasifica matrices triangulares, simétricas, ortogonales, hermíticas y unitarias, e introduce inversas laterales, determinantes por Laplace, adjunto clásico y regla de Cramer.
+- [[rango-y-teorema-de-rouche-frobenius]] — Usa el número de pivotes tras escalonar para definir el rango y clasificar sistemas mediante Rouché-Frobenius. También enlaza el cuerpo binario y los circuitos eléctricos.
+
+## 4. Espacios Vectoriales, Bases y Coordenadas
+
+Tras dominar las matrices y los sistemas homogéneos, abstraemos sus reglas en espacios vectoriales donde coexisten flechas, listas de bits, matrices y polinomios. En este bloque aprendes a aislar subespacios válidos y a combinarlos mediante intersección, suma y suma directa. Después eliminas redundancias con la independencia lineal y mides grados de libertad mediante bases y dimensión. Por último, traduces cualquier vector a coordenadas que cambian de referencia con matrices invertibles.
+
+- [[espacios-y-subespacios-vectoriales]] — Define los axiomas de un espacio vectorial sobre reales, complejos o bits, caracteriza los subespacios mediante cierre lineal y distingue suma de suma directa.
+- [[independencia-lineal-bases-y-dimension]] — Traduce la ausencia de redundancias a sistemas homogéneos, demuestra que toda base comparte tamaño fijo (dimensión) y relaciona subespacios con la fórmula de Grassmann.
+- [[coordenadas-espacio-fila-y-cambio-de-base]] — Traduce vectores abstractos a tuplas mediante coordenadas, extrae bases por espacio fila y cambia referencias con la matriz de paso.
+
 ---
 
-Este mapa incorporará el álgebra de Boole, las estructuras algebraicas, los sistemas lineales y los espacios vectoriales. Después añadirá los códigos correctores y el análisis espectral conforme avancen los lotes.
+Este mapa incorporará a continuación las aplicaciones lineales, su representación matricial y los códigos correctores de errores. Después añadirá los espacios euclídeos y el análisis espectral conforme avancen los lotes.

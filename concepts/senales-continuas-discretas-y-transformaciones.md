@@ -157,4 +157,5 @@ El integrador y el acumulador exigen que la cola pasada de la señal ($t \to -\i
 - [[energia-potencia-y-parametros-de-senal]] — Cuantifica el tamaño de las señales mediante su energía y potencia media y demuestra cómo les afectan el desplazamiento, la reflexión y el escalado temporal.
 - [[sistemas-interconexion-y-propiedades]] — Evalúa la memoria, causalidad, invertibilidad, estabilidad (entrada acotada frente a salida acotada), invarianza y linealidad sobre los operadores básicos aquí introducidos.
 - [[sistemas-sli-respuesta-al-impulso-y-convolucion]] — Reutiliza el orden de reflexión y desplazamiento temporal para calcular la convolución gráfica y generaliza los operadores básicos mediante su respuesta impulsiva.
+- [[muestreo-no-ideal-y-procesado-discreto-de-continuos]] — Conecta las secuencias $x[n] = x(nT_s)$ y la interpolación discreta con la conversión continuo-discreto (C/D), discreto-continuo (D/C) y el retardo fraccionario.
 - [[map-ssit]] — Ubica la taxonomía de señales, las transformaciones del eje temporal y los operadores básicos como punto de partida del bloque temporal en Señales y Sistemas.

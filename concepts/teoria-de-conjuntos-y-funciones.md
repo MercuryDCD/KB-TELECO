@@ -14,7 +14,7 @@ aliases:
   - imagen directa e inversa
 prerequisites:
   - "[[logica-proposicional-predicados-y-demostracion]]"
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # Teoría de Conjuntos y Funciones
@@ -131,4 +131,7 @@ Al componer funciones, ten cuidado con el orden de lectura: en $g \circ f$ actú
 ## Conceptos Relacionados
 
 - [[logica-proposicional-predicados-y-demostracion]] — Proporciona los predicados, cuantificadores y leyes de inferencia con los que se definen pertenencia, inclusión e invertibilidad.
+- [[algebra-de-boole]] — Generaliza las leyes de unión, intersección y complemento en el conjunto de partes $\wp(X)$ bajo cuatro axiomas simétricos.
+- [[grupos-anillos-y-cuerpos]] — Dota a un conjunto de una o dos operaciones internas para clasificar simetrías y saber cuándo invertir en sistemas finitos como $\mathbb{Z}_2$.
+- [[matrices-especiales-y-determinantes]] — Traslada las inversas por la izquierda (inyectividad) y por la derecha (sobreyectividad) a las inversas laterales de matrices rectangulares.
 - [[map-algebra]] — Ubica esta nota dentro del primer bloque de fundamentos discretos de la asignatura Álgebra.

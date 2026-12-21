@@ -120,4 +120,8 @@ En diseño práctico, los filtros **FIR** aseguran estabilidad y **fase lineal e
 - [[circuitos-de-primer-orden-rc-y-rl]] — Ejemplifica el caso continuo de orden $N = 1$ en redes $RC$ y $RL$, conectando ZSR/ZIR con respuesta forzada/libre y homogénea/particular.
 - [[elementos-con-memoria-y-condiciones-iniciales]] — Explica el origen físico de las condiciones iniciales: tensión en el condensador $v_C(0^-)$ y corriente en la bobina $i_L(0^-)$.
 - [[enventanado-temporal-y-filtros-continuos]] — Transforma la ecuación diferencial continua bajo reposo inicial en una respuesta en frecuencia racional $H(j\omega)$ para diseñar y analizar filtros causales.
+- [[funcion-de-transferencia-polos-ceros-y-laplace-unilateral]] — Resuelve algebraicamente las EDLCC continuas en el dominio $s$ y separa respuesta forzada y libre mediante la Transformada de Laplace unilateral.
+- [[transformada-de-fourier-en-tiempo-discreto-dtft]] — Aporta la propiedad del retardo entero para transformar ecuaciones en diferencias estables al dominio de la pulsación $\Omega$.
+- [[enventanado-y-filtros-en-tiempo-discreto]] — Analiza las ecuaciones en diferencias bajo reposo inicial mediante cocientes racionales en $e^{-j\Omega}$ y evalúa su estabilidad en el círculo unidad.
+- [[analisis-en-plano-z-estabilidad-y-z-unilateral]] — Resuelve algebraicamente las ecuaciones en diferencias en el plano $z$, clasifica sus ROC posibles y separa respuesta forzada y libre con Transformada Z unilateral.
 - [[map-ssit]] — Cierra el segundo bloque conceptual del dominio del tiempo en Señales y Sistemas y abre el paso al análisis espectral con autofunciones SLI y transformadas.

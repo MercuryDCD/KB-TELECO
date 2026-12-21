@@ -188,4 +188,5 @@ Existe un compromiso directo entre **selectividad** ($\text{BW}_{3\text{ dB}}$ e
 - [[potencia-compleja-y-valor-eficaz]] — Define la potencia media $P_{\text{av}}$ y las energías medias almacenadas que intervienen en la definición universal de $Q$.
 - [[maxima-transferencia-de-potencia-y-everitt]] — Comparte la condición de cancelación de reactancias ($X_L + X_g = 0$) que da paso a los circuitos resonantes de adaptación.
 - [[enventanado-temporal-y-filtros-continuos]] — Generaliza la respuesta en frecuencia $H(j\omega)$ y el corte a $-3\text{ dB}$ a filtros racionales continuos y su diagrama polo-cero.
+- [[funcion-de-transferencia-polos-ceros-y-laplace-unilateral]] — Extiende el análisis frecuencial de redes de segundo orden a la función de transferencia $H(s)$ y diagnostica estabilidad y fase mínima en el plano $s$.
 - [[map-circuitos-iacr]] — Cierra el recorrido de la asignatura conectando tiempo, energía, fasores y respuesta en frecuencia.

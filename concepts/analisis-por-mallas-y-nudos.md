@@ -17,7 +17,7 @@ prerequisites:
   - "[[leyes-de-kirchhoff-y-topologia-circuital]]"
   - "[[fuentes-y-amplificador-operacional-ideal]]"
   - "[[fasores-impedancia-y-admitancia]]"
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # Análisis por Mallas y Nudos
@@ -137,4 +137,6 @@ Resolver mediante determinantes (regla de Cramer) solo sirve a mano para sistema
 - [[teoremas-de-thevenin-y-norton]] — Permite convertir fuentes reales antes de elegir mallas o nudos, o reducir subredes antes de plantear el sistema completo.
 - [[fasores-impedancia-y-admitancia]] — Define las impedancias $Z(j\omega)$ y admitancias $Y(j\omega)$ dependientes de la frecuencia angular $\omega$ con las que se rellenan las matrices.
 - [[bobinas-acopladas-y-transformador-ideal]] — Incorpora la inductancia mutua $M$ ($\pm j\omega M$) en las entradas compartidas de $\mathbf{Z}$ y refleja impedancias a través de transformadores.
+- [[matrices-especiales-y-determinantes]] — Fundamenta la simetría de $\mathbf{Z}$ y $\mathbf{Y}$ en redes pasivas. También explica el cálculo por regla de Cramer en sistemas pequeños frente a factorización LU.
+- [[rango-y-teorema-de-rouche-frobenius]] — Explica por qué fijar un nodo de referencia elimina una ecuación redundante y garantiza rango completo ($\operatorname{rn}(\mathbf{Y}) = N - 1$) con solución única.
 - [[map-circuitos-iacr]] — Completa el bloque de análisis sinusoidal y sistemático como herramienta previa al acoplamiento magnético y la potencia.

@@ -180,4 +180,5 @@ Las señales patológicas que violan Dirichlet (como $\sin(1/t)$ en $(0,1)$, con
 - [[sistemas-sli-respuesta-al-impulso-y-convolucion]] — Proporciona la integral de convolución con $h(t)$ de la que se deduce inmediatamente que $e^{st}$ y $e^{j\omega t}$ son autofunciones SLI.
 - [[fasores-impedancia-y-admitancia]] — Conecta el caso particular de una única frecuencia $\omega$ en redes eléctricas lineales, donde $H(j\omega)$ adopta la forma de función de red o impedancia/admitancia.
 - [[transformada-de-fourier-continua-y-propiedades]] — Extiende la serie de Fourier haciendo $T_0 \to \infty$ para analizar señales aperiódicas de energía finita y unifica ambos mundos mediante deltas de Dirac.
+- [[transformada-de-fourier-en-tiempo-discreto-dtft]] — Adapta las autofunciones discretas $e^{j\Omega n}$ y la serie finita de $N_0$ armónicos al espectro periódico de las secuencias.
 - [[map-ssit]] — Integra las autofunciones SLI y las series de Fourier como apertura del bloque de análisis espectral en tiempo continuo.

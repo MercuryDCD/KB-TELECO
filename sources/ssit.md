@@ -1,9 +1,8 @@
 ---
 subject: "Señales y Sistemas"
-source_root: "C:/Users/Dani/Desktop/Carpetas/TELECOBBDD/year-2/semester-1/ssit"
-status: in-progress
+status: completed
 map_note: "[[map-ssit]]"
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # Plan de Extracción — Señales y Sistemas (SSIT)
@@ -45,22 +44,22 @@ updated: 2026-12-20
 - [x] `concepts/enventanado-temporal-y-filtros-continuos.md` — **CREATE** | Fuentes: `.cache/ssit/Cap_2-Analisis_de_Fourier_Continuo_GITST.md`, `SSIT_PARCIAL_CONEXPLICACION.md` (enventanado temporal, filtros ideales y causalidad, análisis frecuencial de filtros EDLCC, sistemas de segundo orden y filtro inverso; puente con `[[resonancia-y-respuesta-en-frecuencia-rlc]]`)
 
 ### Lote 4 — Transformada de Laplace (Bilateral y Unilateral)
-- [ ] `concepts/transformada-de-laplace-bilateral-y-roc.md` — **CREATE** | Fuentes: `.cache/ssit/Cap_2-Analisis_de_Fourier_Continuo_GITST.md` (definición bilateral en $s=\sigma+j\omega$, vínculo con la TF en el eje $j\omega$, región de convergencia ROC y sus reglas geométricas, pares básicos y propiedades)
-- [ ] `concepts/funcion-de-transferencia-polos-ceros-y-laplace-unilateral.md` — **CREATE** | Fuentes: `.cache/ssit/Cap_2-Analisis_de_Fourier_Continuo_GITST.md` (diagrama polo-cero de $H(s)$, fracciones simples, relación entre ROC, causalidad, estabilidad BIBO e invertibilidad; transformada de Laplace unilateral con condiciones iniciales)
+- [x] `concepts/transformada-de-laplace-bilateral-y-roc.md` — **CREATE** | Fuentes: `.cache/ssit/Cap_2-Analisis_de_Fourier_Continuo_GITST.md` (definición bilateral en $s=\sigma+j\omega$, vínculo con la TF en el eje $j\omega$, región de convergencia ROC y sus reglas geométricas, pares básicos y propiedades)
+- [x] `concepts/funcion-de-transferencia-polos-ceros-y-laplace-unilateral.md` — **CREATE** | Fuentes: `.cache/ssit/Cap_2-Analisis_de_Fourier_Continuo_GITST.md` (diagrama polo-cero de $H(s)$, fracciones simples, relación entre ROC, causalidad, estabilidad BIBO e invertibilidad; transformada de Laplace unilateral con condiciones iniciales)
 
 ### Lote 5 — Muestreo, Aliasing y Reconstrucción
-- [ ] `concepts/teorema-de-muestreo-nyquist-y-aliasing.md` — **CREATE** | Fuentes: `.cache/ssit/Capítulo 3_4_Muestreo_TFdeSecuencias_Completo_GITST.md` (muestreo ideal por tren de deltas, periodicidad espectral cada $\omega_s$, teorema de Nyquist-Shannon, solapamiento espectral o *aliasing* e interpolación ideal mediante `sinc`)
-- [ ] `concepts/muestreo-no-ideal-y-procesado-discreto-de-continuos.md` — **CREATE** | Fuentes: `.cache/ssit/Capítulo 3_4_Muestreo_TFdeSecuencias_Completo_GITST.md` (muestreo natural e instantáneo, retenedor de orden cero ZOH, secuencia asociada $x[n]=x_c(nT_s)$ e implementación discreta de filtros continuos)
+- [x] `concepts/teorema-de-muestreo-nyquist-y-aliasing.md` — **CREATE** | Fuentes: `.cache/ssit/Capítulo 3_4_Muestreo_TFdeSecuencias_Completo_GITST.md` (muestreo ideal por tren de deltas, periodicidad espectral cada $\omega_s$, teorema de Nyquist-Shannon, solapamiento espectral o *aliasing* e interpolación ideal mediante `sinc`)
+- [x] `concepts/muestreo-no-ideal-y-procesado-discreto-de-continuos.md` — **CREATE** | Fuentes: `.cache/ssit/Capítulo 3_4_Muestreo_TFdeSecuencias_Completo_GITST.md` (muestreo natural e instantáneo, retenedor de orden cero ZOH, secuencia asociada $x[n]=x_c(nT_s)$ e implementación discreta de filtros continuos)
 
 ### Lote 6 — Fourier en Tiempo Discreto (DTFT) y Filtros Discretos
-- [ ] `concepts/transformada-de-fourier-en-tiempo-discreto-dtft.md` — **CREATE** | Fuentes: `.cache/ssit/Capítulo 3_4_Muestreo_TFdeSecuencias_Completo_GITST.md` (autofunciones discretas, definición de DTFT $X(e^{j\Omega})$, periodicidad $2\pi$, secuencias periódicas, propiedades y teorema de Parseval discreto)
-- [ ] `concepts/enventanado-y-filtros-en-tiempo-discreto.md` — **CREATE** | Fuentes: `.cache/ssit/Capítulo 3_4_Muestreo_TFdeSecuencias_Completo_GITST.md` (enventanado temporal y fuga espectral en secuencias, filtros discretos ideales en $[-\pi,\pi]$ y respuesta en frecuencia de ecuaciones en diferencias lineales de coeficientes constantes)
+- [x] `concepts/transformada-de-fourier-en-tiempo-discreto-dtft.md` — **CREATE** | Fuentes: `.cache/ssit/Capítulo 3_4_Muestreo_TFdeSecuencias_Completo_GITST.md` (autofunciones discretas, definición de DTFT $X(e^{j\Omega})$, periodicidad $2\pi$, secuencias periódicas, propiedades y teorema de Parseval discreto)
+- [x] `concepts/enventanado-y-filtros-en-tiempo-discreto.md` — **CREATE** | Fuentes: `.cache/ssit/Capítulo 3_4_Muestreo_TFdeSecuencias_Completo_GITST.md` (enventanado temporal y fuga espectral en secuencias, filtros discretos ideales en $[-\pi,\pi]$ y respuesta en frecuencia de ecuaciones en diferencias lineales de coeficientes constantes)
 
 ### Lote 7 — Transformada Z (Bilateral y Unilateral)
-- [ ] `concepts/transformada-z-bilateral-y-roc.md` — **CREATE** | Fuentes: `.cache/ssit/Capítulo 3_4_Muestreo_TFdeSecuencias_Completo_GITST.md` (definición bilateral en $z=re^{j\Omega}$, relación con la DTFT sobre $|z|=1$, región de convergencia ROC anular/radial, pares básicos y propiedades)
-- [ ] `concepts/analisis-en-plano-z-estabilidad-y-z-unilateral.md` — **CREATE** | Fuentes: `.cache/ssit/Capítulo 3_4_Muestreo_TFdeSecuencias_Completo_GITST.md` (función de transferencia $H(z)$, diagrama polo-cero, inversión por fracciones simples/división larga, criterios de causalidad, estabilidad BIBO e invertibilidad respecto a $|z|=1$ y transformada Z unilateral)
+- [x] `concepts/transformada-z-bilateral-y-roc.md` — **CREATE** | Fuentes: `.cache/ssit/Capítulo 3_4_Muestreo_TFdeSecuencias_Completo_GITST.md` (definición bilateral en $z=re^{j\Omega}$, relación con la DTFT sobre $|z|=1$, región de convergencia ROC anular/radial, pares básicos y propiedades)
+- [x] `concepts/analisis-en-plano-z-estabilidad-y-z-unilateral.md` — **CREATE** | Fuentes: `.cache/ssit/Capítulo 3_4_Muestreo_TFdeSecuencias_Completo_GITST.md` (función de transferencia $H(z)$, diagrama polo-cero, inversión por fracciones simples/división larga, criterios de causalidad, estabilidad BIBO e invertibilidad respecto a $|z|=1$ y transformada Z unilateral)
 
 ## Checklist de Cierre de Archivo
-- [ ] Crear/actualizar `maps/year-2/semester-1/ssit/map-ssit.md` organizado por bloques conceptuales (nunca `Lote N` ni `Tema/Clase N`)
-- [ ] Eliminar `source_root` y cualquier ruta absoluta de este plan al cerrar la asignatura
-- [ ] Cambiar `status` a `completed` y actualizar `updated`
+- [x] Crear/actualizar `maps/year-2/semester-1/ssit/map-ssit.md` organizado por bloques conceptuales (nunca `Lote N` ni `Tema/Clase N`)
+- [x] Eliminar `source_root` y cualquier ruta absoluta de este plan al cerrar la asignatura
+- [x] Cambiar `status` a `completed` y actualizar `updated`

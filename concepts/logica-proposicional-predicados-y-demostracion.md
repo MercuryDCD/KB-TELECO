@@ -86,7 +86,7 @@ $$
 
 Cuando se anidan cuantificadores de distinto tipo, el orden importa: $\exists y\,\forall x\,P(x,y) \Rightarrow \forall x\,\exists y\,P(x,y)$ siempre es verdadera. Sin embargo, su **recíproca** (invertir antecedente y consecuente) falla: que cada persona cumpla años un día no implica que todos cumplan el mismo día.
 
-Para probar teoremas sobre $\mathbb{N} = \{1, 2, 3, \dots\}$ u otros dominios se combinan siete **estrategias de demostración**:
+Para probar teoremas sobre $\mathbb{N} = \{1, 2, 3, \dots\}$ u otros dominios se combinan ocho **estrategias de demostración**:
 1. **Directa (hacia adelante):** parte de la hipótesis $A$ y encadena implicaciones hasta la tesis $B$.
 2. **Analítica (hacia atrás):** parte de $B$ y retrocede con equivalencias hasta una verdad conocida.
 3. **Por contraposición:** prueba la contrarrecíproca $\neg B \Rightarrow \neg A$ en lugar de $A \Rightarrow B$.
@@ -153,4 +153,5 @@ Otro fallo habitual en inducción ocurre al ampliar el rango en la transición d
 ## Conceptos Relacionados
 
 - [[teoria-de-conjuntos-y-funciones]] — Traduce los predicados y conectivos lógicos en pertenencia, especificación de subconjuntos e igualdad mediante doble inclusión.
+- [[algebra-de-boole]] — Abstrae las leyes de conjunción, disyunción y negación (De Morgan y dualidad, entre otras) en una estructura válida también para conjuntos y bits.
 - [[map-algebra]] — Ubica esta nota como punto de partida del bloque de lenguaje matemático y fundamentos discretos en Álgebra.

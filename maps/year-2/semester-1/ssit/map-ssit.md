@@ -1,8 +1,8 @@
 ---
 subject: "Señales y Sistemas"
 source: "[[ssit]]"
-status: in-progress
-updated: 2026-12-20
+status: completed
+updated: 2026-12-21
 ---
 # Señales y Sistemas
 
@@ -44,6 +44,30 @@ Para sustituir la convolución por productos sencillos, este bloque descompone l
 - [[transformada-de-fourier-continua-y-propiedades]] — Continúa llevando el periodo a infinito para obtener espectros continuos, transformadas generalizadas con deltas, dualidad, modulación y conservación energética.
 - [[enventanado-temporal-y-filtros-continuos]] — Cierra el bloque analizando el enventanado temporal y los filtros ideales frente a filtros causales por ecuaciones diferenciales, polos y ceros y filtro inverso.
 
----
+## 4. Transformada de Laplace y Sistemas en el Plano s
 
-Este mapa irá incorporando la Transformada de Laplace continua, el muestreo y el análisis discreto conforme avancen los lotes de extracción.
+Cuando una señal crece sin freno o un circuito arranca con energía previa, el análisis clásico de Fourier deja de converger. Este bloque amplía el espectro al plano complejo añadiendo un factor de amortiguamiento y su región de convergencia. Así formula la función de transferencia racional y diagnostica causalidad, estabilidad e invertibilidad mediante polos y ceros. Por último, la variante unilateral resuelve ecuaciones diferenciales con condiciones iniciales no nulas.
+
+- [[transformada-de-laplace-bilateral-y-roc]] — Empieza aquí para extender Fourier al plano complejo, dominar las reglas geométricas de la región de convergencia y consultar pares y propiedades.
+- [[funcion-de-transferencia-polos-ceros-y-laplace-unilateral]] — Continúa leyendo causalidad, estabilidad BIBO e invertibilidad en el diagrama polo-cero y resuelve sistemas con energía previa mediante Laplace unilateral.
+
+## 5. Muestreo, Aliasing y Procesado Discreto
+
+Para llevar señales del mundo físico a un procesador digital hace falta muestrear sin solapamiento espectral y reconstruir sin pérdida. Este bloque parte del muestreo ideal, deduce la tasa mínima de Nyquist y analiza el plegado de frecuencias al muestrear despacio. Después adapta el modelo a pulsos reales, al retenedor de orden cero y a la implementación discreta de filtros continuos mediante conversión de secuencias.
+
+- [[teorema-de-muestreo-nyquist-y-aliasing]] — Empieza aquí para entender cómo el muestreo replica el espectro, cuándo aparece el solapamiento espectral y cómo reconstruye la interpolación ideal.
+- [[muestreo-no-ideal-y-procesado-discreto-de-continuos]] — Continúa con el muestreo natural, la compensación del retenedor de orden cero, la secuencia asociada y la equivalencia discreta de filtros continuos.
+
+## 6. Fourier en Tiempo Discreto y Filtros Discretos
+
+Una vez convertida la señal continua en una lista de números adimensional, el análisis espectral se traslada por completo al mundo discreto. Este bloque formula la transformada de Fourier para secuencias con su periodicidad natural y deduce sus pares y propiedades operativas. Después analiza cómo recortar una captura limita la resolución entre tonos cercanos. Por último, diseña filtros discretos causales mediante ecuaciones en diferencias y polos dentro del círculo unidad.
+
+- [[transformada-de-fourier-en-tiempo-discreto-dtft]] — Empieza aquí para obtener el espectro periódico de secuencias mediante la DTFT, la serie discreta y el teorema de Parseval.
+- [[enventanado-y-filtros-en-tiempo-discreto]] — Continúa cuantificando la fuga espectral por captura finita, los filtros ideales en la banda principal y la estabilidad causal en el círculo unidad.
+
+## 7. Transformada Z y Sistemas en el Plano z
+
+Cuando una secuencia crece sin límite o un filtro discreto arranca con muestras guardadas en memoria, el análisis clásico de Fourier deja de converger. Este bloque amplía el espectro discreto al plano complejo mediante una atenuación exponencial y su región anular de convergencia. Sobre esa base formula la función de transferencia racional y evalúa causalidad, estabilidad e invertibilidad respecto a la circunferencia unidad. Cierra resolviendo ecuaciones en diferencias con condiciones iniciales mediante la variante unilateral.
+
+- [[transformada-z-bilateral-y-roc]] — Empieza aquí para extender el espectro discreto al plano complejo, dominar la geometría en anillos de la región de convergencia y consultar pares y propiedades.
+- [[analisis-en-plano-z-estabilidad-y-z-unilateral]] — Cierra la asignatura leyendo causalidad, estabilidad e invertibilidad respecto al círculo unidad y resolviendo sistemas con memoria previa mediante la variante unilateral.

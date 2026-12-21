@@ -3,7 +3,7 @@ subject: "Álgebra"
 source_root: "C:/Users/Dani/Desktop/Carpetas/TELECOBBDD/year-1/semester-1/algebra"
 status: in-progress
 map_note: "[[map-algebra]]"
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 # Plan de Extracción — Álgebra (ALGE)
@@ -35,18 +35,18 @@ updated: 2026-12-20
 - [x] `concepts/teoria-de-conjuntos-y-funciones.md` — **CREATE** | Fuentes: `.cache/algebra/05--apuntes-de-teoria-de-conjuntos.md`, `06--apuntes-de-funciones.md`, `1-estructuras.md`, `Álgebra.md` (paradoja de Russell y axioma de especificación, operaciones, partes $\wp(A)$, producto cartesiano, función como grafo, imagen directa/recíproca, composición e invertibilidad mediante biyección)
 
 ### Lote 2 — Álgebra de Boole y Estructuras Algebraicas
-- [ ] `concepts/algebra-de-boole.md` — **CREATE** | Fuentes: `.cache/algebra/1-estructuras.md`, `Álgebra.md` (axiomas de Boole, principio de dualidad, modelos binario $\{0,1\}$ y de partes $\wp(A)$, leyes de De Morgan, absorción y simplificación)
-- [ ] `concepts/grupos-anillos-y-cuerpos.md` — **CREATE** | Fuentes: `.cache/algebra/07--apuntes-de-estructuras-algebraicas.md`, `1-estructuras.md`, `Álgebra.md` (leyes de composición interna, neutro y simétrico, grupos, subgrupos, anillos, divisores de cero, cuerpos conmutativos $\mathbb{R}$, $\mathbb{C}$ y cuerpos finitos $\mathbb{Z}_2, \mathbb{Z}_p$)
+- [x] `concepts/algebra-de-boole.md` — **CREATE** | Fuentes: `.cache/algebra/1-estructuras.md`, `Álgebra.md` (axiomas de Boole, principio de dualidad, modelos binario $\{0,1\}$ y de partes $\wp(A)$, leyes de De Morgan, absorción y simplificación)
+- [x] `concepts/grupos-anillos-y-cuerpos.md` — **CREATE** | Fuentes: `.cache/algebra/07--apuntes-de-estructuras-algebraicas.md`, `1-estructuras.md`, `Álgebra.md` (leyes de composición interna, neutro y simétrico, grupos, subgrupos, anillos, divisores de cero, cuerpos conmutativos $\mathbb{R}$, $\mathbb{C}$ y cuerpos finitos $\mathbb{Z}_2, \mathbb{Z}_p$)
 
 ### Lote 3 — Matrices, Sistemas Lineales y Determinantes
-- [ ] `concepts/matrices-operaciones-y-eliminacion-gaussiana.md` — **CREATE** | Fuentes: `.cache/algebra/2-matrices-intro.md`, `2-matrices.md`, `Álgebra.md` (álgebra matricial sobre $\mathbb{K}$, trasposición y adjunta, matrices elementales, eliminación de Gauss y Gauss-Jordan, cálculo de inversa por $[M \mid I]$)
-- [ ] `concepts/matrices-especiales-y-determinantes.md` — **CREATE** | Fuentes: `.cache/algebra/2-matrices.md`, `Álgebra.md` (matrices triangulares, simétricas/antisimétricas, ortogonales/unitarias y normales; inversas laterales; determinantes por Laplace y operaciones elementales, matriz adjunta clásica y regla de Cramer)
-- [ ] `concepts/rango-y-teorema-de-rouche-frobenius.md` — **CREATE** | Fuentes: `.cache/algebra/2-matrices-intro.md`, `2-matrices.md`, `Álgebra.md` (rango fila/columna, equivalencia con pivotes escalonados, teorema de Rouché-Frobenius sobre $\mathbb{R}$ y $\mathbb{Z}_2$, sistemas homogéneos; puente con `[[analisis-por-mallas-y-nudos]]`)
+- [x] `concepts/matrices-operaciones-y-eliminacion-gaussiana.md` — **CREATE** | Fuentes: `.cache/algebra/2-matrices-intro.md`, `2-matrices.md`, `Álgebra.md` (álgebra matricial sobre $\mathbb{K}$, trasposición y adjunta, matrices elementales, eliminación de Gauss y Gauss-Jordan, cálculo de inversa por $[M \mid I]$)
+- [x] `concepts/matrices-especiales-y-determinantes.md` — **CREATE** | Fuentes: `.cache/algebra/2-matrices.md`, `Álgebra.md` (matrices triangulares, simétricas/antisimétricas, ortogonales/unitarias y normales; inversas laterales; determinantes por Laplace y operaciones elementales, matriz adjunta clásica y regla de Cramer)
+- [x] `concepts/rango-y-teorema-de-rouche-frobenius.md` — **CREATE** | Fuentes: `.cache/algebra/2-matrices-intro.md`, `2-matrices.md`, `Álgebra.md` (rango fila/columna, equivalencia con pivotes escalonados, teorema de Rouché-Frobenius sobre $\mathbb{R}$ y $\mathbb{Z}_2$, sistemas homogéneos; puente con `[[analisis-por-mallas-y-nudos]]`)
 
 ### Lote 4 — Espacios Vectoriales, Bases y Cambio de Coordenadas
-- [ ] `concepts/espacios-y-subespacios-vectoriales.md` — **CREATE** | Fuentes: `.cache/algebra/3-vectores.md`, `Álgebra.md` (axiomas sobre cuerpo $\mathbb{K}$, ejemplos $\mathbb{R}^n, \mathbb{Z}_2^n, \mathbb{K}_n[x], M_{m\times n}$, caracterización de subespacios, intersección, solución de sistemas homogéneos, suma y suma directa)
-- [ ] `concepts/independencia-lineal-bases-y-dimension.md` — **CREATE** | Fuentes: `.cache/algebra/3-vectores.md`, `Álgebra.md` (combinación y envolvente lineal, independencia lineal, sistema generador, bases, invarianza de la dimensión y teorema de Grassmann)
-- [ ] `concepts/coordenadas-espacio-fila-y-cambio-de-base.md` — **CREATE** | Fuentes: `.cache/algebra/3-vectores.md`, `Álgebra.md` (coordenadas respecto a una base, algoritmo del espacio fila para extraer bases y rango, matriz de paso y transformación de coordenadas)
+- [x] `concepts/espacios-y-subespacios-vectoriales.md` — **CREATE** | Fuentes: `.cache/algebra/3-vectores.md`, `Álgebra.md` (axiomas sobre cuerpo $\mathbb{K}$, ejemplos $\mathbb{R}^n, \mathbb{Z}_2^n, \mathbb{K}_n[x], M_{m\times n}$, caracterización de subespacios, intersección, solución de sistemas homogéneos, suma y suma directa)
+- [x] `concepts/independencia-lineal-bases-y-dimension.md` — **CREATE** | Fuentes: `.cache/algebra/3-vectores.md`, `Álgebra.md` (combinación y envolvente lineal, independencia lineal, sistema generador, bases, invarianza de la dimensión y teorema de Grassmann)
+- [x] `concepts/coordenadas-espacio-fila-y-cambio-de-base.md` — **CREATE** | Fuentes: `.cache/algebra/3-vectores.md`, `Álgebra.md` (coordenadas respecto a una base, algoritmo del espacio fila para extraer bases y rango, matriz de paso y transformación de coordenadas)
 
 ### Lote 5 — Aplicaciones Lineales y Códigos Lineales
 - [ ] `concepts/aplicaciones-lineales-nucleo-e-imagen.md` — **CREATE** | Fuentes: `.cache/algebra/4-aplicaciones.md`, `Álgebra.md` (condición de linealidad, preservación de subespacios, núcleo $\ker f$ e imagen $\operatorname{Im} f$, inyectividad/sobreyectividad, teorema de las dimensiones e isomorfismos)

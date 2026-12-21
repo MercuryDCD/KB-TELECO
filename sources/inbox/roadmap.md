@@ -22,7 +22,7 @@ Cola curricular ordenada para `/kb-next` al iniciar nuevas **Fases A** (`/kb-ing
 - [ ] `mmat` — Métodos Matemáticos (MMAT, `95000019`)
 
 ## 2.º — Primer Cuatrimestre (`year-2/semester-1`)
-- [ ] `ssit` — Señales y Sistemas (SSIT, `95000015`)
+- [x] `ssit` — Señales y Sistemas (SSIT, `95000015`)
 - [ ] `elmg` — Electromagnetismo (ELMG, `95000013`)
 - [ ] `einb` — Electrónica e Instrumentación Básicas (EINB, `95000014`)
 - [ ] `salt` — Señales Aleatorias (SALT, `95000016`)
