@@ -177,4 +177,8 @@ El espectro queda real y par, en consonancia con una señal real y par.
 - [[muestreo-no-ideal-y-procesado-discreto-de-continuos]] — Reutiliza la transformada de trenes periódicos de pulsos y del pulso rectangular desplazado para modelar el muestreo natural y el retenedor de orden cero.
 - [[transformada-de-laplace-bilateral-y-roc]] — Extiende la Transformada de Fourier al plano complejo $s = \sigma + j\omega$ para analizar señales crecientes que carecen de TF clásica.
 - [[transformada-de-fourier-en-tiempo-discreto-dtft]] — Adapta la descomposición espectral a secuencias de tiempo discreto, generando espectros continuos periódicos cada $2\pi$.
+- [[teorema-fundamental-y-tecnicas-de-integracion]] — Aporta la integración por partes y el cambio de variable con los que se demuestran las propiedades de derivación, escalado e inversión en frecuencia.
+- [[integrales-impropias-y-convergencia]] — Respalda la condición clásica de integrabilidad absoluta $\int_{-\infty}^{+\infty} |x(t)|\,dt < \infty$ que asegura la convergencia de la integral de Fourier.
+- [[canal-de-comunicaciones-espectro-y-ancho-de-banda]] — Aplica el espectro y la respuesta $H(f)$ a la comparación de ancho de banda, atenuación y eficiencia espectral en canales reales.
+- [[modulacion-analogica-y-digital-basica]] — Usa la propiedad de modulación (traslación en frecuencia) para explicar por qué una portadora desplaza el espectro a $\pm f_p$.
 - [[map-ssit]] — Sitúa la Transformada de Fourier y sus propiedades en el corazón del bloque espectral en tiempo continuo.

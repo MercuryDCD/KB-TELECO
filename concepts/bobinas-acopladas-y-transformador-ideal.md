@@ -1,8 +1,11 @@
 ---
 area: circuitos-y-electronica
 subarea: acoplamiento-potencia-y-resonancia
-secondary_areas: []
-sources: [circuitos-iacr]
+secondary_areas:
+  - fisica
+sources:
+  - circuitos-iacr
+  - fisica-fg1
 status: seed
 aliases:
   - bobinas acopladas
@@ -18,7 +21,7 @@ prerequisites:
   - "[[elementos-con-memoria-y-condiciones-iniciales]]"
   - "[[fasores-impedancia-y-admitancia]]"
   - "[[analisis-por-mallas-y-nudos]]"
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 # Bobinas Acopladas y Transformador Ideal
@@ -98,6 +101,31 @@ $$
 
 Si $k = 0$, no hay enlace ($M = 0$). Si $k = 1$, existe **acoplo perfecto**: todo el flujo creado por una bobina atraviesa la otra sin dispersión.
 
+### Deducción geométrica de la inductancia mutua (solenoides coaxiales)
+
+Recuerda de [[ley-de-faraday-lenz-y-autoinduccion]] que un cambio de flujo magnético induce una **fuerza electromotriz** (f.e.m.) opuesta. En esta deducción usamos mayúsculas $I_1, I_2$ para corrientes instantáneas en el tiempo (no fasores complejos). Llamamos $\Phi_{2,1} = M_{2,1} I_1$ al flujo que la corriente $I_1$ envía sobre la bobina $2$, y $\Phi_{1,2} = M_{1,2} I_2$ al caso inverso. Al variar ambas corrientes, la f.e.m. inducida total $\varepsilon_1$ (en voltios) en la bobina $1$ vale $\varepsilon_1 = -L_1\frac{dI_1}{dt} - M_{1,2}\frac{dI_2}{dt}$ (con convenio pasivo, $v_1 = -\varepsilon_1$).
+
+![[assets/bobinas-acopladas-y-transformador-ideal-solenoides-coaxiales.svg]]
+
+Un ejemplo clásico demuestra directamente la reciprocidad $M_{1,2} = M_{2,1}$. Imagina dos **solenoides coaxiales** largos: dos bobinas cilíndricas en hélice, una dentro de la otra y sobre el mismo eje. Comparten longitud $\ell$, tienen radios $r_1 < r_2$ y cuentan con $N_1, N_2$ espiras totales (densidades $n_1 = N_1/\ell$ y $n_2 = N_2/\ell$). Están en el vacío, con constante magnética o permeabilidad $\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}$. Según [[ley-de-biot-savart-y-ley-de-ampere]], cada solenoide largo crea un campo uniforme $B = \mu_0 n I$ solo en su interior, siendo $r$ la distancia radial desde el eje común:
+
+- **Corriente $I_1 \neq 0$ y $I_2 = 0$:** el campo $B_1 = \mu_0 n_1 I_1$ solo existe para $r < r_1$. Aunque el solenoide exterior tiene sección mayor $\pi r_2^2$, solo la región interna $\pi r_1^2$ contiene flujo de $B_1$. Sustituyendo $N_2 = n_2 \ell$, resulta $\Phi_{2,1} = N_2 B_1 (\pi r_1^2) = (\mu_0 n_1 n_2 \ell \pi r_1^2) I_1$.
+- **Corriente $I_1 = 0$ y $I_2 \neq 0$:** el campo $B_2 = \mu_0 n_2 I_2$ llena todo $r < r_2$. Sin embargo, el solenoide interior solo intercepta su propia sección $\pi r_1^2$. Sustituyendo $N_1 = n_1 \ell$, resulta $\Phi_{1,2} = N_1 B_2 (\pi r_1^2) = (\mu_0 n_1 n_2 \ell \pi r_1^2) I_2$.
+
+Ambos cocientes coinciden exactamente sin depender del radio exterior $r_2$:
+
+$$
+M_{1,2} = M_{2,1} = M = \mu_0 n_1 n_2 \ell \pi r_1^2
+$$
+
+De [[ley-de-faraday-lenz-y-autoinduccion]] tomamos las autoinducciones individuales $L_1 = \mu_0 n_1^2 \ell \pi r_1^2$ y $L_2 = \mu_0 n_2^2 \ell \pi r_2^2$. Así el coeficiente de acoplo queda puramente geométrico:
+
+$$
+k = \frac{M}{\sqrt{L_1 L_2}} = \frac{\mu_0 n_1 n_2 \ell \pi r_1^2}{\mu_0 n_1 n_2 \ell \pi r_1 r_2} = \frac{r_1}{r_2} < 1
+$$
+
+Solo cuando $r_1 \to r_2$ (bobinas superpuestas sin fuga de flujo) se aproxima el acoplo perfecto $k = 1$.
+
 ### Transformador ideal y reflexión de impedancias
 
 Un **transformador ideal** idealiza dos bobinas acopladas con $N_1$ vueltas en el **primario** (entrada) y $N_2$ en el **secundario** (salida) bajo dos límites:
@@ -163,7 +191,8 @@ En componentes reales, ninguna hipótesis ideal se cumple al $100\,\%$. El cobre
 ## Perspectivas del Grado y Archivo
 
 - **Introducción al Análisis de Circuitos (IACR):** deduce $M_{12} = M_{21} = M$ y el límite $0 \le k \le 1$ a partir de la energía magnética $W_M \ge 0$. Presenta el transformador ideal como el límite $k = 1$, $L_1, L_2 \to \infty$ sin almacenamiento de energía, y resuelve la adaptación de un altavoz de $8\,\Omega$.
-- **Campos Electromagnéticos:** calcula $L$ y $M$ integrando el vector campo magnético $\mathbf{B}$ a través de una superficie $S$ ($\phi = \int_S \mathbf{B}\cdot d\mathbf{S}$). Demuestra que $L \propto N^2$ y que la inductancia es inversamente proporcional a la **reluctancia** (oposición del núcleo al paso del flujo).
+- **Física General 1 (ETSIT-UPM):** calcula la inductancia mutua directamente desde los flujos $\Phi_{2,1}$ y $\Phi_{1,2}$ en solenoides coaxiales. Comprueba la reciprocidad $M_{1,2} = M_{2,1} = \mu_0 n_1 n_2 \ell \pi r_1^2$ y escribe la fuerza electromotriz como $\varepsilon_1 = -L_1\frac{dI_1}{dt} - M\frac{dI_2}{dt}$.
+- **Campos Electromagnéticos:** calcula $L$ y $M$ integrando el vector campo magnético $\vec{B}$ a través de una superficie $S$ ($\Phi_B = \iint_S \vec{B}\cdot d\vec{S}$). Demuestra que $L \propto N^2$ y que la inductancia es inversamente proporcional a la **reluctancia** (oposición del núcleo al paso del flujo).
 - **Electrónica Analógica y de Potencia:** sustituye el modelo ideal por un equivalente con inductancia magnetizante finita y pérdidas en el cobre. Se emplea en fuentes conmutadas y para lograr **aislamiento galvánico** (separación eléctrica sin cable directo entre entrada y salida).
 
 ## Conceptos Relacionados
@@ -175,4 +204,7 @@ En componentes reales, ninguna hipótesis ideal se cumple al $100\,\%$. El cobre
 - [[analisis-por-mallas-y-nudos]] — Integra los términos mutuos $\pm j\omega M$ fuera de la diagonal en la matriz de impedancias $\mathbf{Z}$ por corrientes de malla.
 - [[potencia-compleja-y-valor-eficaz]] — Cuantifica la potencia activa y reactiva que atraviesa bobinas acopladas y explica la conservación de potencia en el transformador ideal.
 - [[maxima-transferencia-de-potencia-y-everitt]] — Usa el cambio de escala $(N_1/N_2)^2$ del transformador ideal para adaptar resistencias de carga distintas y lograr máxima potencia.
+- [[ley-de-biot-savart-y-ley-de-ampere]] — Proporciona el campo interior uniforme $B = \mu_0 n I$ del solenoide largo usado para deducir $M$ en solenoides coaxiales.
+- [[ley-de-faraday-lenz-y-autoinduccion]] — Fundamenta las leyes de flujo propio y mutuo que originan tanto la autoinducción $L$ como la inductancia mutua $M$.
 - [[map-circuitos-iacr]] — Sitúa el acoplamiento magnético y el transformador ideal dentro del bloque de acoplamiento, potencia y resonancia.
+- [[map-fisica-fg1]] — Integra la deducción geométrica y la reciprocidad de la inductancia mutua en el bloque de inducción electromagnética de Física General 1.

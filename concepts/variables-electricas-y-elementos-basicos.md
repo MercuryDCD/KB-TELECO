@@ -112,4 +112,11 @@ El modelo lineal falla ante excitaciones extremas o semiconductores. Un diodo re
 - [[maxima-transferencia-de-potencia-y-everitt]] — Usa la conservación de potencia en elementos pasivos para hallar la carga óptima y demostrar el teorema de Everitt en redes $LC$ sin pérdidas.
 - [[resonancia-y-respuesta-en-frecuencia-rlc]] — Combina $R$, $L$ y $C$ en un circuito de segundo orden (con dos almacenes de energía) para equilibrar sus energías en resonancia.
 - [[energia-potencia-y-parametros-de-senal]] — Abstrae la potencia eléctrica física $p(t)=R\,i^2(t)$ al convenio normalizado de $1\,\Omega$ en señales continuas y discretas.
+- [[derivabilidad-recta-tangente-y-reglas]] — Formaliza la tasa de variación instantánea usada para definir corriente, tensión inducida en bobinas y corriente en condensadores.
+- [[trabajo-energia-y-fuerzas-conservativas]] — Conecta la potencia mecánica $P = \vec{F}\cdot\vec{v}$ y el almacenamiento de energía en muelles con la potencia eléctrica $p(t) = v(t)i(t)$ y la energía en condensadores y bobinas.
+- [[carga-ley-de-coulomb-y-campo-electrico]] — Fundamenta la carga eléctrica y el campo que impulsa a los portadores al definir la corriente $i(t) = dq/dt$.
+- [[potencial-electrico-y-campo-conservativo]] — Identifica la tensión eléctrica $v(t)$ entre dos bornes con la diferencia de potencial electrostático $V_A - V_B$.
+- [[conductores-en-equilibrio-y-capacidad]] — Deduce la capacidad geométrica $C = Q/\Delta V$ y la energía electrostática $\frac{1}{2}Cv^2$ del condensador ideal.
+- [[corriente-electrica-ley-de-ohm-y-fem]] — Fundamenta microscópicamente la corriente $I = dq/dt$, la ley de Ohm ($R = \rho_e \ell/A$) y la disipación térmica de Joule.
+- [[ley-de-faraday-lenz-y-autoinduccion]] — Explica desde la física de la inducción electromagnética por qué la bobina cumple $v_L = L\,di_L/dt$ y almacena energía $\frac{1}{2}LI^2$.
 - [[map-circuitos-iacr]] — Ubica esta nota como punto de partida del bloque de fundamentos en el mapa de la asignatura.

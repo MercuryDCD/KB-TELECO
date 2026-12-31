@@ -186,4 +186,6 @@ El compromiso práctico de la TZ bilateral surge cuando un filtro discreto arran
 - [[sistemas-sli-respuesta-al-impulso-y-convolucion]] — Define la convolución discreta y la estabilidad BIBO ($\sum |h[n]| < \infty$) que la TZ convierte en producto y en inclusión de $|z| = 1$.
 - [[transformada-de-laplace-bilateral-y-roc]] — Representa la contraparte continua en el plano $s$, ligada al plano $z$ mediante el mapeo exponencial $z = e^{s T_s}$.
 - [[analisis-en-plano-z-estabilidad-y-z-unilateral]] — Usa la Transformada Z bilateral para definir $H(z)$, diagnosticar causalidad y estabilidad en el plano $z$ y resolver condiciones iniciales.
+- [[series-numericas-y-criterios-de-convergencia]] — Sustenta el cálculo de la ROC mediante convergencia absoluta de series geométricas bilaterales y criterios de la raíz y el cociente.
+- [[series-de-potencias-y-analiticidad]] — Ofrece la contraparte real del radio de convergencia de Cauchy-Hadamard que la Transformada Z extiende a coronas circulares complejas.
 - [[map-ssit]] — Integra la Transformada Z bilateral como extensión compleja de la DTFT en Señales y Sistemas.

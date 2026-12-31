@@ -144,4 +144,6 @@ Ten especial cuidado con los **generadores dependientes** (fuentes cuyo valor de
 - [[teoremas-de-thevenin-y-norton]] — Generaliza la transformación de generadores reales a cualquier red lineal arbitraria vista desde un par de bornes.
 - [[elementos-con-memoria-y-condiciones-iniciales]] — Extiende las condiciones de estado inicial de bobinas y condensadores al análisis paso a paso de conmutaciones y continua estable.
 - [[fasores-impedancia-y-admitancia]] — Generaliza las fórmulas serie, paralelo y divisores al régimen sinusoidal estable sustituyendo resistencias por impedancias complejas (oposición dependiente de la frecuencia).
+- [[conductores-en-equilibrio-y-capacidad]] — Deduce desde la electrostática las reglas de asociación serie y paralelo de condensadores descargados.
+- [[corriente-electrica-ley-de-ohm-y-fem]] — Fundamenta la asociación serie y paralelo de resistencias desde la ley de Ohm macroscópica y el balance de corriente continua.
 - [[map-circuitos-iacr]] — Integra las técnicas de reducción elemental y divisores dentro del bloque de simplificación de redes lineales.

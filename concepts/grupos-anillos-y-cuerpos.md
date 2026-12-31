@@ -20,7 +20,7 @@ updated: 2026-12-21
 
 # Grupos, Anillos y Cuerpos
 
-Dentro de los fundamentos discretos de Álgebra, necesitamos clasificar qué operaciones están permitidas sobre un conjunto antes de resolver ecuaciones o invertir matrices. En [[teoria-de-conjuntos-y-funciones]] aprendimos a agrupar elementos y relacionarlos mediante funciones. Al dotar a un conjunto de una o dos operaciones con reglas precisas surgen los grupos, los anillos y los cuerpos. Estas estructuras deciden cuándo se puede cancelar o invertir un elemento, y sirven de base para los escalares de los espacios vectoriales y los bits de los códigos lineales.
+Dentro de los fundamentos discretos de Álgebra, necesitamos clasificar qué operaciones están permitidas sobre un conjunto antes de resolver ecuaciones o invertir matrices. En [[teoria-de-conjuntos-y-funciones]] aprendimos a agrupar elementos y relacionarlos mediante funciones. Al dotar a un conjunto de una o dos operaciones con reglas precisas surgen los grupos, los anillos y los cuerpos. Estas estructuras deciden cuándo se puede cancelar o invertir un elemento. También sustentan los escalares de los espacios vectoriales y los bits de los códigos lineales.
 
 ## Intuición e Invariante
 
@@ -152,4 +152,7 @@ Al verificar si $S \subseteq G$ es subgrupo, no basta con comprobar el cierre ba
 - [[matrices-operaciones-y-eliminacion-gaussiana]] — Extiende la aritmética de cuerpos a tablas rectangulares, materializando el anillo no conmutativo $M_{n \times n}(\mathbb{K})$ y el grupo multiplicativo de matrices invertibles.
 - [[rango-y-teorema-de-rouche-frobenius]] — Aplica la aritmética sobre $\mathbb{R}$, $\mathbb{C}$ y el cuerpo finito $\mathbb{Z}_2$ para clasificar sistemas lineales y contar soluciones discretas.
 - [[espacios-y-subespacios-vectoriales]] — Combina el grupo abeliano aditivo con el cuerpo de escalares para construir espacios vectoriales y subespacios sobre $\mathbb{R}$, $\mathbb{C}$ y $\mathbb{Z}_2$.
+- [[codigos-lineales-detectores-y-correctores]] — Explota la aritmética del cuerpo binario $\mathbb{Z}_2$ para definir códigos lineales, matrices de paridad sin signos negativos y detección por síndrome.
+- [[numeros-reales-supremo-y-cardinalidad]] — Añade orden compatible y completitud por el axioma del supremo al cuerpo conmutativo de los racionales para construir $\mathbb{R}$.
+- [[numeros-complejos-euler-y-raices]] — Extiende el cuerpo $\mathbb{R}$ al cuerpo $\mathbb{C}$ para resolver $x^2 + 1 = 0$, ganando raíces polinómicas a cambio del orden total.
 - [[map-algebra]] — Integra esta nota en el segundo bloque de Álgebra como puente entre los fundamentos discretos y el álgebra lineal.

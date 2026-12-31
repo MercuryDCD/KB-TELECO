@@ -139,4 +139,8 @@ Para demostrar $V = U_1 \oplus U_2 \oplus U_3$ con **tres o más** subespacios, 
 - [[rango-y-teorema-de-rouche-frobenius]] — Caracteriza los sistemas homogéneos $A\vec{x} = \vec{0}$ cuyas soluciones forman siempre un subespacio vectorial de $\mathbb{K}^n$.
 - [[independencia-lineal-bases-y-dimension]] — Introduce cómo generar subespacios completos con el menor número posible de vectores y mide su tamaño mediante la dimensión y la fórmula de Grassmann.
 - [[coordenadas-espacio-fila-y-cambio-de-base]] — Traduce cualquier espacio vectorial abstracto de dimensión finita a tuplas numéricas de $\mathbb{K}^n$ mediante una base ordenada.
+- [[aplicaciones-lineales-nucleo-e-imagen]] — Estudia las funciones que preservan combinaciones lineales entre espacios y caracteriza su núcleo e imagen como subespacios vectoriales.
+- [[codigos-lineales-detectores-y-correctores]] — Modela los códigos binarios $(n, k)$ como subespacios de $\mathbb{Z}_2^n$ donde la suma cerrada iguala distancia mínima y peso mínimo.
+- [[producto-interno-norma-y-cauchy-schwarz]] — Añade métrica, longitudes y ángulos sobre los axiomas del espacio vectorial en reales y complejos.
+- [[ortogonalidad-proyecciones-y-gram-schmidt]] — Parte cualquier espacio euclídeo o hermítico de dimensión finita en suma directa $V = W \oplus W^\perp$ mediante el complemento ortogonal.
 - [[map-algebra]] — Ubica esta nota al inicio del cuarto bloque de Álgebra como fundamento de los espacios vectoriales, las bases y las aplicaciones lineales.

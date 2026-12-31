@@ -144,4 +144,7 @@ En espacios de dimensión infinita (como señales continuas $C([-\pi, \pi], \mat
 - [[rango-y-teorema-de-rouche-frobenius]] — Proporciona el criterio de rango y sistemas homogéneos con los que se comprueba la independencia lineal y se calcula la dimensión del subespacio solución ($n - \operatorname{rn}(A)$).
 - [[coordenadas-espacio-fila-y-cambio-de-base]] — Asigna coordenadas únicas mediante una base ordenada, extrae bases con el algoritmo del espacio fila y transforma coordenadas entre bases distintas.
 - [[matrices-especiales-y-determinantes]] — Aporta el criterio rápido $\det(M) \neq 0$ para comprobar al instante si $n$ vectores de un espacio de dimensión $n$ forman base.
+- [[aplicaciones-lineales-nucleo-e-imagen]] — Usa la ampliación de bases para demostrar el teorema de las dimensiones y fija una aplicación lineal determinando su efecto sobre una base.
+- [[codigos-lineales-detectores-y-correctores]] — Emplea $k$ filas independientes como base generadora del código y mide la distancia mínima con la menor dependencia entre columnas de paridad.
+- [[ortogonalidad-proyecciones-y-gram-schmidt]] — Demuestra la independencia automática de todo conjunto ortogonal no nulo y fabrica bases ortonormales conservando la envolvente lineal.
 - [[map-algebra]] — Sitúa esta nota en el corazón del cuarto bloque de Álgebra como puente entre los axiomas vectoriales y el cálculo operativo por coordenadas.

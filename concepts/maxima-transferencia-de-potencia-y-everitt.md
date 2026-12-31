@@ -138,4 +138,6 @@ La adaptación conjugada vale solo a la frecuencia exacta donde $X_L(\omega) = -
 - [[bobinas-acopladas-y-transformador-ideal]] — Muestra cómo un transformador ideal escala la resistencia de carga por $(N_1/N_2)^2$ para lograr adaptación sin pérdidas.
 - [[potencia-compleja-y-valor-eficaz]] — Proporciona la fórmula de potencia media $P_{\text{av}} = \frac{1}{2}|I|^2\operatorname{Re}[Z_L]$ y la relación entre fasores de pico y eficaces.
 - [[resonancia-y-respuesta-en-frecuencia-rlc]] — Explica el fenómeno de anulación de reactancias ($X_{\text{total}} = 0$) que aparece en la adaptación conjugada y define su ancho de banda.
+- [[extremos-teoremas-del-valor-medio-y-lhopital]] — Fundamenta la optimización por anulación de la derivada primera respecto a la resistencia o módulo de carga para hallar la potencia máxima transferida.
+- [[corriente-electrica-ley-de-ohm-y-fem]] — Presenta el caso base en corriente continua donde una batería con resistencia interna $r$ entrega su potencia máxima $\varepsilon^2/(4r)$ a una carga $R = r$.
 - [[map-circuitos-iacr]] — Sitúa la máxima transferencia de potencia y el teorema de Everitt dentro del bloque final de potencia, acoplamiento y resonancia.

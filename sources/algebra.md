@@ -1,7 +1,6 @@
 ---
 subject: "Álgebra"
-source_root: "C:/Users/Dani/Desktop/Carpetas/TELECOBBDD/year-1/semester-1/algebra"
-status: in-progress
+status: completed
 map_note: "[[map-algebra]]"
 updated: 2026-12-21
 ---
@@ -49,16 +48,16 @@ updated: 2026-12-21
 - [x] `concepts/coordenadas-espacio-fila-y-cambio-de-base.md` — **CREATE** | Fuentes: `.cache/algebra/3-vectores.md`, `Álgebra.md` (coordenadas respecto a una base, algoritmo del espacio fila para extraer bases y rango, matriz de paso y transformación de coordenadas)
 
 ### Lote 5 — Aplicaciones Lineales y Códigos Lineales
-- [ ] `concepts/aplicaciones-lineales-nucleo-e-imagen.md` — **CREATE** | Fuentes: `.cache/algebra/4-aplicaciones.md`, `Álgebra.md` (condición de linealidad, preservación de subespacios, núcleo $\ker f$ e imagen $\operatorname{Im} f$, inyectividad/sobreyectividad, teorema de las dimensiones e isomorfismos)
-- [ ] `concepts/representacion-matricial-y-cambio-de-base.md` — **CREATE** | Fuentes: `.cache/algebra/4-aplicaciones.md`, `Álgebra.md` (matriz asociada por columnas en bases $B_U, B_V$, composición como producto matricial, equivalencia $F' = Q^{-1} F P$ y semejanza en endomorfismos $M' = P^{-1} M P$)
-- [ ] `concepts/codigos-lineales-detectores-y-correctores.md` — **CREATE** | Fuentes: `sources/inbox/guias-aprendizaje/temarios-oficiales.md` (epígrafe 4.5 de `95000001`), `.cache/algebra/3-vectores.md`, `4-aplicaciones.md` (subespacios de $\mathbb{Z}_2^n$, matriz generadora $G$, matriz de control de paridad $H$, síndrome y núcleo $\ker H$, distancia mínima de Hamming y corrección de errores)
+- [x] `concepts/aplicaciones-lineales-nucleo-e-imagen.md` — **CREATE** | Fuentes: `.cache/algebra/4-aplicaciones.md`, `Álgebra.md` (condición de linealidad, preservación de subespacios, núcleo $\ker f$ e imagen $\operatorname{Im} f$, inyectividad/sobreyectividad, teorema de las dimensiones e isomorfismos)
+- [x] `concepts/representacion-matricial-y-cambio-de-base.md` — **CREATE** | Fuentes: `.cache/algebra/4-aplicaciones.md`, `Álgebra.md` (matriz asociada por columnas en bases $B_U, B_V$, composición como producto matricial, equivalencia $F' = Q^{-1} F P$ y semejanza en endomorfismos $M' = P^{-1} M P$)
+- [x] `concepts/codigos-lineales-detectores-y-correctores.md` — **CREATE** | Fuentes: `sources/inbox/guias-aprendizaje/temarios-oficiales.md` (epígrafe 4.5 de `95000001`), `.cache/algebra/3-vectores.md`, `4-aplicaciones.md` (subespacios de $\mathbb{Z}_2^n$, matriz generadora $G$, matriz de control de paridad $H$, síndrome y núcleo $\ker H$, distancia mínima de Hamming y corrección de errores)
 
 ### Lote 6 — Espacios Euclídeos y Análisis Espectral
-- [ ] `concepts/producto-interno-norma-y-cauchy-schwarz.md` — **CREATE** | Fuentes: `.cache/algebra/5-euclidianos.md`, `Álgebra.md` (producto interno real y hermítico, matriz de Gram, norma, distancia, ángulo, desigualdad de Cauchy-Schwarz y teorema de Pitágoras real frente a complejo)
-- [ ] `concepts/ortogonalidad-proyecciones-y-gram-schmidt.md` — **CREATE** | Fuentes: `.cache/algebra/5-euclidianos.md`, `Álgebra.md` (complemento ortogonal $V = W \oplus W^\perp$, proyección ortogonal y mínima distancia, proceso de Gram-Schmidt y cambio entre bases ortonormales)
-- [ ] `concepts/autovalores-autovectores-y-diagonalizacion.md` — **CREATE** | Fuentes: `.cache/algebra/6-valorespropios.md`, `Álgebra.md` (autovalores y autovectores, ecuación y polinomio característico, subespacios propios, multiplicidad algebraica frente a geométrica, criterio de diagonalización $A = P D P^{-1}$ y diagonalización ortogonal simétrica)
+- [x] `concepts/producto-interno-norma-y-cauchy-schwarz.md` — **CREATE** | Fuentes: `.cache/algebra/5-euclidianos.md`, `Álgebra.md` (producto interno real y hermítico, matriz de Gram, norma, distancia, ángulo, desigualdad de Cauchy-Schwarz y teorema de Pitágoras real frente a complejo)
+- [x] `concepts/ortogonalidad-proyecciones-y-gram-schmidt.md` — **CREATE** | Fuentes: `.cache/algebra/5-euclidianos.md`, `Álgebra.md` (complemento ortogonal $V = W \oplus W^\perp$, proyección ortogonal y mínima distancia, proceso de Gram-Schmidt y cambio entre bases ortonormales)
+- [x] `concepts/autovalores-autovectores-y-diagonalizacion.md` — **CREATE** | Fuentes: `.cache/algebra/6-valorespropios.md`, `Álgebra.md` (autovalores y autovectores, ecuación y polinomio característico, subespacios propios, multiplicidad algebraica frente a geométrica, criterio de diagonalización $A = P D P^{-1}$ y diagonalización ortogonal simétrica)
 
 ## Checklist de Cierre de Archivo
-- [ ] Crear/actualizar `maps/year-1/semester-1/algebra/map-algebra.md` organizado por bloques conceptuales (nunca `Lote N` ni `Tema/Clase N`)
-- [ ] Eliminar `source_root` y cualquier ruta absoluta de este plan al cerrar la asignatura
-- [ ] Cambiar `status` a `completed` y actualizar `updated`
+- [x] Crear/actualizar `maps/year-1/semester-1/algebra/map-algebra.md` organizado por bloques conceptuales (nunca `Lote N` ni `Tema/Clase N`)
+- [x] Eliminar `source_root` y cualquier ruta absoluta de este plan al cerrar la asignatura
+- [x] Cambiar `status` a `completed` y actualizar `updated`

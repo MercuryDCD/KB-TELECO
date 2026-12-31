@@ -139,4 +139,11 @@ Si dos condensadores cargados a tensiones distintas se unen de golpe en paralelo
 - [[senales-basicas-impulso-escalon-y-exponenciales]] — Formaliza mediante la delta de Dirac $\delta(t)$ y el escalón unidad $u(t)$ los saltos bruscos y conmutaciones instantáneas en bobinas y condensadores ideales.
 - [[sistemas-interconexion-y-propiedades]] — Generaliza el concepto físico de memoria en $L$ y $C$ a la definición matemática de sistemas dinámicos, causales e invariantes.
 - [[ecuaciones-diferenciales-y-en-diferencias-sli]] — Explica cómo $v_C(0^-)$ e $i_L(0^-)$ generan una respuesta propia y por qué anularlas garantiza linealidad en sistemas lineales e invariantes (SLI).
+- [[continuidad-y-teoremas-sobre-intervalos]] — Fundamenta la continuidad temporal obligatoria de $v_C(t)$ e $i_L(t)$ durante conmutaciones frente a las discontinuidades de salto finito en $i_C$ o $v_L$.
+- [[derivabilidad-recta-tangente-y-reglas]] — Formaliza $dv_C/dt$ y $di_L/dt$ en condensadores y bobinas, explicando por qué esas derivadas pueden saltar en $t = 0^+$.
+- [[integral-de-riemann-y-aplicaciones]] — Garantiza que la integral acumulada de una corriente o tensión acotada es continua, evitando saltos bruscos en $v_C(t)$ e $i_L(t)$.
+- [[teorema-fundamental-y-tecnicas-de-integracion]] — Respalda las formas integrales $v_C(t) = v_C(0^+) + \frac{1}{C}\int_0^t i_C(\tau)\,d\tau$ e $i_L(t) = i_L(0^+) + \frac{1}{L}\int_0^t v_L(\tau)\,d\tau$ mediante el Segundo TFC.
+- [[dinamica-del-solido-rigido-y-rotacion]] — Comparte la misma forma cuadrática de energía almacenada ($\frac{1}{2}Li^2$ frente a $\frac{1}{2}I\omega^2$) como resistencia inercial a cambios bruscos.
+- [[ley-de-biot-savart-y-ley-de-ampere]] — Deduce el campo magnético de solenoides y toroides que da origen físico a la bobina ideal y su inductancia.
+- [[ley-de-faraday-lenz-y-autoinduccion]] — Deduce la energía magnética $W_M = \frac{1}{2}LI^2$ y la oposición de la autoinducción a cambios bruscos de corriente que justifican la continuidad de $i_L$.
 - [[map-circuitos-iacr]] — Sitúa los elementos con memoria y el método de evaluación inicial como puerta de entrada al bloque de régimen transitorio.

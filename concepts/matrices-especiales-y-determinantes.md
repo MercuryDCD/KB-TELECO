@@ -164,4 +164,8 @@ El teorema de la descomposición $A = A_s + A_a$ con división por $2$ falla sob
 - [[coordenadas-espacio-fila-y-cambio-de-base]] — Garantiza la invertibilidad de toda matriz de paso mediante su determinante y prepara los cambios de base ortogonales.
 - [[teoria-de-conjuntos-y-funciones]] — Explica las inversas por la izquierda (inyectividad) y por la derecha (sobreyectividad) que se trasladan directamente a las inversas laterales de matrices rectangulares.
 - [[analisis-por-mallas-y-nudos]] — Aplica matrices simétricas de impedancias y admitancias, determinantes y la regla de Cramer en circuitos pequeños frente a la descomposición triangular en redes grandes.
+- [[representacion-matricial-y-cambio-de-base]] — Caracteriza los isomorfismos lineales mediante $\det(F) \neq 0$ y conserva el determinante entre matrices semejantes $P^{-1}MP$.
+- [[producto-interno-norma-y-cauchy-schwarz]] — Aplica matrices simétricas y hermíticas como matrices de Gram y define la norma matricial de Frobenius mediante la traza.
+- [[ortogonalidad-proyecciones-y-gram-schmidt]] — Explota matrices ortogonales ($P^{-1} = P^T$) y unitarias ($P^{-1} = P^+$) en los cambios entre bases ortonormales.
+- [[autovalores-autovectores-y-diagonalizacion]] — Emplea el determinante $\det(M - \lambda I) = 0$ para calcular autovalores y diagonaliza matrices simétricas y hermíticas con bases ortonormales.
 - [[map-algebra]] — Conecta esta nota dentro del tercer bloque de Álgebra como puente entre las matrices elementales y el rango.

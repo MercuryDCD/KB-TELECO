@@ -106,7 +106,7 @@ En la frontera exacta $\pm\omega_s/2$, el filtro ideal salta bruscamente y las r
 
 > [!warning] Errores críticos y límites físicos del muestreo ideal
 > - **Confundir tasa de Nyquist con frecuencia de Nyquist:** en teoría de señales, la *frecuencia (o tasa) de Nyquist* es $2f_{\max}$ (ritmo mínimo de muestreo). En hardware y procesado digital de señales (DSP), suele llamarse *frecuencia de Nyquist* a $f_s/2$ (límite superior antes del plegado). Verifica siempre qué convenio usa cada problema.
-> - **Muestrear en el límite $\omega_s = 2W_{\max}$ con tonos puros en la frontera:** si $x(t) = \sin(\omega_{\max} t)$ se muestrea exactamente a $\omega_s = 2\omega_{\max}$, todas las muestras valen cero ($\sin(\pi n) = 0$) y la señal desaparece. Si el espectro tiene impulsos en $\pm W_{\max}$, es obligatoria la desigualdad estricta $\omega_s > 2W_{\max}$.
+> - **Muestrear en el límite $\omega_s = 2W_{\max}$ con tonos puros en la frontera:** toma $x(t) = \sin(\omega_{\max} t)$ justo a $\omega_s = 2\omega_{\max}$. Todas las muestras valen cero ($\sin(\pi n) = 0$) y la señal desaparece. Si el espectro tiene impulsos en $\pm W_{\max}$, es obligatoria la desigualdad estricta $\omega_s > 2W_{\max}$.
 > - **Omitir el filtro antisolapamiento antes de muestrear:** ninguna señal física acotada en el tiempo es estrictamente limitada en banda, y el ruido cubre todas las frecuencias. Coloca antes un filtro analógico paso bajo (**filtro antisolapamiento** o *antialiasing*) que atenúe las frecuencias sobre $f_s/2$. Sin él, el ruido agudo se pliega sobre la banda útil.
 > - **Suponer realizable el interpolador `sinc`:** la respuesta $h_R(t) = \operatorname{sinc}(t/T_s)$ es no causal ($h_R(t) \neq 0$ para $t < 0$) y decae muy lento ($1/t$). Los equipos reales la aproximan con retenedores y filtros analógicos suaves.
 
@@ -125,4 +125,6 @@ En sistemas con etapas internas no lineales (como moduladores o multiplicadores)
 - [[enventanado-temporal-y-filtros-continuos]] — Caracteriza el filtro paso bajo ideal $H_R(j\omega)$ y explica por qué su respuesta `sinc` infinita y no causal impide construirlo exactamente en tiempo real.
 - [[muestreo-no-ideal-y-procesado-discreto-de-continuos]] — Sustituye el tren ideal de deltas por pulsos reales y retenedores de orden cero. Introduce además la secuencia asociada $x[n] = x(nT_s)$ para procesado digital.
 - [[map-ssit]] — Abre el bloque de discretización que conecta el análisis espectral continuo con Fourier y plano Z en tiempo discreto.
+- [[extremos-teoremas-del-valor-medio-y-lhopital]] — Aporta el teorema del valor medio para acotar variaciones entre muestras y L'Hôpital para evaluar $\operatorname{sinc}(0) = 1$.
 - [[transformada-de-fourier-en-tiempo-discreto-dtft]] — Normaliza la frecuencia repetida del tren muestreado en radianes por muestra para construir el espectro periódico de cualquier secuencia.
+- [[digitalizacion-de-audio-e-imagenes]] — Aplica la condición de Nyquist a estándares reales de audio (telefonía a 8 kHz y CD a 44,1 kHz) y la combina con la cuantización en bits (redondeo de cada muestra).

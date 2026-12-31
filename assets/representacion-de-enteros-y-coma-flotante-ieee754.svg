@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 318" width="840" height="318">
+  <rect x="0" y="0" width="840" height="318" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="420" y="28" text-anchor="middle" fill="#e6edf3" font-size="15.5" font-weight="700" font-family="Segoe UI, Inter, sans-serif">Distribución de bits en la norma IEEE 754 (coma flotante normalizada)</text>
+
+  <!-- Single precision 32-bit -->
+  <text x="36" y="60" fill="#e6edf3" font-size="13.5" font-weight="700" font-family="Segoe UI, Inter, sans-serif">Precisión sencilla (32 bits, float) — ejemplo: -1983,78125</text>
+  <text x="804" y="60" text-anchor="end" fill="#fbbf24" font-size="13.5" font-weight="700" font-family="Consolas, monospace">0xC4F7F900</text>
+  <text x="48" y="79" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">31</text>
+  <text x="75" y="79" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">30</text>
+  <text x="236" y="79" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">23</text>
+  <text x="266" y="79" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">22</text>
+  <text x="792" y="79" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">0</text>
+
+  <rect x="36" y="86" width="24" height="46" rx="4" fill="#4c0519" stroke="#fb7185" stroke-width="1.6"/>
+  <text x="48" y="104" text-anchor="middle" fill="#fecdd3" font-size="11" font-weight="700" font-family="Segoe UI, Inter, sans-serif">S</text>
+  <text x="48" y="123" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-family="Consolas, monospace">1</text>
+
+  <rect x="62" y="86" width="190" height="46" rx="4" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="157" y="104" text-anchor="middle" fill="#bae6fd" font-size="11" font-weight="700" font-family="Segoe UI, Inter, sans-serif">C (8 bits, sesgo 127)</text>
+  <text x="157" y="123" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-family="Consolas, monospace">10001001  (137 → E = +10)</text>
+
+  <rect x="254" y="86" width="550" height="46" rx="4" fill="#064e3b" stroke="#34d399" stroke-width="1.6"/>
+  <text x="529" y="104" text-anchor="middle" fill="#a7f3d0" font-size="11" font-weight="700" font-family="Segoe UI, Inter, sans-serif">M — mantisa fraccionaria (23 bits; el 1 entero va implícito)</text>
+  <text x="529" y="123" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-family="Consolas, monospace">111 0111 1111 1001 0000 0000</text>
+
+  <text x="48" y="151" text-anchor="middle" fill="#fda4af" font-size="10" font-family="Segoe UI, Inter, sans-serif">signo -</text>
+  <text x="157" y="151" text-anchor="middle" fill="#7dd3fc" font-size="10" font-family="Segoe UI, Inter, sans-serif">E = C - 127</text>
+  <text x="529" y="151" text-anchor="middle" fill="#6ee7b7" font-size="10" font-family="Segoe UI, Inter, sans-serif">N = (-1)^S × 1,M × 2^E  →  -1,111011111111001₂ × 2^10 = -1983,78125</text>
+
+  <!-- Double precision 64-bit -->
+  <text x="36" y="192" fill="#e6edf3" font-size="13.5" font-weight="700" font-family="Segoe UI, Inter, sans-serif">Precisión doble (64 bits, double — tipo number en JavaScript)</text>
+  <text x="48" y="211" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">63</text>
+  <text x="75" y="211" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">62</text>
+  <text x="260" y="211" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">52</text>
+  <text x="288" y="211" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">51</text>
+  <text x="792" y="211" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">0</text>
+
+  <rect x="36" y="218" width="24" height="46" rx="4" fill="#4c0519" stroke="#fb7185" stroke-width="1.6"/>
+  <text x="48" y="236" text-anchor="middle" fill="#fecdd3" font-size="11" font-weight="700" font-family="Segoe UI, Inter, sans-serif">S</text>
+  <text x="48" y="255" text-anchor="middle" fill="#e6edf3" font-size="10.5" font-family="Consolas, monospace">1 b</text>
+
+  <rect x="62" y="218" width="214" height="46" rx="4" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="169" y="236" text-anchor="middle" fill="#bae6fd" font-size="11" font-weight="700" font-family="Segoe UI, Inter, sans-serif">C (11 bits, sesgo 1023)</text>
+  <text x="169" y="255" text-anchor="middle" fill="#e6edf3" font-size="10.5" font-family="Consolas, monospace">E = C - 1023</text>
+
+  <rect x="278" y="218" width="526" height="46" rx="4" fill="#064e3b" stroke="#34d399" stroke-width="1.6"/>
+  <text x="541" y="236" text-anchor="middle" fill="#a7f3d0" font-size="11" font-weight="700" font-family="Segoe UI, Inter, sans-serif">M — mantisa fraccionaria (52 bits; 53 bits de precisión efectiva)</text>
+  <text x="541" y="255" text-anchor="middle" fill="#e6edf3" font-size="10.5" font-family="Consolas, monospace">enteros exactos consecutivos hasta ±(2^53 - 1) = ±9 007 199 254 740 991</text>
+
+  <rect x="36" y="278" width="768" height="26" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="420" y="295" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="Segoe UI, Inter, sans-serif">Valores especiales: C = todo 0 → cero (±0) o subnormal  ·  C = todo 1 y M = 0 → ±Infinity  ·  C = todo 1 y M ≠ 0 → NaN</text>
+</svg>

@@ -29,6 +29,3 @@ web/dist/
 web/public/assets/
 web/public/data/
 web/src/generated/
-
-# Official UPM syllabus PDFs (re-downloadable from catalog.json; extracted Markdown/JSON is tracked)
-sources/inbox/guias-aprendizaje/**/*.pdf

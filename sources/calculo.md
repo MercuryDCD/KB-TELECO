@@ -1,9 +1,8 @@
 ---
 subject: "Cálculo"
-source_root: "C:/Users/Dani/Desktop/Carpetas/TELECOBBDD/year-1/semester-1/calculo"
-status: planned
+status: completed
 map_note: "[[map-calculo]]"
-updated: 2026-12-20
+updated: 2026-12-25
 ---
 
 # Plan de Extracción — Cálculo (CALC)
@@ -28,33 +27,33 @@ updated: 2026-12-20
 ## Cola de Extracción (Lotes de 2–3 notas)
 
 ### Lote 1 — Números Reales, Complejos y Funciones Elementales
-- [ ] `concepts/numeros-reales-supremo-y-cardinalidad.md` — **CREATE** | Fuentes: `.cache/calculo/tema1C.md`, `CALC_Apuntes_2018cgm.md` (axiomas de cuerpo ordenado, desigualdades y valor absoluto, principio de inducción, numerabilidad de $\mathbb{Q}$ y no numerabilidad de $\mathbb{R}$ por diagonal de Cantor, axioma del supremo/ínfimo, densidad de $\mathbb{Q}$ y puntos de acumulación)
-- [ ] `concepts/numeros-complejos-euler-y-raices.md` — **CREATE** | Fuentes: `.cache/calculo/tema1C.md`, `CALC_Apuntes_2018cgm.md` (cuerpo $\mathbb{C}$, forma binómica y conjugado, módulo y argumento, fórmula de Euler $e^{i\theta} = \cos\theta + i\sin\theta$, De Moivre, raíces $n$-ésimas e interpretación matricial $2\times 2$; puente con `[[fasores-impedancia-y-admitancia]]` y `[[resonancia-y-respuesta-en-frecuencia-rlc]]`)
-- [ ] `concepts/funciones-reales-y-propiedades-globales.md` — **CREATE** | Fuentes: `.cache/calculo/tema2.md`, `CALC_Apuntes_2018cgm.md` (función real como grafo, dominio/recorrido, composición e inversa, simetrías, monotonía, acotación, concavidad/convexidad y catálogo elemental incluyendo trigonométricas e hiperbólicas)
+- [x] `concepts/numeros-reales-supremo-y-cardinalidad.md` — **CREATE** | Fuentes: `.cache/calculo/tema1C.md`, `CALC_Apuntes_2018cgm.md` (axiomas de cuerpo ordenado, desigualdades y valor absoluto, principio de inducción, numerabilidad de $\mathbb{Q}$ y no numerabilidad de $\mathbb{R}$ por diagonal de Cantor, axioma del supremo/ínfimo, densidad de $\mathbb{Q}$ y puntos de acumulación)
+- [x] `concepts/numeros-complejos-euler-y-raices.md` — **CREATE** | Fuentes: `.cache/calculo/tema1C.md`, `CALC_Apuntes_2018cgm.md` (cuerpo $\mathbb{C}$, forma binómica y conjugado, módulo y argumento, fórmula de Euler $e^{i\theta} = \cos\theta + i\sin\theta$, De Moivre, raíces $n$-ésimas e interpretación matricial $2\times 2$; puente con `[[fasores-impedancia-y-admitancia]]` y `[[resonancia-y-respuesta-en-frecuencia-rlc]]`)
+- [x] `concepts/funciones-reales-y-propiedades-globales.md` — **CREATE** | Fuentes: `.cache/calculo/tema2.md`, `CALC_Apuntes_2018cgm.md` (función real como grafo, dominio/recorrido, composición e inversa, simetrías, monotonía, acotación, concavidad/convexidad y catálogo elemental incluyendo trigonométricas e hiperbólicas)
 
 ### Lote 2 — Límites y Continuidad en Una Variable
-- [ ] `concepts/limites-de-funciones-y-entornos.md` — **CREATE** | Fuentes: `.cache/calculo/tema2.md`, `CALC_Apuntes_2018cgm.md` (entornos y entornos reducidos, abiertos/cerrados, definición $\varepsilon\text{-}\delta$, unicidad y aritmética de límites, límites laterales, límites infinitos y en el infinito, indeterminaciones y encajonamiento)
-- [ ] `concepts/continuidad-y-teoremas-sobre-intervalos.md` — **CREATE** | Fuentes: `.cache/calculo/tema2.md`, `CALC_Apuntes_2018cgm.md` (continuidad puntual y en intervalos, tipos de discontinuidad y extensión por continuidad, signo/acotación local, teorema de los valores intermedios/Bolzano, teorema de Weierstrass y función inversa continua)
+- [x] `concepts/limites-de-funciones-y-entornos.md` — **CREATE** | Fuentes: `.cache/calculo/tema2.md`, `CALC_Apuntes_2018cgm.md` (entornos y entornos reducidos, abiertos/cerrados, definición $\varepsilon\text{-}\delta$, unicidad y aritmética de límites, límites laterales, límites infinitos y en el infinito, indeterminaciones y encajonamiento)
+- [x] `concepts/continuidad-y-teoremas-sobre-intervalos.md` — **CREATE** | Fuentes: `.cache/calculo/tema2.md`, `CALC_Apuntes_2018cgm.md` (continuidad puntual y en intervalos, tipos de discontinuidad y extensión por continuidad, signo/acotación local, teorema de los valores intermedios/Bolzano, teorema de Weierstrass y función inversa continua)
 
 ### Lote 3 — Derivación, Extremos y Aproximación de Taylor
-- [ ] `concepts/derivabilidad-recta-tangente-y-reglas.md` — **CREATE** | Fuentes: `.cache/calculo/tema3.md`, `CALC_Apuntes_2018cgm.md` (cociente incremental, aproximación lineal por recta tangente, diferenciabilidad en 1D, derivadas sucesivas y notación de Leibniz, reglas de cálculo e inversa; puente con `[[elementos-con-memoria-y-condiciones-iniciales]]`)
-- [ ] `concepts/extremos-teoremas-del-valor-medio-y-lhopital.md` — **CREATE** | Fuentes: `.cache/calculo/tema3.md`, `CALC_Apuntes_2018cgm.md` (crecimiento, puntos críticos, extremos locales y globales en compactos, concavidad e inflexión, teoremas de Rolle y del Valor Medio, regla de L'Hôpital y estudio completo de funciones)
-- [ ] `concepts/polinomio-de-taylor-e-infinitesimos.md` — **CREATE** | Fuentes: `.cache/calculo/tema3.md`, `CALC_Apuntes_2018cgm.md` (polinomio de Taylor de orden $n$, resto de Lagrange, simetría par/impar, infinitésimos equivalentes y principio de sustitución)
+- [x] `concepts/derivabilidad-recta-tangente-y-reglas.md` — **CREATE** | Fuentes: `.cache/calculo/tema3.md`, `CALC_Apuntes_2018cgm.md` (cociente incremental, aproximación lineal por recta tangente, diferenciabilidad en 1D, derivadas sucesivas y notación de Leibniz, reglas de cálculo e inversa; puente con `[[elementos-con-memoria-y-condiciones-iniciales]]`)
+- [x] `concepts/extremos-teoremas-del-valor-medio-y-lhopital.md` — **CREATE** | Fuentes: `.cache/calculo/tema3.md`, `CALC_Apuntes_2018cgm.md` (crecimiento, puntos críticos, extremos locales y globales en compactos, concavidad e inflexión, teoremas de Rolle y del Valor Medio, regla de L'Hôpital y estudio completo de funciones)
+- [x] `concepts/polinomio-de-taylor-e-infinitesimos.md` — **CREATE** | Fuentes: `.cache/calculo/tema3.md`, `CALC_Apuntes_2018cgm.md` (polinomio de Taylor de orden $n$, resto de Lagrange, simetría par/impar, infinitésimos equivalentes y principio de sustitución)
 
 ### Lote 4 — Sucesiones y Series Numéricas
-- [ ] `concepts/sucesiones-numericas-cauchy-y-bolzano-weierstrass.md` — **CREATE** | Fuentes: `.cache/calculo/tema4.md`, `CALC_Apuntes_2018cgm.md` (convergencia secuencial, sucesiones monótonas acotadas, subsucesiones y Bolzano-Weierstrass, sucesiones de Cauchy, $\limsup$ y $\liminf$, encajonamiento, criterio de Stolz y fórmula de Stirling)
-- [ ] `concepts/series-numericas-y-criterios-de-convergencia.md` — **CREATE** | Fuentes: `.cache/calculo/tema4.md`, `CALC_Apuntes_2018cgm.md` (sumas parciales, geométrica y telescópicas, condición necesaria y Cauchy, divergencia armónica, convergencia absoluta frente a condicional, comparación, cociente, raíz, criterio integral, criterio de Leibniz y teorema de reordenación)
+- [x] `concepts/sucesiones-numericas-cauchy-y-bolzano-weierstrass.md` — **CREATE** | Fuentes: `.cache/calculo/tema4.md`, `CALC_Apuntes_2018cgm.md` (convergencia secuencial, sucesiones monótonas acotadas, subsucesiones y Bolzano-Weierstrass, sucesiones de Cauchy, $\limsup$ y $\liminf$, encajonamiento, criterio de Stolz y fórmula de Stirling)
+- [x] `concepts/series-numericas-y-criterios-de-convergencia.md` — **CREATE** | Fuentes: `.cache/calculo/tema4.md`, `CALC_Apuntes_2018cgm.md` (sumas parciales, geométrica y telescópicas, condición necesaria y Cauchy, divergencia armónica, convergencia absoluta frente a condicional, comparación, cociente, raíz, criterio integral, criterio de Leibniz y teorema de reordenación)
 
 ### Lote 5 — Sucesiones Funcionales, Series de Potencias y Analiticidad
-- [ ] `concepts/convergencia-puntual-y-uniforme-de-funciones.md` — **CREATE** | Fuentes: `.cache/calculo/tema5.md`, `CALC_Apuntes_2018cgm.md` (convergencia puntual frente a uniforme en sucesiones y series funcionales, norma del supremo, criterio de Cauchy uniforme, criterio $M$ de Weierstrass, continuidad, derivación e integración término a término)
-- [ ] `concepts/series-de-potencias-y-analiticidad.md` — **CREATE** | Fuentes: `.cache/calculo/tema5.md`, `CALC_Apuntes_2018cgm.md` (series de potencias centradas en $x_0$, teorema de Cauchy-Hadamard y radio $R$, convergencia uniforme en compactos, derivación/integración y unicidad, series de Taylor y funciones $C^\infty$ frente a analíticas $C^\omega$ con contraejemplo $e^{-1/x^2}$)
+- [x] `concepts/convergencia-puntual-y-uniforme-de-funciones.md` — **CREATE** | Fuentes: `.cache/calculo/tema5.md`, `CALC_Apuntes_2018cgm.md` (convergencia puntual frente a uniforme en sucesiones y series funcionales, norma del supremo, criterio de Cauchy uniforme, criterio $M$ de Weierstrass, continuidad, derivación e integración término a término)
+- [x] `concepts/series-de-potencias-y-analiticidad.md` — **CREATE** | Fuentes: `.cache/calculo/tema5.md`, `CALC_Apuntes_2018cgm.md` (series de potencias centradas en $x_0$, teorema de Cauchy-Hadamard y radio $R$, convergencia uniforme en compactos, derivación/integración y unicidad, series de Taylor y funciones $C^\infty$ frente a analíticas $C^\omega$ con contraejemplo $e^{-1/x^2}$)
 
 ### Lote 6 — Integración de Riemann, Teorema Fundamental e Integrales Impropias
-- [ ] `concepts/integral-de-riemann-y-aplicaciones.md` — **CREATE** | Fuentes: `.cache/calculo/tema6C.md`, `CALC_Apuntes_2018cgm.md` (particiones, sumas inferiores y superiores de Darboux, criterio $\varepsilon$ de integrabilidad, integrabilidad de continuas, linealidad/aditividad y longitud de arco)
-- [ ] `concepts/teorema-fundamental-y-tecnicas-de-integracion.md` — **CREATE** | Fuentes: `.cache/calculo/tema6C.md`, `CALC_Apuntes_2018cgm.md` (integral indefinida, Primer y Segundo Teorema Fundamental del Cálculo / Barrow, definición integral de $\ln x$, cambio de variable, fracciones simples, partes, valor medio integral y extremos variables; puente con `[[circuitos-de-primer-orden-rc-y-rl]]`)
-- [ ] `concepts/integrales-impropias-y-convergencia.md` — **CREATE** | Fuentes: `.cache/calculo/tema6C.md`, `CALC_Apuntes_2018cgm.md` (integrales impropias de 1ª y 2ª especie, criterios de convergencia y relación con series mediante el criterio integral)
+- [x] `concepts/integral-de-riemann-y-aplicaciones.md` — **CREATE** | Fuentes: `.cache/calculo/tema6C.md`, `CALC_Apuntes_2018cgm.md` (particiones, sumas inferiores y superiores de Darboux, criterio $\varepsilon$ de integrabilidad, integrabilidad de continuas, linealidad/aditividad y longitud de arco)
+- [x] `concepts/teorema-fundamental-y-tecnicas-de-integracion.md` — **CREATE** | Fuentes: `.cache/calculo/tema6C.md`, `CALC_Apuntes_2018cgm.md` (integral indefinida, Primer y Segundo Teorema Fundamental del Cálculo / Barrow, definición integral de $\ln x$, cambio de variable, fracciones simples, partes, valor medio integral y extremos variables; puente con `[[circuitos-de-primer-orden-rc-y-rl]]`)
+- [x] `concepts/integrales-impropias-y-convergencia.md` — **CREATE** | Fuentes: `.cache/calculo/tema6C.md`, `CALC_Apuntes_2018cgm.md` (integrales impropias de 1ª y 2ª especie, criterios de convergencia y relación con series mediante el criterio integral)
 
 ## Checklist de Cierre de Archivo
-- [ ] Crear/actualizar `maps/year-1/semester-1/calculo/map-calculo.md` organizado por bloques conceptuales (nunca `Lote N` ni `Tema/Clase N`)
-- [ ] Eliminar `source_root` y cualquier ruta absoluta de este plan al cerrar la asignatura
-- [ ] Cambiar `status` a `completed` y actualizar `updated`
+- [x] Crear/actualizar `maps/year-1/semester-1/calculo/map-calculo.md` organizado por bloques conceptuales (nunca `Lote N` ni `Tema/Clase N`)
+- [x] Eliminar `source_root` y cualquier ruta absoluta de este plan al cerrar la asignatura
+- [x] Cambiar `status` a `completed` y actualizar `updated`

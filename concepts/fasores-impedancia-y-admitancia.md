@@ -175,4 +175,8 @@ Aquí cada fasor toma por módulo la amplitud de pico $A_m$. En redes de potenci
 - [[resonancia-y-respuesta-en-frecuencia-rlc]] — Estudia cómo varían $Z(j\omega)$ e $Y(j\omega)$ con la frecuencia en redes $RLC$ hasta anular su parte imaginaria en resonancia.
 - [[senales-basicas-impulso-escalon-y-exponenciales]] — Generaliza las sinusoides en el tiempo mediante exponenciales complejas continuas y discretas antes de pasar al análisis frecuencial.
 - [[autofunciones-sli-y-series-de-fourier]] — Extiende el análisis fasorial a excitaciones periódicas arbitrarias mediante la respuesta en frecuencia $H(j\omega)$ y la serie de Fourier.
+- [[numeros-complejos-euler-y-raices]] — Aporta el cuerpo complejo, la forma polar y la fórmula de Euler que convierten derivadas sinusoidales en álgebra fasorial.
+- [[movimiento-armonico-simple-y-pendulos]] — Reutiliza los fasores rotatorios para proyectar posición, velocidad y aceleración en osciladores mecánicos lineales.
+- [[superposicion-de-oscilaciones-y-figuras-de-lissajous]] — Aplica la suma fasorial de igual frecuencia y refuerza por qué frecuencias distintas deben sumarse en el dominio temporal.
+- [[oscilaciones-amortiguadas-forzadas-y-resonancia]] — Usa el método fasorial para deducir la amplitud y el desfase estacionarios de un oscilador mecánico forzado.
 - [[map-circuitos-iacr]] — Sitúa el análisis fasorial como puerta de entrada al bloque de régimen permanente sinusoidal del curso.

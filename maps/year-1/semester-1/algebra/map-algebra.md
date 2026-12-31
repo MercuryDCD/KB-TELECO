@@ -1,7 +1,7 @@
 ---
 subject: "Álgebra"
 source: "[[algebra]]"
-status: in-progress
+status: completed
 updated: 2026-12-21
 ---
 # Álgebra
@@ -51,6 +51,18 @@ Tras dominar las matrices y los sistemas homogéneos, abstraemos sus reglas en e
 - [[independencia-lineal-bases-y-dimension]] — Traduce la ausencia de redundancias a sistemas homogéneos, demuestra que toda base comparte tamaño fijo (dimensión) y relaciona subespacios con la fórmula de Grassmann.
 - [[coordenadas-espacio-fila-y-cambio-de-base]] — Traduce vectores abstractos a tuplas mediante coordenadas, extrae bases por espacio fila y cambia referencias con la matriz de paso.
 
----
+## 5. Aplicaciones Lineales, Matrices Asociadas y Códigos
 
-Este mapa incorporará a continuación las aplicaciones lineales, su representación matricial y los códigos correctores de errores. Después añadirá los espacios euclídeos y el análisis espectral conforme avancen los lotes.
+Con los espacios vectoriales y las coordenadas dominados, estudiamos reglas que transforman vectores de un espacio a otro conservando sumas y escalados. El núcleo agrupa lo que colapsa a cero y la imagen describe las salidas alcanzables, repartiendo exactamente la dimensión de partida. Al fijar bases, cada aplicación se vuelve una matriz cuya tabla cambia con transformaciones semejantes. Esto permite además construir códigos binarios capaces de detectar y corregir errores.
+
+- [[aplicaciones-lineales-nucleo-e-imagen]] — Define las aplicaciones lineales, caracteriza inyectividad y sobreyectividad mediante núcleo e imagen y demuestra el teorema de las dimensiones.
+- [[representacion-matricial-y-cambio-de-base]] — Traduce aplicaciones lineales a matrices por columnas, convierte la composición en producto matricial y deduce la equivalencia y semejanza al cambiar de base.
+- [[codigos-lineales-detectores-y-correctores]] — Aplica subespacios binarios, imagen de la matriz generadora y núcleo de paridad para detectar y corregir errores mediante el síndrome y la distancia de Hamming.
+
+## 6. Espacios Euclídeos, Ortogonalidad y Análisis Espectral
+
+Para cerrar la asignatura, dotamos de longitud, distancia y ángulos a los espacios vectoriales mediante el producto interno y la matriz de Gram. Exigir que dos vectores tengan producto nulo permite descomponer espacios en subespacios perpendiculares, hallar la mejor aproximación y enderezar bases mediante Gram-Schmidt. Finalmente, buscamos las direcciones invariantes de cada transformación lineal para diagonalizar matrices. Así desacoplamos ejes independientes, especialmente mediante bases ortonormales en matrices simétricas y hermíticas.
+
+- [[producto-interno-norma-y-cauchy-schwarz]] — Introduce el producto interno real y hermítico, la matriz métrica de Gram, la norma inducida, el ángulo y la desigualdad de Cauchy-Schwarz.
+- [[ortogonalidad-proyecciones-y-gram-schmidt]] — Desarrolla la descomposición ortogonal, el teorema de la mejor aproximación, la identidad de Parseval, el proceso de Gram-Schmidt y los cambios de base ortonormales.
+- [[autovalores-autovectores-y-diagonalizacion]] — Define autovalores, autovectores y polinomio característico, caracteriza cuándo una matriz es diagonalizable y culmina con el teorema espectral simétrico y hermítico.

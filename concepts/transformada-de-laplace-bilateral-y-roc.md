@@ -176,4 +176,6 @@ El compromiso práctico de la TL bilateral aparece cuando un sistema arranca con
 - [[sistemas-sli-respuesta-al-impulso-y-convolucion]] — Aporta el operador de convolución que Laplace convierte en multiplicación algebraica sin las divergencias de Fourier para señales crecientes.
 - [[funcion-de-transferencia-polos-ceros-y-laplace-unilateral]] — Usa la Transformada de Laplace bilateral para definir $H(s)$, diagnosticar causalidad y estabilidad en el plano $s$ y resolver condiciones iniciales con la versión unilateral.
 - [[transformada-z-bilateral-y-roc]] — Traslada esta misma extensión compleja al tiempo discreto mediante $z = e^{s T_s}$, convirtiendo las franjas verticales del plano $s$ en anillos del plano $z$.
+- [[teorema-fundamental-y-tecnicas-de-integracion]] — Aporta la integración por partes que convierte derivadas temporales en productos algebraicos por la variable compleja $s$.
+- [[integrales-impropias-y-convergencia]] — Aporta el criterio de convergencia absoluta para integrales impropias bilaterales con el que se determina la Región de Convergencia (ROC) en el plano $s$.
 - [[map-ssit]] — Integra la Transformada de Laplace bilateral como puente entre el análisis de Fourier continuo y los sistemas racionales en tiempo continuo.

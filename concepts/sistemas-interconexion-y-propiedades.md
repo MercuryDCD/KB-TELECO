@@ -89,7 +89,7 @@ $$
 Si hacemos $\alpha = \beta = 0$, la linealidad exige necesariamente la **condición de entrada nula**: $T\{0\} = 0$ (si no entra señal, no puede salir señal).
 
 > [!important] Consecuencia sobre entradas periódicas en sistemas invariantes
-> Si un sistema es **invariante en el tiempo** y recibe una entrada periódica de periodo $T_0$ ($x(t + T_0) = x(t)$), su salida repite el periodo $T_0$ o un submúltiplo. Lo mismo ocurre en discreto con periodo $N_0$.
+> Supón un sistema **invariante en el tiempo** con entrada periódica de periodo $T_0$ ($x(t + T_0) = x(t)$). Su salida repite el periodo $T_0$ o un submúltiplo. Lo mismo ocurre en discreto con periodo $N_0$.
 
 La demostración continua sustituye el desplazamiento temporal en la entrada. El caso discreto es idéntico cambiando $t$ por $n$ y $T_0$ por $N_0$:
 
@@ -142,4 +142,5 @@ Además, un acumulador de ventana finita (sumar solo las últimas $M$ muestras: 
 - [[ecuaciones-diferenciales-y-en-diferencias-sli]] — Explica por qué las ecuaciones diferenciales y en diferencias lineales de coeficientes constantes solo forman sistemas lineales, invariantes y causales bajo reposo inicial.
 - [[teoremas-de-thevenin-y-norton]] — Explota la linealidad de redes eléctricas constantes para comprimir circuitos arbitrarios en un único equivalente en bornes.
 - [[elementos-con-memoria-y-condiciones-iniciales]] — Materializa físicamente el concepto de memoria mediante el almacenamiento de flujo magnético en bobinas y carga eléctrica en condensadores.
+- [[aplicaciones-lineales-nucleo-e-imagen]] — Formaliza en álgebra lineal el principio de superposición como homomorfismo entre espacios vectoriales y caracteriza las entradas anuladas como núcleo.
 - [[map-ssit]] — Integra la taxonomía de interconexiones y las seis propiedades de sistemas como apertura del bloque de sistemas SLI y convolución.

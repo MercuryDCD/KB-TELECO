@@ -1,8 +1,11 @@
 ---
 area: circuitos-y-electronica
 subarea: analisis-temporal-y-fasorial
-secondary_areas: []
-sources: [circuitos-iacr]
+secondary_areas:
+  - fisica
+sources:
+  - circuitos-iacr
+  - fisica-fg1
 status: seed
 aliases:
   - circuitos de primer orden
@@ -17,7 +20,7 @@ prerequisites:
   - "[[leyes-de-kirchhoff-y-topologia-circuital]]"
   - "[[teoremas-de-thevenin-y-norton]]"
   - "[[elementos-con-memoria-y-condiciones-iniciales]]"
-updated: 2026-12-20
+updated: 2026-12-30
 ---
 
 # Circuitos de Primer Orden RC y RL
@@ -107,6 +110,33 @@ En la tabla siguiente, $B$ es la amplitud de la excitación y $q$ su ritmo expon
 
 Primero sustituimos $f_p(t)$ en la ecuación completa para hallar sus coeficientes. Luego evaluamos la suma $f(t) = K e^{-t/\tau} + f_p(t)$ en $t = 0^+$ usando $f(0^+)$ y despejamos $K$.
 
+### Perspectiva física: carga $q(t)$, fuerza electromotriz $\varepsilon$ y balance energético
+
+Desde la física, el condensador suele describirse mediante su **carga instantánea** $q(t) = C v_C(t)$ (en culombios, $\text{C}$). La bobina sigue la ley de Faraday-Lenz de [[ley-de-faraday-lenz-y-autoinduccion]], donde cualquier cambio de corriente induce una tensión opuesta $\varepsilon_L = -L\,\frac{dI}{dt}$. La pila o generador aporta la **fuerza electromotriz** (f.e.m.) constante $\varepsilon$, es decir, la energía por unidad de carga en voltios ($\text{V}$):
+
+- **Carga de un condensador** (descargado inicialmente, $q(0) = 0$, con carga final máxima $Q_0 = C\varepsilon$): sumando caídas de tensión en el lazo ($\varepsilon = R\,\frac{dq}{dt} + \frac{q}{C}$), la carga y la corriente ($I = dq/dt$) para $t \ge 0$ son:
+
+$$
+q(t) = Q_0\big(1 - e^{-t/(RC)}\big), \qquad I(t) = \frac{\varepsilon}{R}\,e^{-t/(RC)}
+$$
+
+- **Descarga de un condensador** (carga inicial $q(0) = Q_0$ sin generador): la ecuación $R\,\frac{dq}{dt} + \frac{q}{C} = 0$ da la caída exponencial:
+
+$$
+q(t) = Q_0\,e^{-t/(RC)}, \qquad I(t) = -\frac{Q_0}{RC}\,e^{-t/(RC)}
+$$
+
+- **Establecimiento y extinción en un circuito $RL$ serie:** con el generador conectado ($I(0) = 0$), el equilibrio $\varepsilon = R I + L\,\frac{dI}{dt}$ produce la misma constante de tiempo que en el caso paralelo, aquí notada $\tau_L = L/R$. Al retirar la batería cuando ya circula la corriente inicial $I_0$, queda $R I + L\,\frac{dI}{dt} = 0$. Entonces la energía magnética de la bobina sostiene la corriente:
+
+$$
+\text{Establecimiento: } I(t) = \frac{\varepsilon}{R}\big(1 - e^{-t/\tau_L}\big) \qquad \bigg| \qquad \text{Extinción: } I(t) = I_0\,e^{-t/\tau_L}
+$$
+
+Multiplicando la ecuación del lazo $RL$ por $I$ aparece el **balance instantáneo de potencias**. La potencia entregada por el generador ($\varepsilon I$) se divide en dos partes. Una parte se disipa como calor por efecto Joule en la resistencia ($R I^2$). La otra incrementa la energía magnética almacenada en el campo de la bobina ($L I\,\frac{dI}{dt} = \frac{d}{dt}\big(\frac{1}{2}LI^2\big)$).
+
+> [!tip] La mitad exacta se pierde al cargar un condensador
+> Supón que cargas un condensador descargado desde una fuente ideal $\varepsilon$ mediante una resistencia $R$. La fuente entrega un trabajo total $W_{\text{fuente}} = \int_0^\infty \varepsilon I(t)\,dt = \varepsilon Q_0 = C\varepsilon^2$. El condensador almacena como energía eléctrica $W_E = \frac{1}{2}C\varepsilon^2$. La otra mitad ($W_R = \frac{1}{2}C\varepsilon^2$) se pierde **siempre** como calor en la resistencia, sea cual sea $R$.
+
 **Ejemplo resuelto (descarga y recarga $RC$ con cambio de fuente):** un condensador $C = 2$ microfaradios ($\mu\text{F}$, $2 \times 10^{-6}\text{ F}$) tiene tensión previa $v_C(0^-) = 10\text{ V}$. En $t = 0$ se conecta en serie con $R_{\text{TH}} = 5$ kilohmios ($\text{k}\Omega$, $5000\,\Omega$) y $V_g = 2\text{ V}$.
 
 1. **Constante de tiempo y valores extremos:** calculamos $\tau = R_{\text{TH}} C = 0.01\text{ s}$ ($10$ milisegundos). Por continuidad, $v_C(0^+) = 10\text{ V}$. En $t \to \infty$ cesan los cambios ($dv_C/dt = 0 \implies i_C = 0$), así que $v_C(\infty) = V_g = 2\text{ V}$.
@@ -134,6 +164,7 @@ Si una red incluye varios condensadores o bobinas que pueden agruparse en serie 
 ## Perspectivas del Grado y Archivo
 
 - **Introducción al Análisis de Circuitos (IACR):** deduce la respuesta completa por superposición física (reposo más excitación nula) y mediante ecuaciones diferenciales ($f_h + f_p$). Destaca la interpretación de $\tau$, $4\tau$ y la traslación temporal $u(t - t_0)$.
+- **Física General 1 (ETSIT-UPM):** estudia la carga y descarga del condensador con $q(t)$ y $Q_0 = C\varepsilon$, incluida la práctica de laboratorio de carga y descarga. Deduce el circuito $RL$ serie desde Faraday-Lenz con $\tau_L = L/R$ y analiza el balance energético entre generador, calor Joule y campo almacenado.
 - **Señales y Sistemas / Electrónica Analógica:** reinterpreta $RC$ y $RL$ como filtros paso bajo o paso alto cuya frecuencia de corte (donde la señal empieza a atenuarse) vale $\omega_c = 1/\tau$. En electrónica digital, $\tau = R C$ fija el retardo máximo de conmutación entre niveles lógicos en puertas y pistas de cobre.
 
 ## Conceptos Relacionados
@@ -149,4 +180,11 @@ Si una red incluye varios condensadores o bobinas que pueden agruparse en serie 
 - [[ecuaciones-diferenciales-y-en-diferencias-sli]] — Generaliza la ecuación de primer orden y la descomposición ZSR/ZIR a ecuaciones diferenciales y en diferencias de orden $N$ bajo reposo inicial.
 - [[enventanado-temporal-y-filtros-continuos]] — Reinterpreta el circuito $RC$ en frecuencia como filtro paso bajo de Butterworth de primer orden con corte a $-3\text{ dB}$ en $\omega_c = 1/RC$.
 - [[funcion-de-transferencia-polos-ceros-y-laplace-unilateral]] — Resuelve en el dominio $s$ la respuesta completa (ZSR y ZIR) de redes de primer orden incorporando directamente $v_C(0^-)$ o $i_L(0^-)$.
+- [[autovalores-autovectores-y-diagonalizacion]] — Interpreta el polo $-1/\tau$ y el modo natural exponencial $e^{-t/\tau}$ como el autovalor único del sistema en espacio de estados.
+- [[limites-de-funciones-y-entornos]] — Fundamenta los límites laterales iniciales ($t \to 0^+$) y asintóticos ($t \to +\infty$) usados para fijar el arranque y el régimen permanente de redes dinámicas.
+- [[teorema-fundamental-y-tecnicas-de-integracion]] — Aporta las primitivas logarítmicas y la regla de Barrow que resuelven la ecuación diferencial separable $\tau\frac{dx}{dt} + x = x(\infty)$ en el dominio temporal.
+- [[conductores-en-equilibrio-y-capacidad]] — Caracteriza geométricamente la capacidad $C$ y la energía electrostática $\frac{1}{2}CV^2$ del condensador que participa en la respuesta $RC$.
+- [[corriente-electrica-ley-de-ohm-y-fem]] — Aporta la fuente de f.e.m. $\varepsilon$ y la resistencia física $R$ que impulsan y frenan la carga o descarga del condensador.
+- [[ley-de-faraday-lenz-y-autoinduccion]] — Origina la f.e.m. autoinducida $\varepsilon_L = -L\,dI/dt$ y la energía magnética $\frac{1}{2}LI^2$ que gobiernan el transitorio del circuito $RL$.
 - [[map-circuitos-iacr]] — Completa el bloque de análisis temporal en el dominio del tiempo y prepara la transición al régimen sinusoidal permanente.
+- [[map-fisica-fg1]] — Cierra el estudio físico de la carga y descarga de condensadores, el circuito $RL$ y el balance energético en Física General 1.

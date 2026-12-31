@@ -49,6 +49,42 @@ taxonomy:
         - analisis-temporal-y-sistemas-sli
         - fourier-y-analisis-espectral
         - laplace-z-y-muestreo
+    - id: fisica
+      label: "Física"
+      color: "#a78bfa"
+      order: 4
+      subareas:
+        - mecanica-y-metrologia
+        - electrostatica-y-corriente
+        - magnetismo-e-induccion
+        - termodinamica
+        - oscilaciones-y-ondas
+        - optica
+    - id: computacion-y-software
+      label: "Computación y Software"
+      color: "#ec4899"
+      order: 5
+      subareas:
+        - sistemas-operativos-y-arquitectura
+        - representacion-de-la-informacion
+        - programacion-y-web
+        - bases-de-datos
+    - id: redes-y-telematica
+      label: "Redes y Telemática"
+      color: "#84cc16"
+      order: 6
+      subareas:
+        - arquitectura-internet-y-prestaciones
+        - protocolos-y-aplicaciones-de-red
+        - redes-de-acceso-y-telecomunicacion
+        - ecosistema-y-tendencias-tic
+    - id: comunicaciones-y-transmision
+      label: "Comunicaciones y Transmisión"
+      color: "#06b6d4"
+      order: 7
+      subareas:
+        - modulacion-multiplexacion-y-canales
+        - medios-de-transmision-y-radio
 
 
 concepts:

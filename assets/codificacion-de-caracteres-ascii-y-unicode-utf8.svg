@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" width="840" height="310">
+  <rect x="0" y="0" width="840" height="310" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="420" y="28" text-anchor="middle" fill="#e6edf3" font-size="15.5" font-weight="700" font-family="Segoe UI, Inter, sans-serif">Esquema de longitud variable UTF-8 (compatible con ASCII y autosincronizable)</text>
+  <text x="36" y="49" fill="#94a3b8" font-size="10.5" font-weight="600" font-family="Segoe UI, Inter, sans-serif">Tamaño / rango</text>
+  <text x="190" y="49" fill="#94a3b8" font-size="10.5" font-weight="600" font-family="Segoe UI, Inter, sans-serif">Plantilla de bits (x = bits del punto de código Unicode)</text>
+  <text x="608" y="49" fill="#94a3b8" font-size="10.5" font-weight="600" font-family="Segoe UI, Inter, sans-serif">Ejemplo en hexadecimal</text>
+  <line x1="36" y1="56" x2="804" y2="56" stroke="#30363d" stroke-width="1"/>
+
+  <!-- 1 byte -->
+  <text x="36" y="83" fill="#e6edf3" font-size="12" font-weight="700" font-family="Segoe UI, Inter, sans-serif">1 byte</text>
+  <text x="36" y="99" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">U+0000 – U+007F</text>
+  <rect x="190" y="69" width="94" height="32" rx="5" fill="#064e3b" stroke="#34d399" stroke-width="1.4"/>
+  <text x="237" y="89" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-weight="700" font-family="Consolas, monospace">0xxxxxxx</text>
+  <text x="608" y="89" fill="#cbd5e1" font-size="10.5" font-family="Consolas, monospace">E (U+0045) → 45 (ASCII)</text>
+
+  <!-- 2 bytes -->
+  <text x="36" y="135" fill="#e6edf3" font-size="12" font-weight="700" font-family="Segoe UI, Inter, sans-serif">2 bytes</text>
+  <text x="36" y="151" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">U+0080 – U+07FF</text>
+  <rect x="190" y="121" width="94" height="32" rx="5" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="237" y="141" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-weight="700" font-family="Consolas, monospace">110xxxxx</text>
+  <rect x="292" y="121" width="94" height="32" rx="5" fill="#2e1065" stroke="#a78bfa" stroke-width="1.4"/>
+  <text x="339" y="141" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-weight="700" font-family="Consolas, monospace">10xxxxxx</text>
+  <text x="608" y="141" fill="#cbd5e1" font-size="10.5" font-family="Consolas, monospace">ñ (U+00F1) → C3 B1</text>
+
+  <!-- 3 bytes -->
+  <text x="36" y="187" fill="#e6edf3" font-size="12" font-weight="700" font-family="Segoe UI, Inter, sans-serif">3 bytes</text>
+  <text x="36" y="203" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">U+0800 – U+FFFF</text>
+  <rect x="190" y="173" width="94" height="32" rx="5" fill="#451a03" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="237" y="193" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-weight="700" font-family="Consolas, monospace">1110xxxx</text>
+  <rect x="292" y="173" width="94" height="32" rx="5" fill="#2e1065" stroke="#a78bfa" stroke-width="1.4"/>
+  <text x="339" y="193" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-weight="700" font-family="Consolas, monospace">10xxxxxx</text>
+  <rect x="394" y="173" width="94" height="32" rx="5" fill="#2e1065" stroke="#a78bfa" stroke-width="1.4"/>
+  <text x="441" y="193" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-weight="700" font-family="Consolas, monospace">10xxxxxx</text>
+  <text x="608" y="193" fill="#cbd5e1" font-size="10.5" font-family="Consolas, monospace">€ (U+20AC) → E2 82 AC</text>
+
+  <!-- 4 bytes -->
+  <text x="36" y="239" fill="#e6edf3" font-size="12" font-weight="700" font-family="Segoe UI, Inter, sans-serif">4 bytes</text>
+  <text x="36" y="255" fill="#94a3b8" font-size="10" font-family="Consolas, monospace">U+10000 – U+10FFFF</text>
+  <rect x="190" y="225" width="94" height="32" rx="5" fill="#4c0519" stroke="#fb7185" stroke-width="1.4"/>
+  <text x="237" y="245" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-weight="700" font-family="Consolas, monospace">11110xxx</text>
+  <rect x="292" y="225" width="94" height="32" rx="5" fill="#2e1065" stroke="#a78bfa" stroke-width="1.4"/>
+  <text x="339" y="245" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-weight="700" font-family="Consolas, monospace">10xxxxxx</text>
+  <rect x="394" y="225" width="94" height="32" rx="5" fill="#2e1065" stroke="#a78bfa" stroke-width="1.4"/>
+  <text x="441" y="245" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-weight="700" font-family="Consolas, monospace">10xxxxxx</text>
+  <rect x="496" y="225" width="94" height="32" rx="5" fill="#2e1065" stroke="#a78bfa" stroke-width="1.4"/>
+  <text x="543" y="245" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-weight="700" font-family="Consolas, monospace">10xxxxxx</text>
+  <text x="608" y="245" fill="#cbd5e1" font-size="10.5" font-family="Consolas, monospace">U+1F600 → F0 9F 98 80</text>
+
+  <rect x="36" y="272" width="768" height="26" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="420" y="289" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="Segoe UI, Inter, sans-serif">Los bytes de continuación siempre empiezan por 10, por lo que nunca se confunden con un byte ASCII (0...) ni con el inicio de otro carácter (11...).</text>
+</svg>

@@ -177,4 +177,6 @@ Al discutir parámetros, evita dividir por expresiones que dependan del parámet
 - [[espacios-y-subespacios-vectoriales]] — Interpreta el conjunto de soluciones de todo sistema lineal homogéneo $A\vec{x} = \vec{0}$ como un subespacio vectorial de $\mathbb{K}^n$.
 - [[independencia-lineal-bases-y-dimension]] — Utiliza el rango para decidir la independencia lineal de un conjunto de vectores y fija la dimensión $n - \operatorname{rn}(A)$ del espacio solución homogéneo.
 - [[coordenadas-espacio-fila-y-cambio-de-base]] — Iguala la dimensión del subespacio generado por filas o columnas con el rango $\operatorname{rn}(M)$ en el algoritmo del espacio fila.
+- [[aplicaciones-lineales-nucleo-e-imagen]] — Conecta el rango matricial con la dimensión de la imagen y resuelve el núcleo mediante sistemas homogéneos.
+- [[codigos-lineales-detectores-y-correctores]] — Aplica la condición homogénea $H\vec{c}^T = \vec{0}$ sobre $\mathbb{Z}_2$ para definir palabras válidas y detectar errores mediante el síndrome.
 - [[map-algebra]] — Ubica esta nota al cierre del tercer bloque de Álgebra como criterio universal de existencia y unicidad de soluciones.

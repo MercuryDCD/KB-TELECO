@@ -49,7 +49,7 @@ Si la señal es una corriente $i(t)$ en una resistencia $R$, multiplica las mét
 Para señales infinitas, promediamos en una ventana simétrica centrada en el origen y luego tomamos el límite hacia infinito. En continuo tiene anchura $2T$ sobre $[-T, T]$; en discreto suma $2N + 1$ muestras sobre $[-N, N]$ ($N$ a cada lado más $n = 0$). Si la señal es periódica (se repite cada $T_0$ segundos o $N_0$ muestras), basta promediar en un periodo cualquiera ($t \in \langle T_0\rangle$ o $n \in \langle N_0\rangle$):
 
 > [!note] Métricas globales en tiempo continuo y discreto
-> Las siguientes ecuaciones definen cuatro parámetros clave en ambos dominios: el nivel medio, la energía total, la potencia media y el valor eficaz (RMS, *Root Mean Square*).
+> Las siguientes ecuaciones definen cuatro parámetros clave en ambos dominios. Incluyen el nivel medio, la energía total, la potencia media y el valor eficaz (RMS, *Root Mean Square*).
 
 **Valor medio** (componente continua, $x_{\text{av}}$ o $\langle x \rangle$), calculado en ventana simétrica o sobre un periodo ($t \in \langle T_0\rangle$, $n \in \langle N_0\rangle$) si la señal es periódica:
 
@@ -145,4 +145,10 @@ Además, incluimos convencionalmente la señal nula ($x \equiv 0$) dentro de las
 - [[variables-electricas-y-elementos-basicos]] — Define la potencia eléctrica física $p(t) = v(t)i(t) = R\,i^2(t)$ que sirve de origen al convenio normalizado $R = 1\,\Omega$.
 - [[autofunciones-sli-y-series-de-fourier]] — Aplica el teorema de Parseval discreto en frecuencia para expresar la potencia media de una señal periódica como suma de $|a_k|^2$.
 - [[transformada-de-fourier-continua-y-propiedades]] — Extiende Parseval al régimen aperiódico de energía finita mediante la densidad espectral $|X(j\omega)|^2$ y la transformada generalizada para potencia media finita.
+- [[producto-interno-norma-y-cauchy-schwarz]] — Interpreta la energía de una señal continua o discreta como el cuadrado de la norma inducida por el producto interno $L^2$.
+- [[integral-de-riemann-y-aplicaciones]] — Fundamenta la integración sobre ventanas finitas para calcular valor medio y energía local, explicando por qué puntos aislados no alteran la energía.
+- [[teorema-fundamental-y-tecnicas-de-integracion]] — Identifica la componente continua de una señal periódica con el valor medio integral sobre un periodo $T_0$.
+- [[integrales-impropias-y-convergencia]] — Formaliza la energía total $E_x = \int_{-\infty}^{+\infty} |x(t)|^2\,dt$ como una integral impropia de primera especie en toda la recta temporal.
+- [[trabajo-energia-y-fuerzas-conservativas]] — Comparte la distinción física entre energía total acumulada y potencia instantánea al pasar de la mecánica clásica al procesado de señales.
+- [[canal-de-comunicaciones-espectro-y-ancho-de-banda]] — Usa el cociente de potencias de entrada y salida para definir la atenuación en decibelios por kilómetro de un canal real.
 - [[map-ssit]] — Sitúa los parámetros globales y la clasificación energética como cierre del primer bloque de fundamentos sobre señales en Señales y Sistemas.

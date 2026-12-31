@@ -124,4 +124,6 @@ En diseño práctico, los filtros **FIR** aseguran estabilidad y **fase lineal e
 - [[transformada-de-fourier-en-tiempo-discreto-dtft]] — Aporta la propiedad del retardo entero para transformar ecuaciones en diferencias estables al dominio de la pulsación $\Omega$.
 - [[enventanado-y-filtros-en-tiempo-discreto]] — Analiza las ecuaciones en diferencias bajo reposo inicial mediante cocientes racionales en $e^{-j\Omega}$ y evalúa su estabilidad en el círculo unidad.
 - [[analisis-en-plano-z-estabilidad-y-z-unilateral]] — Resuelve algebraicamente las ecuaciones en diferencias en el plano $z$, clasifica sus ROC posibles y separa respuesta forzada y libre con Transformada Z unilateral.
+- [[sucesiones-numericas-cauchy-y-bolzano-weierstrass]] — Formaliza las secuencias discretas y el análisis de su convergencia y acotación asintótica cuando $n \to \infty$.
+- [[leyes-de-newton-y-dinamica-de-la-particula]] — Comparte la estructura diferencial de segundo orden del oscilador masa-muelle-amortiguador con los circuitos eléctricos RLC lineales.
 - [[map-ssit]] — Cierra el segundo bloque conceptual del dominio del tiempo en Señales y Sistemas y abre el paso al análisis espectral con autofunciones SLI y transformadas.

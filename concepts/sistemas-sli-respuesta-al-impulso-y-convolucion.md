@@ -176,5 +176,8 @@ En procesado digital, calcular la suma de convolución directa exige un coste co
 - [[enventanado-temporal-y-filtros-continuos]] — Resuelve la ecuación de invertibilidad $h * h_{\text{inv}} = \delta$ en frecuencia y traduce la estabilidad BIBO a polos en el semiplano izquierdo.
 - [[enventanado-y-filtros-en-tiempo-discreto]] — Traslada las condiciones temporales de causalidad y estabilidad BIBO de $h[n]$ al interior del círculo unidad en filtros discretos.
 - [[transformada-z-bilateral-y-roc]] — Extiende la convolución discreta al producto $X(z)H(z)$ cuando la respuesta al impulso o la entrada divergen sobre la circunferencia unidad.
+- [[series-numericas-y-criterios-de-convergencia]] — Fundamenta la condición de estabilidad BIBO discreta ($\sum |h[n]| < \infty$) como convergencia absoluta de una serie numérica.
+- [[integral-de-riemann-y-aplicaciones]] — Fundamenta la integral de convolución sobre tramos acotados y explica por qué modificar una señal en puntos aislados no cambia la salida del sistema.
+- [[integrales-impropias-y-convergencia]] — Fundamenta la condición de estabilidad BIBO continua ($\int_{-\infty}^{\infty} |h(t)|\,dt < \infty$) como convergencia absoluta de una integral impropia de primera especie.
 - [[analisis-en-plano-z-estabilidad-y-z-unilateral]] — Traduce directamente los criterios temporales de causalidad, estabilidad BIBO e invertibilidad de $h[n]$ a regiones de convergencia respecto a $|z| = 1$.
 - [[map-ssit]] — Ubica la caracterización impulsiva y la convolución como el núcleo central del bloque de sistemas SLI en el dominio del tiempo.

@@ -156,4 +156,5 @@ En el filtro inverso del $RC$, el término derivador hace que $|H_{\text{inv}}(j
 - [[teorema-de-muestreo-nyquist-y-aliasing]] — Emplea el filtro paso bajo ideal $H_R(j\omega)$ como reconstructor teórico de señales muestreadas y explica los límites físicos de su respuesta `sinc` no causal.
 - [[muestreo-no-ideal-y-procesado-discreto-de-continuos]] — Aplica la inversión espectral de filtros para compensar la caída del retenedor de orden cero y traduce filtros continuos $H_c(j\omega)$ a equivalentes discretos.
 - [[enventanado-y-filtros-en-tiempo-discreto]] — Traslada el análisis de resolución, fuga espectral, filtros ideales y polos causales del semiplano izquierdo continuo al círculo unidad discreto.
+- [[continuidad-y-teoremas-sobre-intervalos]] — Justifica la extensión por continuidad de $\operatorname{sinc}(t) = \sin(\pi t)/(\pi t)$ en el origen ($t = 0$) para completar la respuesta impulsiva del filtro ideal.
 - [[map-ssit]] — Cierra el estudio del análisis de Fourier en tiempo continuo y prepara la generalización hacia la Transformada de Laplace bilateral.

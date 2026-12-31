@@ -189,4 +189,8 @@ Existe un compromiso directo entre **selectividad** ($\text{BW}_{3\text{ dB}}$ e
 - [[maxima-transferencia-de-potencia-y-everitt]] — Comparte la condición de cancelación de reactancias ($X_L + X_g = 0$) que da paso a los circuitos resonantes de adaptación.
 - [[enventanado-temporal-y-filtros-continuos]] — Generaliza la respuesta en frecuencia $H(j\omega)$ y el corte a $-3\text{ dB}$ a filtros racionales continuos y su diagrama polo-cero.
 - [[funcion-de-transferencia-polos-ceros-y-laplace-unilateral]] — Extiende el análisis frecuencial de redes de segundo orden a la función de transferencia $H(s)$ y diagnostica estabilidad y fase mínima en el plano $s$.
+- [[autovalores-autovectores-y-diagonalizacion]] — Identifica los polos complejos conjugados del circuito RLC en el plano $s$ con los autovalores de su representación en espacio de estados.
+- [[numeros-complejos-euler-y-raices]] — Fundamenta el cálculo de módulos y argumentos de $Z(j\omega)$ y $H(j\omega)$ para obtener curvas de ganancia y desfase.
+- [[extremos-teoremas-del-valor-medio-y-lhopital]] — Explica cómo localizar los picos máximos de ganancia o impedancia y los puntos de corte mediante derivación y estudio de extremos.
+- [[oscilaciones-amortiguadas-forzadas-y-resonancia]] — Presenta el análogo mecánico exacto del circuito RLC serie, contrastando resonancia en amplitud frente a velocidad/energía y el factor 2 en la constante de tiempo.
 - [[map-circuitos-iacr]] — Cierra el recorrido de la asignatura conectando tiempo, energía, fasores y respuesta en frecuencia.

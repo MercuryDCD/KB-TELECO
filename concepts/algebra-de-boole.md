@@ -130,4 +130,6 @@ En electrónica digital se abrevia con frecuencia $a \sqcup b$ como $a + b$ y $a
 - [[logica-proposicional-predicados-y-demostracion]] — Proporciona el modelo de valores de verdad $\{V, F\}$ con los conectivos $\land, \lor, \neg$ y los operadores universales NAND y NOR.
 - [[teoria-de-conjuntos-y-funciones]] — Aporta el modelo de partes de un conjunto $(\wp(X), \cap, \cup)$ y las identidades de conjuntos que generaliza el álgebra de Boole.
 - [[grupos-anillos-y-cuerpos]] — Contrasta la estructura booleana con los grupos, anillos y cuerpos (en especial $\mathbb{Z}_2$). Explica por qué la aritmética módulo $2$ difiere del álgebra de Boole.
+- [[javascript-tipos-variables-y-control]] — Aplica la lógica booleana en programación mediante los operadores `!`, `&&` y `||` para controlar decisiones (`if/else`) y repeticiones (`while`).
+- [[representacion-de-enteros-y-coma-flotante]] — Aplica las operaciones `AND`, `OR`, `NOT` (y su contraste con `XOR`) bit a bit para construir máscaras sobre palabras binarias.
 - [[map-algebra]] — Ubica esta nota en el segundo bloque de Álgebra dedicado al álgebra de Boole y las estructuras algebraicas básicas.

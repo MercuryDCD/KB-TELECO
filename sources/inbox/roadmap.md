@@ -8,11 +8,11 @@ Cola curricular ordenada para `/kb-next` al iniciar nuevas **Fases A** (`/kb-ing
 
 ## 1.º — Primer Cuatrimestre (`year-1/semester-1`)
 - [x] `circuitos-iacr` — Introducción al Análisis de Circuitos (IACR, `95000008`)
-- [ ] `algebra` — Álgebra (ALGE, `95000001`)
-- [ ] `calculo` — Cálculo (CALC, `95000002`)
-- [ ] `fisica-fg1` — Física General 1 (FIS1, `95000003`)
-- [ ] `ftel` — Fundamentos de los Sistemas Telemáticos (FTEL, `95000005`)
-- [ ] `init` — Introducción a la Ingeniería de Telecomunicación (INIT, `95000004`)
+- [x] `algebra` — Álgebra (ALGE, `95000001`)
+- [x] `calculo` — Cálculo (CALC, `95000002`)
+- [x] `fisica-fg1` — Física General 1 (FIS1, `95000003`)
+- [x] `ftel` — Fundamentos de los Sistemas Telemáticos (FTEL, `95000005`)
+- [x] `init` — Introducción a la Ingeniería de Telecomunicación (INIT, `95000004`)
 
 ## 1.º — Segundo Cuatrimestre (`year-1/semester-2`)
 - [ ] `fisica-fg2` — Física General 2 (FIS2, `95000006`)

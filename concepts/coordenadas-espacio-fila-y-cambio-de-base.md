@@ -149,4 +149,6 @@ Si solo quieres comprobar si $n$ vectores de un espacio de dimensión $n$ forman
 - [[matrices-operaciones-y-eliminacion-gaussiana]] — Aporta las operaciones elementales por filas para escalonar en el algoritmo del espacio fila y el método $[P \mid I]$ para calcular $P^{-1}$.
 - [[rango-y-teorema-de-rouche-frobenius]] — Conecta la igualdad entre el rango de filas y de columnas con la dimensión del espacio generado por un conjunto finito.
 - [[matrices-especiales-y-determinantes]] — Permite verificar mediante $\det(P) \neq 0$ que una matriz de paso es invertible y caracteriza las matrices ortogonales cuyos cambios de base conservan longitudes y ángulos.
+- [[representacion-matricial-y-cambio-de-base]] — Emplea el isomorfismo de coordenadas y la matriz de paso $P$ para traducir cualquier aplicación lineal a matriz y transformarla mediante $Q^{-1}FP$.
+- [[producto-interno-norma-y-cauchy-schwarz]] — Usa las coordenadas $(\vec{u})_B$ y la matriz de Gram $G$ para calcular productos internos matricialmente y transformarlos por congruencia $P^+ G P$.
 - [[map-algebra]] — Cierra el cuarto bloque de Álgebra dejando listas las coordenadas y matrices de paso para representar aplicaciones lineales.

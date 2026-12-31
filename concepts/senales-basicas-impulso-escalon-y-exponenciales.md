@@ -143,4 +143,8 @@ En circuitos ideales (como en [[elementos-con-memoria-y-condiciones-iniciales]])
 - [[transformada-de-fourier-en-tiempo-discreto-dtft]] — Usa las exponenciales discretas $e^{j\Omega n}$, la delta de Kronecker $\delta[n]$ y el escalón $u[n]$ como base de sus pares canónicos periódicos.
 - [[transformada-de-laplace-bilateral-y-roc]] — Toma las exponenciales causales y anticausales junto con $\delta(t)$ y $u(t)$ como base de sus pares canónicos en $s$.
 - [[transformada-z-bilateral-y-roc]] — Usa la delta de Kronecker $\delta[n]$, el escalón $u[n]$ y las exponenciales discretas $a^n u[n]$ y $-a^n u[-n-1]$ como pares fundamentales en el plano $z$.
+- [[numeros-complejos-euler-y-raices]] — Aporta la fórmula de Euler y las raíces de la unidad que unen exponenciales complejas, senos, cosenos y periodicidad.
+- [[limites-de-funciones-y-entornos]] — Fundamenta los límites laterales de señales y el paso al límite $\Delta \to 0$ de pulsos rectangulares hacia el impulso de Dirac.
+- [[continuidad-y-teoremas-sobre-intervalos]] — Formaliza la discontinuidad de primera especie (salto finito) del escalón unitario y la extensión por continuidad frente a saltos físicos.
+- [[derivabilidad-recta-tangente-y-reglas]] — Extiende la derivación clásica más allá de picos y saltos discontinuos mediante la delta de Dirac y su relación integral con el escalón.
 - [[map-ssit]] — Integra el catálogo de señales elementales como cierre de la caja de herramientas previa al estudio de parámetros energéticos y sistemas SLI.

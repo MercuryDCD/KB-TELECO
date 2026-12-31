@@ -158,4 +158,6 @@ En coma flotante (números reales finitos en ordenador), elegir un pivote muy ce
 - [[matrices-especiales-y-determinantes]] — Clasifica matrices con simetrías útiles (triangulares, simétricas, ortogonales, unitarias) y desarrolla los determinantes, el adjunto clásico (construido con cofactores) y las inversas laterales.
 - [[rango-y-teorema-de-rouche-frobenius]] — Utiliza el número de pivotes obtenidos tras el descenso gaussiano para definir el rango y clasificar cualquier sistema lineal en compatible o incompatible.
 - [[coordenadas-espacio-fila-y-cambio-de-base]] — Emplea la eliminación por filas en el algoritmo del espacio fila y el método $[P \mid I]$ para invertir matrices de cambio de base.
+- [[representacion-matricial-y-cambio-de-base]] — Traduce la composición de aplicaciones lineales al producto matricial $HF$ y usa $[P \mid I]$ para calcular cambios de base $Q^{-1}FP$.
+- [[numeros-complejos-euler-y-raices]] — Realiza el cuerpo complejo $\mathbb{C}$ mediante el subcuerpo de matrices reales $2 \times 2$ de rotación escalada $aI + bJ$.
 - [[map-algebra]] — Integra esta nota en el tercer bloque de Álgebra como motor algorítmico para sistemas lineales, rango e inversión.

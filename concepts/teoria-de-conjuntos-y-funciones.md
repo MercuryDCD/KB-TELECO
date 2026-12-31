@@ -134,4 +134,8 @@ Al componer funciones, ten cuidado con el orden de lectura: en $g \circ f$ actú
 - [[algebra-de-boole]] — Generaliza las leyes de unión, intersección y complemento en el conjunto de partes $\wp(X)$ bajo cuatro axiomas simétricos.
 - [[grupos-anillos-y-cuerpos]] — Dota a un conjunto de una o dos operaciones internas para clasificar simetrías y saber cuándo invertir en sistemas finitos como $\mathbb{Z}_2$.
 - [[matrices-especiales-y-determinantes]] — Traslada las inversas por la izquierda (inyectividad) y por la derecha (sobreyectividad) a las inversas laterales de matrices rectangulares.
+- [[aplicaciones-lineales-nucleo-e-imagen]] — Especializa las aplicaciones, su composición y los criterios de inyectividad y sobreyectividad al caso lineal mediante núcleo e imagen.
+- [[numeros-reales-supremo-y-cardinalidad]] — Usa las biyecciones con $\mathbb{N}$ para distinguir conjuntos numerables como $\mathbb{Q}$ de la recta real no numerable $\mathbb{R}$.
+- [[funciones-reales-y-propiedades-globales]] — Concreta las funciones, su composición y las inversas biyectivas en curvas de una variable real sobre $\mathbb{R}$.
+- [[modelo-relacional-y-claves]] — Aprovecha los conjuntos sin orden ni duplicados y el producto cartesiano como base formal de las tablas en una base de datos relacional.
 - [[map-algebra]] — Ubica esta nota dentro del primer bloque de fundamentos discretos de la asignatura Álgebra.

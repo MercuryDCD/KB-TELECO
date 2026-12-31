@@ -92,4 +92,5 @@ En la práctica, un AO real posee ancho de banda finito (límite de frecuencia m
 - [[agrupacion-y-divisores-de-tension-y-corriente]] — Transforma generadores reales entre tensión y corriente y desplaza fuentes ideales sin alterar el circuito pasivo.
 - [[teoremas-de-thevenin-y-norton]] — Reduce redes con fuentes independientes y controladas a un único generador real equivalente en bornes.
 - [[analisis-por-mallas-y-nudos]] — Incorpora fuentes independientes, fuentes controladas y el amplificador operacional ideal dentro de los sistemas matriciales de corrientes de malla y tensiones de nudo.
+- [[corriente-electrica-ley-de-ohm-y-fem]] — Explica el origen físico no electrostático de la fuerza electromotriz $\varepsilon$ y la resistencia interna $r$ de un generador real.
 - [[map-circuitos-iacr]] — Integra los elementos activos y el amplificador operacional dentro del bloque inicial de fundamentos de circuitos.

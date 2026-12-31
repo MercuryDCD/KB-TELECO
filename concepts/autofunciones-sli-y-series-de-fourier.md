@@ -181,4 +181,11 @@ Las señales patológicas que violan Dirichlet (como $\sin(1/t)$ en $(0,1)$, con
 - [[fasores-impedancia-y-admitancia]] — Conecta el caso particular de una única frecuencia $\omega$ en redes eléctricas lineales, donde $H(j\omega)$ adopta la forma de función de red o impedancia/admitancia.
 - [[transformada-de-fourier-continua-y-propiedades]] — Extiende la serie de Fourier haciendo $T_0 \to \infty$ para analizar señales aperiódicas de energía finita y unifica ambos mundos mediante deltas de Dirac.
 - [[transformada-de-fourier-en-tiempo-discreto-dtft]] — Adapta las autofunciones discretas $e^{j\Omega n}$ y la serie finita de $N_0$ armónicos al espectro periódico de las secuencias.
+- [[representacion-matricial-y-cambio-de-base]] — Proporciona el análogo finito-dimensional mediante semejanza $P^{-1}MP$: cambiar a una base propia vuelve diagonal un operador lineal.
+- [[producto-interno-norma-y-cauchy-schwarz]] — Formaliza en dimensión finita el producto interno hermítico que aquí se integra sobre un periodo entre armónicos complejos.
+- [[ortogonalidad-proyecciones-y-gram-schmidt]] — Demuestra el teorema de mejor aproximación, la desigualdad de Bessel y la identidad de Parseval que rigen las series de Fourier truncadas.
+- [[autovalores-autovectores-y-diagonalizacion]] — Desarrolla en espacios finito-dimensionales la noción de autovalores y autovectores que se generaliza aquí a $H(j\omega)$ y $e^{j\omega t}$.
+- [[numeros-complejos-euler-y-raices]] — Proporciona la fórmula de Euler y las propiedades del conjugado complejo sobre las que se construye el espectro armónico hermítico.
+- [[convergencia-puntual-y-uniforme-de-funciones]] — Explica formalmente por qué las oscilaciones de Gibbs en ondas con saltos nacen de la falta de convergencia uniforme junto a cada discontinuidad.
+- [[interferencia-batidos-y-ondas-estacionarias]] — Ofrece la interpretación física de los armónicos $f_n = n f_1$ como modos normales discretos en cuerdas tensas y tubos sonoros.
 - [[map-ssit]] — Integra las autofunciones SLI y las series de Fourier como apertura del bloque de análisis espectral en tiempo continuo.

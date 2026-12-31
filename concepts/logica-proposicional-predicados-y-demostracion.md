@@ -154,4 +154,6 @@ Otro fallo habitual en inducción ocurre al ampliar el rango en la transición d
 
 - [[teoria-de-conjuntos-y-funciones]] — Traduce los predicados y conectivos lógicos en pertenencia, especificación de subconjuntos e igualdad mediante doble inclusión.
 - [[algebra-de-boole]] — Abstrae las leyes de conjunción, disyunción y negación (De Morgan y dualidad, entre otras) en una estructura válida también para conjuntos y bits.
+- [[numeros-reales-supremo-y-cardinalidad]] — Aplica la inducción completa, los cuantificadores $\forall, \exists$ y su negación al axioma del supremo y los entornos reales.
+- [[modelo-relacional-y-claves]] — Traslada la lógica de predicados al modelado de bases de datos, donde cada fila de una tabla representa un hecho verdadero sobre el dominio.
 - [[map-algebra]] — Ubica esta nota como punto de partida del bloque de lenguaje matemático y fundamentos discretos en Álgebra.
