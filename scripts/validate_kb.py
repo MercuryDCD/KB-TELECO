@@ -131,64 +131,31 @@ HTML_COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)
 RELATED_SECTION_RE = re.compile(r"^##\s+Related Concepts\s*\n(.*?)(?=^##\s|\Z)", re.MULTILINE | re.DOTALL)
 ABBREV_DOT_RE = re.compile(r"\b(e\.g|i\.e|vs|etc|Fig|Dr|Prof|Eq)\.", re.IGNORECASE)
 WORD_TOKEN_RE = re.compile(r"[^\W_]+(?:'[^\W_]+)?", re.UNICODE)
-HYPHEN_TOKEN_RE = re.compile(r"\b[A-Za-z]+(?:-[A-Za-z]+)+\b")
+MULTI_HYPHEN_RE = re.compile(r"\b[A-Za-z]+(?:-[A-Za-z]+){2,}\b")
+PAREN_GROUP_RE = re.compile(r"\([^()\n]{2,140}\)")
 
-# Fixed technical terms, proper names, and standard forms exempted from compound-adjective lint.
-HYPHEN_ALLOWLIST = frozenset({
-    "alpha-beta",
-    "backus-naur",
-    "blow-up",
-    "bottom-up",
-    "breadth-first",
-    "burglary-alarm",
-    "c-buridan",
-    "cauchy-schwarz",
-    "cross-entropy",
-    "d-separated",
-    "d-separates",
-    "d-separation",
-    "depth-first",
+# Standard 3+ part hyphenated terms exempted from stacked-compound lint (2-word hyphens are allowed).
+DEFAULT_HYPHEN_ALLOWLIST = frozenset({
+    "day-to-day",
     "end-to-end",
-    "fashion-mnist",
-    "fast-forward",
-    "fine-tuning",
-    "first-order",
-    "heavy-ball",
-    "higher-order",
-    "if-then",
-    "kebab-case",
-    "llava-cot",
-    "min-degree",
-    "mini-batch",
-    "mini-batches",
-    "multi-layer",
-    "n-queens",
-    "noisy-max",
-    "noisy-or",
-    "not-and",
-    "np-complete",
-    "np-hard",
-    "ns-cl",
-    "occurs-check",
-    "one-hot",
-    "re-reading",
-    "second-order",
-    "self-reference",
-    "sigma-algebra",
+    "face-to-face",
+    "k-nearest-neighbors",
+    "many-to-many",
+    "many-to-one",
+    "one-to-many",
+    "one-to-one",
+    "out-of-bag",
+    "out-of-fold",
+    "out-of-sample",
+    "rule-of-thumb",
+    "schema-on-read",
+    "schema-on-write",
+    "side-by-side",
+    "state-of-the-art",
     "step-by-step",
-    "swi-prolog",
-    "t-norm",
-    "t-norms",
-    "t-shirt",
-    "t-shirts",
-    "top-down",
-    "trade-off",
-    "trade-offs",
-    "v-structure",
-    "well-defined",
-    "zig-zag",
-    "zig-zags",
+    "up-to-date",
 })
+HYPHEN_ALLOWLIST = DEFAULT_HYPHEN_ALLOWLIST
 HYPHEN_ALLOW_PREFIXES = (
     "meta-",
     "non-commutative",
@@ -198,18 +165,44 @@ HYPHEN_ALLOW_PREFIXES = (
     "semi-decidab",
     "pre-activation",
 )
-OPAQUE_JARGON_HINTS: dict[str, str] = {
+DEFAULT_JARGON_HINTS: dict[str, str] = {
     "pop": "prefer plain phrasing like 'pick from the waiting list'",
     "pops": "prefer plain phrasing like 'picks from the waiting list'",
     "popped": "prefer plain phrasing like 'picked from the waiting list'",
     "meta-level": "avoid vague meta-jargon; describe the concrete extra step",
     "pointwise": "prefer 'at each point' or 'at each state'",
     "monotonically": "prefer 'steadily' or 'without ever reversing'",
+    # Global English B1/B2 anti-idiom hints (replace native slang/idioms with literal terms)
+    "budge": "Global English: prefer 'change' or 'move'",
+    "tame": "Global English: prefer 'reduce' or 'compress'",
+    "bogus": "Global English: prefer 'fake' or 'invalid'",
+    "wipeout": "Global English: prefer 'empty result' or 'complete elimination'",
+    "snaps to": "Global English: prefer 'jumps to' or 'moves directly to'",
+    "shoots to": "Global English: prefer 'grows rapidly toward' or 'jumps to'",
+    "blows up": "Global English: prefer 'grows rapidly' or 'diverges'",
+    "nudging": "Global English: prefer 'changing slightly' or 'adjusting'",
+    "nudge": "Global English: prefer 'change slightly' or 'adjust'",
+    "blank filling": "Global English: prefer 'filling missing values' or 'imputation'",
+    "stand-in": "Global English: prefer 'surrogate' or 'summary'",
+    "razor thin": "Global English: prefer 'very small'",
+    "crisps": "Global English: prefer 'potato chips' or 'snacks'",
+    "hijack": "Global English: prefer 'dominate' or 'distort'",
+    "hijacks": "Global English: prefer 'dominates' or 'distorts'",
+    "lopsided": "Global English: prefer 'asymmetric' or 'skewed'",
 }
+OPAQUE_JARGON_HINTS: dict[str, str] = dict(DEFAULT_JARGON_HINTS)
 OPAQUE_JARGON_RE = re.compile(
-    r"\b(" + "|".join(re.escape(k) for k in OPAQUE_JARGON_HINTS) + r")\b",
+    r"\b(" + "|".join(re.escape(k) for k in sorted(OPAQUE_JARGON_HINTS, key=len, reverse=True)) + r")\b",
     re.IGNORECASE,
 )
+
+MAX_SENTENCE_WORDS = 30
+MAX_AVG_SENTENCE_WORDS_EN = 18.0
+MAX_AVG_SENTENCE_WORDS_ES = 20.0
+MAX_PARENS_PER_1K = 20.0
+MAX_PARENS_PER_LINE = 2
+MAX_CONCEPT_PROSE_WORDS = 2300
+MIN_READABILITY_SCORE = 55.0
 
 
 def apply_kb_config() -> None:
@@ -273,7 +266,7 @@ def apply_kb_config() -> None:
             REFERENCE_LEAK_RE = re.compile("(?:" + "|".join(parts) + ")", re.MULTILINE)
         extra_hyphens = val_cfg.get("extraHyphenAllowlist")
         if isinstance(extra_hyphens, list):
-            HYPHEN_ALLOWLIST = frozenset(
+            HYPHEN_ALLOWLIST = DEFAULT_HYPHEN_ALLOWLIST | frozenset(
                 {str(w).strip().lower() for w in extra_hyphens if str(w).strip()}
             )
         extra_prefixes = val_cfg.get("extraHyphenPrefixes")
@@ -283,14 +276,20 @@ def apply_kb_config() -> None:
             )
         jargon_hints = val_cfg.get("opaqueJargonHints")
         if isinstance(jargon_hints, dict):
-            OPAQUE_JARGON_HINTS = {
-                str(k).strip().lower(): str(v).strip()
-                for k, v in jargon_hints.items()
-                if str(k).strip()
-            }
+            merged = dict(DEFAULT_JARGON_HINTS)
+            for k, v in jargon_hints.items():
+                key = str(k).strip().lower()
+                val = str(v).strip()
+                if not key:
+                    continue
+                if val:
+                    merged[key] = val
+                else:
+                    merged.pop(key, None)
+            OPAQUE_JARGON_HINTS = merged
             if OPAQUE_JARGON_HINTS:
                 OPAQUE_JARGON_RE = re.compile(
-                    r"\b(" + "|".join(re.escape(k) for k in OPAQUE_JARGON_HINTS) + r")\b",
+                    r"\b(" + "|".join(re.escape(k) for k in sorted(OPAQUE_JARGON_HINTS, key=len, reverse=True)) + r")\b",
                     re.IGNORECASE,
                 )
             else:
@@ -571,29 +570,83 @@ def iter_prose_lines(text: str) -> Iterator[tuple[int, str]]:
         yield idx, raw
 
 
-def lint_prose_file(rel: str, text: str) -> list[str]:
-    """Check one Markdown note for STE-Lite sentence length (>25 words) and hyphenated compounds."""
+def count_syllables_en(word: str) -> int:
+    """Heuristic English syllable counter (pure stdlib) for Flesch/FK-Grade."""
+    w = re.sub(r"[^a-z]", "", word.lower())
+    if not w:
+        return 0
+    if len(w) <= 3:
+        return 1
+    w = re.sub(r"(?:[^laeiouy]es|ed|[^laeiouy]e)$", "", w)
+    w = re.sub(r"^y", "", w)
+    groups = re.findall(r"[aeiouy]{1,2}", w)
+    return max(1, len(groups))
+
+
+def count_syllables_es(word: str) -> int:
+    """Heuristic Spanish syllable counter (pure stdlib) for INFLESZ readability."""
+    w = re.sub(r"[^a-záéíóúüñ]", "", word.lower())
+    if not w:
+        return 0
+    # Split strong vowel hiatuses (a/e/o/á/é/ó/í/ú adjacent to strong vowels) before counting vowel nuclei.
+    strong = set("aeoáéó")
+    accented_weak = set("íú")
+    vowels = set("aeiouáéíóúü")
+    syllables = 0
+    i = 0
+    n = len(w)
+    while i < n:
+        if w[i] in vowels:
+            syllables += 1
+            j = i + 1
+            while j < n and w[j] in vowels:
+                prev, curr = w[j - 1], w[j]
+                if (prev in strong and curr in strong) or (prev in accented_weak) or (curr in accented_weak):
+                    break
+                j += 1
+            i = j
+        else:
+            i += 1
+    return max(1, syllables)
+
+
+def lint_prose_file(rel: str, text: str, is_concept: bool = True) -> tuple[list[str], dict[str, float]]:
+    """Check one Markdown note for comprehensibility, parenthetical density, Global English idioms, and readability."""
     findings: list[str] = []
+    total_sent_tokens = 0
+    total_prose_words = 0
+    total_sentences = 0
+    total_syllables = 0
+    total_parens = 0
+
     for line_no, raw in iter_prose_lines(text):
         s = re.sub(r"^>+\s*", "", raw.strip())
         s = re.sub(r"^[-*]\s+", "", s)
         s = re.sub(r"^\d+\.\s+", "", s)
 
+        # Strip code, math, URLs, markdown links, and wikilinks before scanning compounds, idioms, and parentheses.
+        clean_scan = re.sub(r"`[^`\n]+`", " ", s)
+        clean_scan = re.sub(r"\$[^$\n]+\$", " ", clean_scan)
+        clean_scan = re.sub(r"\[\[[^\[\]]+\]\]", " ", clean_scan)
+        clean_scan = re.sub(r"https?://\S+", " ", clean_scan)
+        clean_scan = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", clean_scan)
+
+        line_parens = len(PAREN_GROUP_RE.findall(clean_scan))
+        total_parens += line_parens
+        if line_parens > MAX_PARENS_PER_LINE:
+            findings.append(
+                f"[{rel}:L{line_no}] Parenthetical overload ({line_parens} parenthetical groups on one line; move definitions to a sentence or bullet list)"
+            )
+
         if LINT_LANGUAGE == "en":
-            # Strip code, math, URLs, and wikilinks before scanning English hyphenated compounds and jargon.
-            hyphen_scan = re.sub(r"`[^`\n]+`", " ", s)
-            hyphen_scan = re.sub(r"\$[^$\n]+\$", " ", hyphen_scan)
-            hyphen_scan = re.sub(r"\[\[[^\[\]]+\]\]", " ", hyphen_scan)
-            hyphen_scan = re.sub(r"https?://\S+", " ", hyphen_scan)
-            hyphen_scan = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", hyphen_scan)
-            for token in HYPHEN_TOKEN_RE.findall(hyphen_scan):
+            for token in MULTI_HYPHEN_RE.findall(clean_scan):
                 lower = token.lower()
                 if lower in HYPHEN_ALLOWLIST or lower.startswith(HYPHEN_ALLOW_PREFIXES):
                     continue
                 findings.append(
-                    f"[{rel}:L{line_no}] Hyphenated compound {token!r}; prefer natural phrasing if avoidable"
+                    f"[{rel}:L{line_no}] Stacked hyphenated compound {token!r} (3+ parts); unpack with prepositions"
                 )
-            jargon_scan = re.sub(r"[*_]", "", hyphen_scan)
+            jargon_scan = re.sub(r"[*_]", "", clean_scan)
             for jargon_match in OPAQUE_JARGON_RE.finditer(jargon_scan):
                 term = jargon_match.group(1)
                 if term == "POP":
@@ -603,10 +656,10 @@ def lint_prose_file(rel: str, text: str) -> list[str]:
                     continue
                 hint = OPAQUE_JARGON_HINTS[term.lower()]
                 findings.append(
-                    f"[{rel}:L{line_no}] Cold-start jargon {term!r}; {hint}"
+                    f"[{rel}:L{line_no}] Opaque jargon/idiom {term!r}; {hint}"
                 )
 
-        # Normalize bullet lead-ins, links, and inline tokens before counting sentence words.
+        # Normalize bullet lead-ins, links, and inline tokens before counting sentence words & readability.
         sent_scan = re.sub(r"^\*\*[^*]{1,60}:\*\*\s*", "", s)
         sent_scan = re.sub(r"^\[\[[^\[\]]+\]\]\s*[—–-]\s*", "", sent_scan)
         sent_scan = re.sub(r"\[\[([^\]|]+)\|([^\]]+)\]\]", r"\2", sent_scan)
@@ -620,10 +673,58 @@ def lint_prose_file(rel: str, text: str) -> list[str]:
         for sentence in re.split(r"(?<=[.!?])\s+", sent_scan):
             clean_sent = sentence.replace("<DOT>", ".").strip()
             words = WORD_TOKEN_RE.findall(clean_sent)
-            if len(words) > 25:
+            if not words:
+                continue
+            prose_words = [w for w in words if w not in ("LINK", "MATH", "CODE") and any(ch.isalpha() for ch in w)]
+            if prose_words:
+                total_sentences += 1
+                total_sent_tokens += len(words)
+                total_prose_words += len(prose_words)
+                if LINT_LANGUAGE == "es":
+                    total_syllables += sum(count_syllables_es(w) for w in prose_words)
+                else:
+                    total_syllables += sum(count_syllables_en(w) for w in prose_words)
+            if len(words) > MAX_SENTENCE_WORDS:
                 preview = clean_sent if len(clean_sent) <= 80 else clean_sent[:77].rstrip() + "..."
-                findings.append(f"[{rel}:L{line_no}] Sentence has {len(words)} words (> 25): {preview}")
-    return findings
+                findings.append(f"[{rel}:L{line_no}] Sentence has {len(words)} words (> {MAX_SENTENCE_WORDS}): {preview}")
+
+    metrics: dict[str, float] = {
+        "words": float(total_prose_words),
+        "sentences": float(total_sentences),
+        "parens": float(total_parens),
+    }
+    if total_prose_words > 0 and total_sentences > 0:
+        asl = total_prose_words / total_sentences
+        asw = total_syllables / total_prose_words
+        parens_per_1k = (total_parens * 1000.0) / total_prose_words
+        if LINT_LANGUAGE == "es":
+            readability = 206.835 - 62.3 * asw - asl
+            readability_label = "INFLESZ"
+            avg_limit = MAX_AVG_SENTENCE_WORDS_ES
+        else:
+            readability = 206.835 - 1.015 * asl - 84.6 * asw
+            readability_label = "Flesch"
+            avg_limit = MAX_AVG_SENTENCE_WORDS_EN
+        metrics.update({"asl": asl, "parens_per_1k": parens_per_1k, "readability": readability})
+
+        if is_concept and total_prose_words >= 100:
+            if total_prose_words > MAX_CONCEPT_PROSE_WORDS:
+                findings.append(
+                    f"[{rel}] Prose budget exceeded ({total_prose_words} words > {MAX_CONCEPT_PROSE_WORDS}); consider splitting into two atomic notes"
+                )
+            if parens_per_1k > MAX_PARENS_PER_1K:
+                findings.append(
+                    f"[{rel}] High parenthetical density ({parens_per_1k:.1f}/1k words > {MAX_PARENS_PER_1K:.0f}); move glosses to sentences or lists"
+                )
+            if asl > avg_limit:
+                findings.append(
+                    f"[{rel}] High average sentence length ({asl:.1f} words/sentence > {avg_limit:.0f})"
+                )
+            if readability < MIN_READABILITY_SCORE:
+                findings.append(
+                    f"[{rel}] Low readability ({readability_label} {readability:.1f} < {MIN_READABILITY_SCORE:.0f}; simplify vocabulary and sentence structure)"
+                )
+    return findings, metrics
 
 
 def extract_related_targets(text: str, valid_stems: set[str], own_stem: str) -> set[str]:
@@ -762,7 +863,7 @@ def main() -> int:
     parser.add_argument(
         "--lint",
         action="store_true",
-        help="Run non-blocking STE-Lite prose (>25-word sentences, hyphenated compounds) and Related Concepts back-link checks.",
+        help="Run non-blocking comprehensibility lint (>30-word sentences, parenthetical density, prose budget, readability, Global English idioms, stacked 3+ hyphen compounds) and Related Concepts back-link checks.",
     )
     parser.add_argument(
         "--sync-obsidian",
@@ -1077,13 +1178,18 @@ def main() -> int:
             c_rel = concept_rel.get(stem, f"concepts/{stem}.md")
             warnings.append(f"[{c_rel}] Orphan concept (0 incoming links from concepts/ or maps/)")
 
+    concept_lint_metrics: list[dict[str, float]] = []
     if args.lint:
         lint_findings.extend(lint_backlinks(concept_files, concept_stems, prose_concept_links, concept_rel))
         for path in concept_files + map_files:
             if path.resolve() == INDEX_PATH.resolve():
                 continue
             rel = path.relative_to(ROOT).as_posix()
-            lint_findings.extend(lint_prose_file(rel, path.read_text(encoding="utf-8")))
+            is_concept_note = path.stem in concept_stems
+            file_findings, file_metrics = lint_prose_file(rel, path.read_text(encoding="utf-8"), is_concept=is_concept_note)
+            lint_findings.extend(file_findings)
+            if is_concept_note and "readability" in file_metrics:
+                concept_lint_metrics.append(file_metrics)
 
     if not args.no_index and not errors:
         write_kb_index(index_entries)
@@ -1092,6 +1198,17 @@ def main() -> int:
         f"Scanned {len(concept_files)} concepts, {len(map_files)} maps, "
         f"{len(source_plan_files)} source plans, {len(asset_files)} assets."
     )
+    if args.lint and concept_lint_metrics:
+        n_m = len(concept_lint_metrics)
+        avg_words = sum(m["words"] for m in concept_lint_metrics) / n_m
+        avg_asl = sum(m["asl"] for m in concept_lint_metrics) / n_m
+        avg_parens = sum(m["parens_per_1k"] for m in concept_lint_metrics) / n_m
+        avg_read = sum(m["readability"] for m in concept_lint_metrics) / n_m
+        read_lbl = "INFLESZ" if LINT_LANGUAGE == "es" else "Flesch"
+        print(
+            f"PROSE: Avg {avg_words:.0f} words/note | {avg_asl:.1f} words/sent | "
+            f"{avg_parens:.1f} parens/1k | {read_lbl} {avg_read:.1f} ({n_m} concepts)"
+        )
     for w in warnings:
         print(f"WARN:  {w}")
     for l in lint_findings:
